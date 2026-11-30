@@ -16,3 +16,8 @@ Whenever a License Validation request is submitted for Patch My PC (PMPC) Cloud 
 
 <figure><img src="../../../../../../.gitbook/assets/image (1699).png" alt="Example ‘License Validation Required’ email" width="542"><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+**Note**
+
+See [License Validation Ownership](../../subscription-plans/license-validation/validate-ownership.md) for more details about this email.
+{% endhint %}
