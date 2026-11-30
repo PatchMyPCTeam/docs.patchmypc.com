@@ -1,4 +1,4 @@
-# Example License Ownership Validation Required Email for Patch My PC Cloud
+# Example "License Ownership Validation Required" Email for Patch My PC Cloud
 
 _Applies to: Patch My PC (PMPC) Cloud_
 
@@ -11,4 +11,8 @@ Please do not share links to these docs with others outside of the Private Previ
 
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
+
+Whenever a License Validation request is submitted for Patch My PC (PMPC) Cloud Company, a **License Validation Required** email similar to the example below is sent to any License Owners we have on file.
+
+<figure><img src="../../../../../../.gitbook/assets/image (1699).png" alt="Example ‘License Validation Required’ email" width="542"><figcaption></figcaption></figure>
 
