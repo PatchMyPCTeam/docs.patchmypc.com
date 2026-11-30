@@ -36,37 +36,31 @@ However, all new Cloud Companies need to successfully complete license validatio
 
 As License Validation is required to be completed for all Cloud Companies, if you sign in to your Cloud Company with a user account with a minimum of the [Full Admin](../../../users/user-roles-reference.md) role, you will see the **Validate License Ownership** screen, which means you can start the License Validation process.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1693).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (1693).png" alt="‘Validate License Ownership’ screen" width="563"><figcaption></figcaption></figure>
 
 
 
-If License Validation is required, when you sign in to your Cloud Company with a user account with a minimum of the “Full Admin\[CH1] \[LB2] \[KH3] \[CH4] \[LB5] ” \[KH6] \<LINK TO " User Roles Reference for Patch My PC Cloud"> role, you will see the Validate License Ownership screen.
+If this appears, it does not mean there is a problem with your Cloud Company. We are simply asking you to confirm which Cloud Company is authorized to manage the license through a process we call a _License Validation Request._
 
-***
+Your Cloud Company will continue to function normally unless you:
 
-&#x20;\[CH1]Assume it could be "Full Admin with Access Management" as well? Do we want to call out the role specifics or just leave it that they MAY see it and not mention roles at all?
+* Change the license key your Cloud Company uses from one that has been validated to one that has not. Functionality of your Cloud Company will be paused until License Validation is completed successfully. Whilst validation is pending, or if the validation fails or cannot be completed, then functionality of your Cloud Company will remain paused.
+* Are a new customer and enter a license key for which you are not the License Owner.
 
-&#x20;\[LB2]I think it's important to document who is eligible to see this.
+If you click **Close**, you will see the **License Validation Required** banner/section appear on the **Home** and **Subscription** pages.
 
-It will be 3 roles:
+<figure><img src="../../../../../../.gitbook/assets/image (1694).png" alt="‘License Validation Required’" width="563"><figcaption></figcaption></figure>
 
-Full Admin
+{% hint style="info" %}
+**Note**
 
-Full Admin with Access management
+Clicking **Learn More** re-opens the [Validate License Ownership](validate-ownership.md) screen where you can find out more information.
+{% endhint %}
 
-License Admin
+The **License Validation Required** banner/section will continue to appear until you have completed [License Validation](validation-status/license-validation-completed-successfully.md) successfully.
 
-&#x20;
+{% hint style="info" %}
+**Note**
 
-Maybe it would be nice to define Core Terms as I did in the support plan?
-
-&#x20;\[KH3]License Admin role will be available after validation only, so for first ever validation LA role won't exist
-
-&#x20;\[CH4][@Liviu](mailto:liviu@patchmypc.com) [@Kateryna](mailto:kateryna.havrysh@patchmypc.com) added text in red - happy?
-
-&#x20;\[LB5]yes, looks good to me, [@Cliff Hobbs](mailto:cliff@patchmypc.com)
-
-&#x20;\[KH6]I think this can confuse customers
-
-how i read this was - "calidation required if you sign in with FA" but what it should say  - "validation is required, if you are FA you can start it"
-
+New customers onboarding a new Cloud Company must complete the License Validation process as part of the onboarding process. Until License Validation has been completed successfully, the Cloud Company will remain inoperable.
+{% endhint %}
