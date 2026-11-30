@@ -1,4 +1,4 @@
-# Example ‘License Validation Request Declined’ Email for Patch My PC Cloud
+# Example "License Validation Request Declined" Email for Patch My PC Cloud
 
 _Applies to: Patch My PC (PMPC) Cloud_
 
@@ -11,4 +11,12 @@ Please do not share links to these docs with others outside of the Private Previ
 
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
+
+Whenever a License Validation Request for a Patch My PC (PMPC) Cloud License is declined, the person submitting the request receives a **License Validation Request Declined** email similar to the example below.
+
+<figure><img src="../../../../../../.gitbook/assets/image (1706).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
 
