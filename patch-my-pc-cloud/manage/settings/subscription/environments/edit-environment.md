@@ -26,5 +26,11 @@ After [adding an Environment](add-environment.md), you may want to edit it to ad
 
 4. On the **Edit Environment** screen, adjust the number of **Devices Allocated** and click **Save**.
 
-<figure><img src="../../../../../.gitbook/assets/image (1697).png" alt="" width="430"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1697).png" alt="‘Edit Environment’ screen" width="430"><figcaption></figcaption></figure>
+
+The **Devices** section and the number of **Allocated Devices** assigned to the edited Cloud Company are updated.
+
+<figure><img src="../../../../../.gitbook/assets/image (1698).png" alt=""><figcaption></figcaption></figure>
+
+
 
