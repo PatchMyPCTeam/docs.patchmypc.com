@@ -5,6 +5,81 @@ _Applies to: Patch My PC Publisher V2.x and 3.x_
 Details the production release history for Patch My PC (PMPC) Publisher, the most recent release being shown first.
 
 {% updates format="full" %}
+{% update date="2026-11-30" %}
+## 3.26.11032.0
+
+
+
+### Important
+
+* Publisher now checks repository paths for both Additional Content and Staged Content. These checks help prevent content operations from writing to unsafe locations, such as network shares, device paths, or protected system folders. Existing non-compliant paths can still be used for publishing, but browse, upload, and delete are disabled, and Publisher displays a warning. Publisher blocks new non-compliant paths before saving. Learn about repository folder requirements
+
+### Features
+
+* Public preview of Remote UI.
+* Documentation: Patch My PC Publisher Remote User Interface | Patch My PC documentation
+
+### Improvements
+
+* Adds access to wsyncmgr.log in remote console sessions.
+* Reuses cached Intune sign-in tokens to reduce repeated authentication requests during tenant syncs.
+* Improves accessibility, keyboard navigation, and readability across the Publisher.
+* Consolidates product configuration menus.
+
+### Fixes
+
+* Fixes ConfigMgr and WSUS feature states when their tabs are disabled or hidden.
+* Skips startup telemetry queries for disabled ConfigMgr and WSUS targets.
+* Stops App Migration retries from contacting the SMS Provider when ConfigMgr Applications and WSUS Updates are disabled.
+* Fixes SMS Provider connection testing and saves for resolvable short hostnames.
+* Persists Custom App name changes so ConfigMgr detection scripts use the updated name after Add Version updates.
+* Keeps settings writable when WSUS administration tools are missing and shows only the actionable warning.
+* Hides WSUS catalog updates that exceed the configured maximum CAB installer size of 2GB.
+* Prevents concurrent Intune sync schedules for one tenant from colliding and retries eligible failed runs once.
+* Fixes non-admin Intune settings errors and removes noisy ADR restore access-denied logs.
+* Lets Intune-only roles open Settings when Sync Schedule checks ConfigMgr status.
+* Shows a single WSUS tools warning and latches the settings session read-only until the prerequisite is installed.
+* Keeps the configured ConfigMgr Source folder after the SMS Provider is removed.
+* Removes the duplicate “Load Error” dialog when WSUS administration tools are missing.
+* Shows the full SMS Provider name in the App Manager header.
+* Surfaces the real Graph HTTP error for failed Intune publishes.
+* Logs Intune app and content file state when commit PATCH fails.
+* Restores missing WSUS administration tool files in the prerequisite dialog and logs them at the correct severity.
+* Blocks Additional Content migration from writing to unsafe destination folders.
+* Fixes the ConfigMgr App Extraction dialog layout when Output Folder validation appears.
+* Fixes next-run calculations for Monthly and Custom schedules, including the Last weekday.
+* Prevents Publisher from waiting indefinitely for feature checks behind TLS-inspecting proxies.
+* Restores support for UNC Additional Content paths when copying pre-install and post-install scripts during sync.
+* Refreshes schedule information in remote console sessions without restarting Publisher.
+* Refreshes settings-save status in remote console sessions.
+* Identifies products managed through Patch My PC Cloud for coexistence indicators and overlapping-deployment warnings.
+* Expands folders containing the current console-folder selection after refresh.
+* Fixes content-copy errors when users with Publisher Intune permissions apply settings.
+* Preserves app selections from both administrators when separate sessions merge settings.
+* Updates published Intune application descriptions during metadata sync to reflect changes made in Publisher.
+* Preserves the default language when clearing the conflicting-process language filter.
+* Clarifies custom application property validation messages, including missing icon files, before saving.
+* Fixes settings saves rejecting unchanged Intune or SMTP OAuth secrets because saved sign-in address formats differ.
+* Revises published WSUS EXE updates when installer return codes no longer match the expected configuration.
+* Saves custom installer return codes in the Configuration Wizard only when they differ from defaults.
+* Uses catalog-defined installer return codes by default for WSUS, Configuration Manager, and Intune publishing.
+* Fixes Configuration Manager content-folder renaming for paths ending in a backslash.
+* Renames existing Configuration Manager content folders before writing replacement content when enabled, avoiding access-denied errors during in-place updates.
+* Limits concurrent Intune report requests during background reporting.
+* Allows on-demand App Manager requests to proceed during background Intune reporting.
+* Defers settings backups delayed by the frequency limit so recent settings changes reach a later backup.
+* Preserves existing SMS Provider connection settings when configuration is canceled.
+* Hides WSUS and Configuration Manager schedule targets when their publishing options are disabled.
+* Requires priority-only schedules to meet every configured priority threshold.
+* Preserves the disabled state of the install-behavior option instead of showing it as enabled.
+* Retains Configuration Manager applications by supersedence order and creation time to prevent deleting newer applications when publish dates match.
+* Hardens Publisher self-update installer staging.
+* Removes the misleading open-folder instruction from Manage Scripts.
+* Updates the tray “Configure External Access” option to match current feature availability in the Advanced tab.
+* Saves Configuration Wizard quick options for newly selected publishing targets without reverting selections.
+* Saves “Pause” settings for newly selected publishing targets without losing selections.
+{% endupdate %}
+
 {% update date="2026-11-04" tags="new-features-improvements,fixes" %}
 ## 3.26.10019.0
 
@@ -14,8 +89,6 @@ Details the production release history for Patch My PC (PMPC) Publisher, the mos
 * Writes settings saves and UI closes to the Publisher event log.
 
 ### Fixes
-
-
 
 * Preserves ConfigMgr console folder selection after refresh.
 * Ensure dates are in the proper format when publishing ConfigMgr applications. This fixes a bug causing the release date not to display in Software Center
