@@ -14,4 +14,4 @@ Once this feature is released, it will be announced, and this banner will be rem
 
 Whenever a Patch My PC (PMPC) Cloud Company [adds an environment](../../environments/add-environment.md) to another Cloud Company to share its license, the invited person receives the **You’ve Been Invited to Connect a Company** email, similar to the example below.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1709).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (1709).png" alt="Example ‘You’ve Been Invited to Connect a Company’ email" width="563"><figcaption></figcaption></figure>
