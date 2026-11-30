@@ -30,7 +30,4 @@ After [adding an Environment](add-environment.md), you may want to edit it to ad
 
 The **Devices** section and the number of **Allocated Devices** assigned to the edited Cloud Company are updated.
 
-<figure><img src="../../../../../.gitbook/assets/image (1698).png" alt=""><figcaption></figcaption></figure>
-
-
-
+<figure><img src="../../../../../.gitbook/assets/image (1698).png" alt="Updated ‘Devices’ and ‘Allocated Devices’ entries" width="563"><figcaption></figcaption></figure>
