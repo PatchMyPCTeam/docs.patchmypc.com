@@ -17,7 +17,7 @@ Details the production release history for Patch My PC (PMPC) Publisher, the mos
 ### Features
 
 * Public preview of Remote UI.
-* Documentation: Patch My PC Publisher Remote User Interface | Patch My PC documentation
+* Documentation: [Patch My PC Publisher Remote User Interface | Patch My PC documentation](../remote-ui/)
 
 ### Improvements
 
