@@ -94,6 +94,14 @@ or
 
 ## Request Expired
 
-If a License Owner attempts to action a License Validation request that has expired, the **Request Expired** screen is shown.
+If a License Owner attempts to action a License Validation request that has expired (requests expire after seven days), the **Request Expired** screen is shown.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1866).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (1866).png" alt="‘Request Expired’ screen" width="563"><figcaption></figcaption></figure>
+
+At this point, the only option is for the user who submitted the original License Validation request to resubmit it.
+
+{% hint style="info" %}
+**Note**
+
+See [Validation Request Expired](validation-status/validation-request-expired.md) for more information.
+{% endhint %}
