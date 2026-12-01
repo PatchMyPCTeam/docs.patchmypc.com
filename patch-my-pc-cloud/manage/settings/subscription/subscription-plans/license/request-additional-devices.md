@@ -1,6 +1,16 @@
-# V2 NOT DONE Request Additional Patch My PC Cloud Licenses
+# Request Additional Patch My PC Cloud Devices
 
 _Applies to: Patch My PC Cloud_
+
+{% hint style="danger" %}
+**Private Preview**
+
+This feature is currently available only through an invitation-only Private Preview, as both the feature and the documentation are under development, incomplete, and subject to change.
+
+Please do not share links to these docs with others outside of the Private Preview.
+
+Once this feature is released, it will be announced, and this banner will be removed.
+{% endhint %}
 
 If you determine you need additional licenses for your Patch My PC (PMPC) Cloud subscription, these can be requested as follows:
 

@@ -1,6 +1,6 @@
-# Manage License Validation Requests
+# Manage License Validation Requests in Patch My PC Cloud
 
-_Applies to: Patch My PC (PMPC) Cloud_
+_Applies to: Patch My PC Cloud_
 
 {% hint style="danger" %}
 **Private Preview**

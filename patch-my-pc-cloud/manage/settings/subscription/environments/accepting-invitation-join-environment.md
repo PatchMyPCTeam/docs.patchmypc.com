@@ -1,6 +1,6 @@
 # Accepting an Invitation to join an Environment in Patch My PC Cloud
 
-_Applies to: Patch My PC (PMPC) Cloud_
+_Applies to: Patch My PC Cloud_
 
 {% hint style="danger" %}
 **Private Preview**

@@ -1,6 +1,6 @@
-# Validate Your Patch My PC Cloud License
+# Validate Ownership of Your Patch My PC Cloud License
 
-_Applies to: Patch My PC (PMPC) Cloud_
+_Applies to: Patch My PC Cloud_
 
 {% hint style="danger" %}
 **Private Preview**

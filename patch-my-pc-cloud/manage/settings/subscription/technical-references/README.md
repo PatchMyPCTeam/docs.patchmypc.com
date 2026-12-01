@@ -1,11 +1,6 @@
----
-hidden: true
-noIndex: true
----
-
 # Technical references for Patch My PC Cloud Subscriptions
 
-_Applies to: Patch My PC (PMPC) Cloud_
+_Applies to: Patch My PC Cloud_
 
 {% hint style="danger" %}
 **Private Preview**

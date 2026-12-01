@@ -1,6 +1,16 @@
-# V2 NOT DONE Upgrade your Patch My PC Cloud License to Enterprise Premium
+# Upgrade your Patch My PC Cloud License to Enterprise Premium
 
 _Applies to: Patch My PC Cloud_
+
+{% hint style="danger" %}
+**Private Preview**
+
+This feature is currently available only through an invitation-only Private Preview, as both the feature and the documentation are under development, incomplete, and subject to change.
+
+Please do not share links to these docs with others outside of the Private Preview.
+
+Once this feature is released, it will be announced, and this banner will be removed.
+{% endhint %}
 
 If you are an existing Patch My PC (PMPC) Cloud customer running an Enterprise Plus license, you can sign up for a free trial to try out the additional premium features we offer as part of our Enterprise Premium license.
 
