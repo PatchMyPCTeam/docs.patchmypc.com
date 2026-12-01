@@ -37,9 +37,9 @@ Open the **You’ve Been Invited to Connect a Company** email.
 Click **Review Invitation**, which opens a browser window prompting you to sign in to your Cloud Company (if you are not already), followed by the **Environment Invitation** screen showing a list of Cloud Companies in which you are at least a Full Admin and from which you can choose to attach to the Cloud Company you are being invited to attach to.
 
 {% hint style="info" %}
-Note
+**Note**
 
-Invitations expire after seven days. If you click Review Invitation on an expired invitation, you will see the Request Expired screen. See “Validation Request Expired” \<LINK> for more information.
+Invitations expire after seven days. If you click **Review Invitation** on an expired invitation, you will see the **Request Expired** screen. You will need to request a new invitation so that you can accept.
 
 ![](<../../../../../.gitbook/assets/image (1941).png>)
 {% endhint %}
