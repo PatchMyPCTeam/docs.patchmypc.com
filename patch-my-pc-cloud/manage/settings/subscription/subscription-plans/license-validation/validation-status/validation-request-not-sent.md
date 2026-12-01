@@ -16,5 +16,7 @@ If we do not currently have a License Owner on record, you will see the **Valida
 
 Click **Close** to dismiss this screen once you have noted our email address.
 
-<figure><img src="../../../../../../../.gitbook/assets/image (2044).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/image (2044).png" alt="‘Validation Request Couldn’t Be Sent’ screen" width="563"><figcaption></figcaption></figure>
+
+You will continue to be prompted to complete License Validation and see the **License validation is required** banner at the top of the Cloud Portal.
 
