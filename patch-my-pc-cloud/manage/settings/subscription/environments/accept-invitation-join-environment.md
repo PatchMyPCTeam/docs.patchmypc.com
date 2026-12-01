@@ -80,7 +80,4 @@ You are signed in to the Cloud Portal of the Cloud Company that accepted the inv
 
 Once an invitation has been accepted, the **Devices** and **Environments** sections of the **Environments** tab in the Cloud Company that sent the invite are updated. The **Status** of the invited Cloud Company that has accepted the invitation is also updated to **Active**.
 
-<figure><img src="../../../../../.gitbook/assets/image (2031).png" alt=""><figcaption></figcaption></figure>
-
-
-
+<figure><img src="../../../../../.gitbook/assets/image (2031).png" alt="Updated ‘Environment’ tab on the Cloud Company that added the Environment" width="563"><figcaption></figcaption></figure>
