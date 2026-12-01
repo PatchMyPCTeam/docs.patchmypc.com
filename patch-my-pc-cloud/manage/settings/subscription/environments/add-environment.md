@@ -98,7 +98,19 @@ If you have unused devices in other Environments, you can [Edit](edit-environmen
 Likewise, if you have unused Environments, you can [Unlink](unlink-environment.md) them to increase the number of Environments and return the devices from those environments to the pool, where you can reallocate them to the new Environment you are trying to add.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/image (1925).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1925).png" alt="‘Devices Allocated’ field" width="477"><figcaption></figcaption></figure>
+
+The **Success – Invitation sent successfully** notification is displayed and the **Environments** tab refreshes to show the newly invited company with a **Status** of **Pending**.
+
+<figure><img src="../../../../../.gitbook/assets/image (1939).png" alt=""><figcaption></figcaption></figure>
+
+
+{% endstep %}
+
+{% step %}
+### ??
+
+
 {% endstep %}
 {% endstepper %}
 
