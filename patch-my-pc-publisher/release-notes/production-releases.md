@@ -6,7 +6,7 @@ Details the production release history for Patch My PC (PMPC) Publisher, the mos
 
 {% updates format="full" %}
 {% update date="2026-11-30" %}
-## 3.26.11032.0
+## 3.26.11034.0
 
 
 
