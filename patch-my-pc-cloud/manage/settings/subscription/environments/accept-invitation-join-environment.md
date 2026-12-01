@@ -67,19 +67,13 @@ Select the relevant Cloud Company, then either:
 * Click **Decline** or ignore the invitation to reject it.
 * Check the **Accept all terms and Conditions** checkbox, followed by **Accept Invitation** to accept it.
 
-<figure><img src="../../../../../.gitbook/assets/image (1990).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1990).png" alt="Checking the ‘Accept all terms and conditions’ checkbox, followed by ‘Accept Invitation’ to accept it" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
-??
+You are signed in to the Cloud Portal of the Cloud Company that accepted the invitation. The **Subscription** page updates to show the:
 
+* **Environment Status** section, which shows **Connected** to indicate this Cloud Company’s subscription is connected to another Cloud Company.
+* **Allocated Devices** to show the number of devices allocated to this Cloud Company from the connected Cloud Company.
 
-
-{% stepper %}
-{% step %}
-
-{% endstep %}
-{% endstepper %}
-
-
-
+<figure><img src="../../../../../.gitbook/assets/image (2004).png" alt=""><figcaption></figcaption></figure>
