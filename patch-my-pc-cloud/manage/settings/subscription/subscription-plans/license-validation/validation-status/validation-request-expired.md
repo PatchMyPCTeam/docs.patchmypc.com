@@ -16,9 +16,16 @@ If the License Owner does not approve your License Validation request within sev
 
 The **Validation Request Expired** screen is shown on the Cloud Company that submitted the request.
 
-<figure><img src="../../../../../../../.gitbook/assets/image (2049).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/image (2049).png" alt="‘Validation Request Expired’" width="563"><figcaption></figcaption></figure>
 
+If you click **Close**, the **A license validation request expired** banner appears at the top of the Cloud Portal.
 
+Clicking **Learn More** re-opens the **Validation Request Expired** screen, from which you can click **Resubmit** to submit a new License Validation request.
 
+{% hint style="danger" %}
+**Important**
 
+If a License Validation request expires for an existing Cloud Company, there will be no impact.
 
+However, if a License Validation request expires for a new Cloud Company, that company will be in Read-Only mode until it successfully completes the License Validation process.
+{% endhint %}
