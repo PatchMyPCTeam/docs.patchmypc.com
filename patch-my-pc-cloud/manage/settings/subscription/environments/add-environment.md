@@ -120,27 +120,4 @@ Whilst the invite is in a **Pending** state, you have the option of clicking the
 * **Resend invitation –** Click this to resend the invitation if the user has not received or has misplaced the original invitation.
 * **Delete invitation –** Click this if you want to delete the invitation.
 
-You will also notice the _history_ icon (“![](<../../../../../.gitbook/assets/image (1940).png>)”) beside any child environments, which, when you hover over it, displays a history of actions for the invite such as when it was sent, accepted, etc.
-
-***
-
-&#x20;\[CH1]So if I’ve already sent it and then delete the invitation, does the user get an email saying it’s been deleted, or if they try to accept the invitation I already sent, will they just get an error?
-
-&#x20;\[LB2][@Cliff](mailto:cliff@patchmypc.com) they won't get an email that the invite was deleted.
-
-&#x20;
-
-I think if they try to access it, it doesn't work anymore.
-
-
-
-
-
-
-
-
-
-
-
-
-
+You will also notice the _history_ icon (“![history icon](<../../../../../.gitbook/assets/image (1940).png>)”) beside any child environments, which, when you hover over it, displays a history of actions for the invite such as when it was sent, accepted, etc.
