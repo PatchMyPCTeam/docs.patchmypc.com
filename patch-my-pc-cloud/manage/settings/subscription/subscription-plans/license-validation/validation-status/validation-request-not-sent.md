@@ -20,3 +20,9 @@ Click **Close** to dismiss this screen once you have noted our email address.
 
 You will continue to be prompted to complete License Validation and see the **License validation is required** banner at the top of the Cloud Portal.
 
+<figure><img src="../../../../../../../.gitbook/assets/image (2046).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
