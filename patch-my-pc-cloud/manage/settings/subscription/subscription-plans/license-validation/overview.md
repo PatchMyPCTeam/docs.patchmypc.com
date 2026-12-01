@@ -31,14 +31,12 @@ The _License Validation_ feature also lays the foundation for additional license
 
 The functionality of existing Cloud Companies is unaffected if License Validation has not been started or is in progress.
 
-However, all new Cloud Companies need to successfully complete license validation and will have limited functionality until they do so.
+However, all new Cloud Companies will need to successfully complete license validation and will be in read-only mode  until they do so.
 {% endhint %}
 
-As License Validation is required to be completed for all Cloud Companies, if you sign in to your Cloud Company with a user account with a minimum of the [Full Admin](../../../users/user-roles-reference.md) role, you will see the **Validate License Ownership** screen, which means you can start the License Validation process.
+As License Validation is required to be completed for all Cloud Companies, if you sign in to your Cloud Company with a user account with the [Full Admin](../../../users/user-roles-reference.md) role, you will see the **Validate License Ownership** screen, which means you can start the License Validation process.
 
 <figure><img src="../../../../../../.gitbook/assets/image (1693).png" alt="‘Validate License Ownership’ screen" width="563"><figcaption></figcaption></figure>
-
-
 
 If this appears, it does not mean there is a problem with your Cloud Company. We are simply asking you to confirm which Cloud Company is authorized to manage the license through a process we call a _License Validation Request._
 
@@ -55,6 +53,8 @@ If you click **Close**, you will see the **License Validation Required** banner/
 **Note**
 
 Clicking **Learn More** re-opens the [Validate License Ownership](validate-ownership.md) screen where you can find out more information.
+
+You will see the **License Validation Required** banner/section appear if you [Use a Different License Key](../license/license-key.md#use-a-different-license-key).
 {% endhint %}
 
 The **License Validation Required** banner/section will continue to appear until you have completed [License Validation](validation-status/license-validation-completed-successfully.md) successfully.
@@ -62,5 +62,5 @@ The **License Validation Required** banner/section will continue to appear until
 {% hint style="info" %}
 **Note**
 
-New customers onboarding a new Cloud Company must complete the License Validation process as part of the onboarding process. Until License Validation has been completed successfully, the Cloud Company will remain inoperable.
+New customers onboarding a new Cloud Company must complete the License Validation process as part of the onboarding process. Until License Validation has been completed successfully, the Cloud Company will remain in Read-Only node.
 {% endhint %}
