@@ -74,7 +74,31 @@ In the **Full Admin Email** field, type the email address of a user in the Cloud
 
 From the **Environment Type** dropdown, select the environment type you are inviting.
 
-<figure><img src="../../../../../.gitbook/assets/image (1912).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1912).png" alt="‘Environment Type’ dropdown" width="469"><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Enter a description (optional)
+
+In the **Description** field, enter an optional description.
+{% endstep %}
+
+{% step %}
+### Enter the number of devices to allocate and click 'Send'
+
+In the **Devices Allocated** field, enter the number of **Available** devices from this license key that you want to allocate to the Cloud Company you are inviting, then click **Send**.
+
+{% hint style="info" %}
+**Note**
+
+You cannot allocate more than the number of **Available** devices from this license key in the **Devices Allocated** field.
+
+If you have unused devices in other Environments, you can [Edit](edit-environment.md) that environment to reduce the device count and then reallocate those devices to the new Environment you are trying to add.&#x20;
+
+Likewise, if you have unused Environments, you can [Unlink](unlink-environment.md) them to increase the number of Environments and return the devices from those environments to the pool, where you can reallocate them to the new Environment you are trying to add.
+{% endhint %}
+
+<figure><img src="../../../../../.gitbook/assets/image (1925).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
