@@ -42,11 +42,29 @@ Navigate to **Settings | Subscription** and click the **Environments** tab.
 
 On the **Environments** tab, click **Add Environment**.
 
-<figure><img src="../../../../../.gitbook/assets/image (1902).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1902).png" alt="Clicking ‘Add Environment’" width="563"><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+**Note**
 
+The **Add Environment** button is greyed out in the following scenarios:
 
-&#x20;
+* Once the number of Environments allowed by the license has been used. In this scenario, you will need to either [Edit](edit-environment.md) or [Unlink](unlink-environment.md) an Environment.
+* Once the number of devices covered by the license has been allocated across all Environments. In this scenario, you will need to either [Edit](edit-environment.md) or [Unlink](unlink-environment.md) an Environment to free up device licenses before the **Add Environment** button becomes available again.
+* During a trial. Trial customers cannot add or manage environments.
+{% endhint %}
+{% endstep %}
+
+{% step %}
+### Complete the 'Add Environment' screen
+
+On the **Add Environment** screen, enter a unique name in the **Environment Name** field.
+
+<figure><img src="../../../../../.gitbook/assets/image (1903).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+###
 
 
 {% endstep %}
