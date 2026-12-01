@@ -51,17 +51,10 @@ If you need more devices, you can [request additional licenses](../subscription-
 
 If you also manage multiple Cloud Companies, any companies managing the licenses on behalf of other Cloud Companies will have a green key shown beside them on the **Select the Company You Want to Sign In To** screen.
 
-<figure><img src="../../../../../.gitbook/assets/image (1885).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1885).png" alt="‘Select the Company You Want to Sign In To’ screen showing a green key beside Cloud Companies that manage licenses on behalf of other companies" width="563"><figcaption></figcaption></figure>
 
+From the Environments tab, you can:
 
-
-
-
-
-
-
-
-&#x20;
-
-
-
+* [Add an Environment](add-environment.md)
+* [Edit an Environment](edit-environment.md)
+* [Unlink an Environment](unlink-environment.md)
