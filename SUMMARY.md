@@ -223,7 +223,7 @@
           * [Upgrade your Patch My PC Cloud License to Enterprise Premium](patch-my-pc-cloud/manage/settings/subscription/license/upgrade-enterprise-premium.md "Upgrade to Enterprise Premium")
           * [Manage your License Key in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/license/license-key.md "License Key")
           * [Request a Quote for a Patch My PC Cloud Subscription](patch-my-pc-cloud/manage/settings/subscription/license/request-quote.md "Request a Quote")
-          * [Request Additional Patch My PC Cloud Licenses](patch-my-pc-cloud/manage/settings/subscription/license/request-additional-licenses.md "Request Additional Licenses")
+          * [Request Additional Patch My PC Cloud Devices](patch-my-pc-cloud/manage/settings/subscription/license/request-additional-devices.md "Request Additional Devices")
         * [View the Product Limits for each Patch My PC Cloud Subscription Level](patch-my-pc-cloud/manage/settings/subscription/view-product-limits.md "View Product Limits")
         * [View the Features of each Patch My PC Cloud Subscription Level](patch-my-pc-cloud/manage/settings/subscription/view-features.md "View Features")
         * [Subscription Plans in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/subscription-plans/README.md "Subscription Plans")

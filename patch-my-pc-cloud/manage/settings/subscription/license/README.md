@@ -7,4 +7,4 @@ From the **Subscriptions** page you can perform the following management-related
 * [Upgrade to Enterprise Premium](upgrade-enterprise-premium.md)
 * [Manage Your Patch My PC Cloud License Key](license-key.md)
 * [Request a Quote for a Cloud Subscription](request-quote.md)
-* [Request additional Cloud Licenses](request-additional-licenses.md)
+* [Request additional Cloud Licenses](request-additional-devices.md)

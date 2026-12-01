@@ -26,13 +26,42 @@ The _Environments_ feature is not the same as multi-tenant management. The _Envi
 Also, the **Environments** tab will not be shown until you complete [License Validation](../subscription-plans/license-validation/validate-ownership.md) for this PMPC Cloud Company.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/image (1883).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1883).png" alt="‘Environments’ tab" width="563"><figcaption></figcaption></figure>
+
+The **Environments** tab shows the following information:
+
+* **Environment Capacity -** Shows the license type.
+* **Devices -** Shows the total number of devices this license covers, as well as:
+  * **Allocated –** The number of devices out of the total that are currently allocated to a Cloud Company
+  * **Pending -** The number of devices out of the total that have been allocated to a Cloud Company that has been invited to join this Cloud Company, but for which the invitation is pending.
+  * **Available -** The number of devices out of the total that are currently not allocated to a Cloud Company
+* **Environments -** Shows the total number of Environments (each Cloud Company is classed as an Environment) that are currently using this Cloud License.
+
+{% hint style="info" %}
+**Note**
+
+The total number of Environments you can manage for a single license key depends on both your subscription level and the number of devices purchased. The number of devices managed across all Environments cannot exceed the total number of devices covered by the license.
+{% endhint %}
+
+{% hint style="success" %}
+**Tip**
+
+If you need more devices, you can [request additional licenses](../subscription-plans/license/request-additional-devices.md).
+{% endhint %}
+
+If you also manage multiple Cloud Companies, any companies managing the licenses on behalf of other Cloud Companies will have a green key shown beside them on the **Select the Company You Want to Sign In To** screen.
+
+<figure><img src="../../../../../.gitbook/assets/image (1885).png" alt=""><figcaption></figcaption></figure>
 
 
 
 
 
 
+
+
+
+&#x20;
 
 
 
