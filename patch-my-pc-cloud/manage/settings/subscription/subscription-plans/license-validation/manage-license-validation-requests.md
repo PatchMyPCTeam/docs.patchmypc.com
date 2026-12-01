@@ -52,10 +52,26 @@ Either click **Approve** or **Decline**.
 {% endstep %}
 
 {% step %}
-### Click Approve
+### Either click 'Approve'
 
 Click **Approve** if you recognize the Cloud Company and are happy for the person submitting the request to assign it to this Cloud Company. The **Request Approved** screen is displayed, confirming your decision and providing additional information. The user submitting the License Validation request will receive the [License Validation Request Approved](../../technical-references/example-license-validation-emails/license-validation-request-approved.md) email informing them that their validation request has been approved and that they are now responsible for managing the license.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1809).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (1809).png" alt="‘Request Approved’ screen" width="563"><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Or click 'Decline'
+
+Click **Decline** if you do not recognize the Cloud Company or do not want it to manage the license. The **Request Declined** screen is displayed, confirming your decision and providing additional information.
+
+<figure><img src="../../../../../../.gitbook/assets/image (1848).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
+
+&#x20;
 {% endstep %}
 {% endstepper %}
