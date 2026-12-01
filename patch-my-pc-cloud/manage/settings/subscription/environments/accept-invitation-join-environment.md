@@ -41,14 +41,30 @@ Click **Review Invitation**, which opens a browser window prompting you to sign 
 
 Invitations expire after seven days. If you click **Review Invitation** on an expired invitation, you will see the **Request Expired** screen. You will need to request a new invitation so that you can accept.
 
-![](<../../../../../.gitbook/assets/image (1941).png>)
+!['Request Expired' screen](<../../../../../.gitbook/assets/image (1950).png>)
 {% endhint %}
+
+<figure><img src="../../../../../.gitbook/assets/image (1972).png" alt=""><figcaption></figcaption></figure>
+
+??
+{% endstep %}
+
+{% step %}
+###
 
 
 {% endstep %}
 {% endstepper %}
 
+??
 
+
+
+{% stepper %}
+{% step %}
+
+{% endstep %}
+{% endstepper %}
 
 
 
