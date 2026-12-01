@@ -40,39 +40,4 @@ Once your Cloud Company that should have license management capabilities has had
 
 Once you click **Submit**, we check that the email address of the person submitting the License Validation request matches the License Owners we have on record.
 
-Depending on the outcome, we display one of the following validation status messages:
-
-* [License Validation Has Been Completed Successfully](validation-status/license-validation-completed-successfully.md)
-* [Validation Pending](validation-status/validation-pending.md)
-* [License Validation Pending](validation-status/license-validation-pending.md)
-* [License Already in Use](validation-status/license-already-use.md)
-* [Validation Declined](validation-status/validation-declined.md)
-* [Validation Request Couldn’t Be Sent](validation-status/validation-request-not-sent.md)
-* [Validation Request Expired](validation-status/validation-request-expired.md)
-
-Whilst License Validation is in progress, if you are validating:
-
-* An existing Cloud Company, it will continue to function as normal.
-* A new Cloud Company, it will operate in Read-Only mode until you successfully complete License Validation.
-
-You will also see the following behaviors:
-
-* A persistent banner indicating the status of License Validation is shown at the top of Cloud Portal and is shown across all pages.
-* A banner on the **Home** page indicating the status of License Validation and any required action.
-* The **Subscription** page shows a more detailed status of License Validation and any available actions.
-* Various pop-ups are shown at user sign-in or immediately afterward to indicate important state changes with License Validation.
-* Various emails are sent to the License Owners, the user submitting the License Validation request, or affected Cloud Company administrators depending on the event.
-
-{% hint style="info" %}
-**Note**
-
-When submitting a License Validation request, you do not receive an email confirmation. You only receive an email when the License Owner acts on your License Validation request.
-{% endhint %}
-
-The License Validation request remains valid for seven days, after which time it expires. At this point (or if your request is declined), you can submit a new License Validation request.
-
-{% hint style="info" %}
-**Note**
-
-See [Manage License Validation Requests](manage-license-validation-requests.md) for more details.
-{% endhint %}
+Depending on the outcome, we display the relevant [validation status messages](validation-status/).
