@@ -60,9 +60,14 @@ Cloud Companies are not eligible if they already:
 {% endstep %}
 
 {% step %}
-###
+### Select the relevant Cloud Company, and Decline or Accept
 
+Select the relevant Cloud Company, then either:
 
+* Click **Decline** or ignore the invitation to reject it.
+* Check the **Accept all terms and Conditions** checkbox, followed by **Accept Invitation** to accept it.
+
+<figure><img src="../../../../../.gitbook/assets/image (1990).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
