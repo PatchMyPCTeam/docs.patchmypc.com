@@ -64,7 +64,29 @@ Click **Approve** if you recognize the Cloud Company and are happy for the perso
 
 Click **Decline** if you do not recognize the Cloud Company or do not want it to manage the license. The **Request Declined** screen is displayed, confirming your decision and providing additional information.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1848).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (1848).png" alt="‘Request Declined’ screen" width="563"><figcaption></figcaption></figure>
+
+The user submitting the License Validation request will receive the [License Validation Request Declined](../../technical-references/example-license-validation-emails/license-validation-request-declined.md) email informing them that their validation request has been declined and they cannot co-manage the license.
+
+They will also be able to resubmit a new License Validation request if they disagree with their request being declined.
+
+{% hint style="info" %}
+**Note**
+
+Up to three License Validation requests can be submitted in a 24-hour period. If someone tries to submit more, they will be prevented and see the following:
+
+**You’ve reached the maximum number of send validation attempts. Please try again later.**
+{% endhint %}
+
+Also, if the license has more than one License Owner, only the first approved response is recorded. If either:
+
+* One License Owner has already responded to a License Validation request and a second License Owner then responds to the same request
+
+or
+
+* A License Owner changes their mind and tries to click a different option on the License Validation request they previously actioned, then the **Request Already Processed** screen is displayed.
+
+<figure><img src="../../../../../../.gitbook/assets/image (1855).png" alt=""><figcaption></figcaption></figure>
 
 
 
