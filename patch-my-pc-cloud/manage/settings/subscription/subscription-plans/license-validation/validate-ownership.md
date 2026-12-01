@@ -11,3 +11,15 @@ Please do not share links to these docs with others outside of the Private Previ
 
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
+
+The **Validate License Ownership** screen is used to submit a license validation request. It is shown when you click **Learn More** beside the **License Validation Required** banner/section on the **Home** page.
+
+{% hint style="info" %}
+**Note**
+
+See [Overview of License Validation](overview.md) for more information about the **License Validation Required** banner/section.
+{% endhint %}
+
+<figure><img src="../../../../../../.gitbook/assets/image (1717).png" alt=""><figcaption></figcaption></figure>
+
+&#x20;
