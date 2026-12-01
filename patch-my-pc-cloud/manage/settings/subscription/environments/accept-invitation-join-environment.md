@@ -44,9 +44,19 @@ Invitations expire after seven days. If you click **Review Invitation** on an ex
 !['Request Expired' screen](<../../../../../.gitbook/assets/image (1950).png>)
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/image (1972).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1972).png" alt="‘Environment Invitation’ screen" width="563"><figcaption></figcaption></figure>
 
-??
+{% hint style="info" %}
+**Note**
+
+A Cloud Company can be linked as an Environment only when eligible.
+
+Cloud Companies are not eligible if they already:
+
+* Manage another license and have their own Environments.
+* Have an association with an MSP Plus license (applies to both Parent and Child customers.
+* Invited a user who does not hold the **Full Admin** or **License Admin** user roles.
+{% endhint %}
 {% endstep %}
 
 {% step %}
