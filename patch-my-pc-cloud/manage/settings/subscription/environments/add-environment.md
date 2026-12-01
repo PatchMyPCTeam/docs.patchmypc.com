@@ -102,19 +102,35 @@ Likewise, if you have unused Environments, you can [Unlink](unlink-environment.m
 
 The **Success – Invitation sent successfully** notification is displayed and the **Environments** tab refreshes to show the newly invited company with a **Status** of **Pending**.
 
-<figure><img src="../../../../../.gitbook/assets/image (1939).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1939).png" alt="‘Success’ notification and the ‘Environments’ tab updating" width="563"><figcaption></figcaption></figure>
 
+The user who was sent the invite will receive an email with the subject **You’ve Been Invited to Connect a Company**.
 
-{% endstep %}
+{% hint style="info" %}
+**Note**
 
-{% step %}
-### ??
-
-
+See [Example ‘You’ve Been Invited to Connect a Company’ Email](../technical-references/example-environments-emails/you-been-invited-connect-company.md) for an example.?
+{% endhint %}
 {% endstep %}
 {% endstepper %}
 
+Whilst the invite is in a **Pending** state, you have the option of clicking the ellipsis beside it (“**⋮**”) and selecting one of the following options:
 
+* **Copy invitation link –** Click this to copy the invitation link, which you can then send to users through means other than email if they do not have a mailbox associated with their Entra ID (for example, an admin account).
+* **Resend invitation –** Click this to resend the invitation if the user has not received or has misplaced the original invitation.
+* **Delete invitation –** Click this if you want to delete the invitation.
+
+You will also notice the _history_ icon (“![](<../../../../../.gitbook/assets/image (1940).png>)”) beside any child environments, which, when you hover over it, displays a history of actions for the invite such as when it was sent, accepted, etc.
+
+***
+
+&#x20;\[CH1]So if I’ve already sent it and then delete the invitation, does the user get an email saying it’s been deleted, or if they try to accept the invitation I already sent, will they just get an error?
+
+&#x20;\[LB2][@Cliff](mailto:cliff@patchmypc.com) they won't get an email that the invite was deleted.
+
+&#x20;
+
+I think if they try to access it, it doesn't work anymore.
 
 
 
