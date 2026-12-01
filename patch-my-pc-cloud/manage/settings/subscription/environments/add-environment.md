@@ -60,13 +60,21 @@ The **Add Environment** button is greyed out in the following scenarios:
 
 On the **Add Environment** screen, enter a unique name in the **Environment Name** field.
 
-<figure><img src="../../../../../.gitbook/assets/image (1903).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (1903).png" alt="‘Add Environment’ screen" width="471"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
-###
+### Complete the '**Full Admin Email'** field
 
+In the **Full Admin Email** field, type the email address of a user in the Cloud Company you are inviting to share your license with who has been granted at least the [Full Admin](../../users/user-roles-reference.md) role.
+{% endstep %}
 
+{% step %}
+### Select the environment type
+
+From the **Environment Type** dropdown, select the environment type you are inviting.
+
+<figure><img src="../../../../../.gitbook/assets/image (1912).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
