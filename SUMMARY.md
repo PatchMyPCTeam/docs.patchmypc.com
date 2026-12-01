@@ -249,7 +249,7 @@
         * [Environments in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/environments/README.md "Environments")
           * [Overview of Environments in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/environments/overview.md "Overview of Environments")
           * [Add an Environment in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/environments/add-environment.md "Add an Environment")
-          * [Accepting an Invitation to join an Environment in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/environments/accepting-invitation-join-environment.md "Accepting an Invitation to join an Environment")
+          * [Accept an Invitation to join an Environment in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/environments/accept-invitation-join-environment.md "Accept an Invitation to join an Environment")
           * [Edit an Environment in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/environments/edit-environment.md "Edit an Environment")
           * [Unlink an Environment in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/environments/unlink-environment.md "Unlink an Environment")
         * [Technical references for Patch My PC Cloud Subscriptions](patch-my-pc-cloud/manage/settings/subscription/technical-references/README.md "Technical references")

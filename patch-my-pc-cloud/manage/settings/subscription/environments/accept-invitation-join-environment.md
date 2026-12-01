@@ -1,0 +1,54 @@
+# Accept an Invitation to join an Environment in Patch My PC Cloud
+
+_Applies to: Patch My PC Cloud_
+
+{% hint style="danger" %}
+**Private Preview**
+
+This feature is currently available only through an invitation-only Private Preview, as both the feature and the documentation are under development, incomplete, and subject to change.
+
+Please do not share links to these docs with others outside of the Private Preview.
+
+Once this feature is released, it will be announced, and this banner will be removed.
+{% endhint %}
+
+When a Cloud Company [invites](add-environment.md#to-add-an-environment) another Cloud Company to share its license key, the invited user receives the **You’ve Been Invited to Connect a Company** email.
+
+{% hint style="info" %}
+**Note**
+
+See [Example "You’ve Been Invited to Connect a Company" Email](../technical-references/example-environments-emails/you-been-invited-connect-company.md) for an example.
+{% endhint %}
+
+If you accept the invitation, your Cloud Company can use the license allocation provided by the Cloud Company managing the license.
+
+## To review the invitation
+
+{% stepper %}
+{% step %}
+### Open the invitation email
+
+Open the **You’ve Been Invited to Connect a Company** email.
+{% endstep %}
+
+{% step %}
+### Click 'Review Invitation'
+
+Click **Review Invitation**, which opens a browser window prompting you to sign in to your Cloud Company (if you are not already), followed by the **Environment Invitation** screen showing a list of Cloud Companies in which you are at least a Full Admin and from which you can choose to attach to the Cloud Company you are being invited to attach to.
+
+{% hint style="info" %}
+Note
+
+Invitations expire after seven days. If you click Review Invitation on an expired invitation, you will see the Request Expired screen. See “Validation Request Expired” \<LINK> for more information.
+
+![](<../../../../../.gitbook/assets/image (1941).png>)
+{% endhint %}
+
+
+{% endstep %}
+{% endstepper %}
+
+
+
+
+
