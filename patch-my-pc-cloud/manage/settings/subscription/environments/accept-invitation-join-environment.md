@@ -76,4 +76,11 @@ You are signed in to the Cloud Portal of the Cloud Company that accepted the inv
 * **Environment Status** section, which shows **Connected** to indicate this Cloud Company’s subscription is connected to another Cloud Company.
 * **Allocated Devices** to show the number of devices allocated to this Cloud Company from the connected Cloud Company.
 
-<figure><img src="../../../../../.gitbook/assets/image (2004).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (2004).png" alt="‘Subscription’ page updating on the Cloud Company that accepted the invitation" width="563"><figcaption></figcaption></figure>
+
+Once an invitation has been accepted, the **Devices** and **Environments** sections of the **Environments** tab in the Cloud Company that sent the invite are updated. The **Status** of the invited Cloud Company that has accepted the invitation is also updated to **Active**.
+
+<figure><img src="../../../../../.gitbook/assets/image (2031).png" alt=""><figcaption></figcaption></figure>
+
+
+
