@@ -77,8 +77,12 @@ Up to three License Validation requests can be submitted in a 24-hour period. If
 
 **You’ve reached the maximum number of send validation attempts. Please try again later.**
 {% endhint %}
+{% endstep %}
+{% endstepper %}
 
-Also, if the license has more than one License Owner, only the first approved response is recorded. If either:
+## Multiple License Owners
+
+If the license has more than one License Owner, only the first approved response is recorded. If either:
 
 * One License Owner has already responded to a License Validation request and a second License Owner then responds to the same request
 
@@ -86,14 +90,10 @@ or
 
 * A License Owner changes their mind and tries to click a different option on the License Validation request they previously actioned, then the **Request Already Processed** screen is displayed.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1855).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (1855).png" alt="‘Request Already Processed’ screen" width="563"><figcaption></figcaption></figure>
 
+## Request Expired
 
+If a License Owner attempts to action a License Validation request that has expired, the **Request Expired** screen is shown.
 
-
-
-
-
-&#x20;
-{% endstep %}
-{% endstepper %}
+<figure><img src="../../../../../../.gitbook/assets/image (1866).png" alt=""><figcaption></figcaption></figure>
