@@ -20,9 +20,14 @@ Click **Close** to dismiss this screen once you have noted our email address.
 
 You will continue to be prompted to complete License Validation and see the **License validation is required** banner at the top of the Cloud Portal.
 
-<figure><img src="../../../../../../../.gitbook/assets/image (2046).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/image (2046).png" alt="‘License Validation Required’ prompts" width="563"><figcaption></figcaption></figure>
 
+Once you have worked with our Sales team to confirm the rightful License Owner, you can then [submit a License Validation request](../validate-ownership.md#to-submit-a-license-validation-request).
 
+{% hint style="info" %}
+**Note**
 
+For existing customers, your Cloud Company will continue to function normally until License Validation is completed.
 
-
+For new customers, your Cloud Company will stay in Read-Only mode until you successfully complete License Validation.
+{% endhint %}
