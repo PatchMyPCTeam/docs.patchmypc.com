@@ -11,3 +11,10 @@ Please do not share links to these docs with others outside of the Private Previ
 
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
+
+If we do not currently have a License Owner on record, you will see the **Validation Request Couldn’t Be Sent** screen stating that we do not have a License Owner on file and requesting that you contact us using the provided email.
+
+Click **Close** to dismiss this screen once you have noted our email address.
+
+<figure><img src="../../../../../../../.gitbook/assets/image (2044).png" alt=""><figcaption></figcaption></figure>
+
