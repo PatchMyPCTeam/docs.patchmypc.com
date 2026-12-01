@@ -48,12 +48,14 @@ The request email contains all the relevant details you need to confirm whether 
 
 Either click **Approve** or **Decline**.
 
-<figure><img src="../../../../../../.gitbook/assets/image (1726).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (1726).png" alt="‘Approve’ or ‘Decline’" width="534"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
-###
+### Click Approve
 
+Click **Approve** if you recognize the Cloud Company and are happy for the person submitting the request to assign it to this Cloud Company. The **Request Approved** screen is displayed, confirming your decision and providing additional information. The user submitting the License Validation request will receive the [License Validation Request Approved](../../technical-references/example-license-validation-emails/license-validation-request-approved.md) email informing them that their validation request has been approved and that they are now responsible for managing the license.
 
+<figure><img src="../../../../../../.gitbook/assets/image (1809).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
