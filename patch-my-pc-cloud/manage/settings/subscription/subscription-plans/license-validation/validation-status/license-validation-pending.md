@@ -20,6 +20,12 @@ The first Cloud Company (Company A) will [submit a License Validation request](.
 
 If a second Cloud Company (Company B), is using the same license key as Company A,  the **License Validation Pending** screen is displayed, stating that because another Cloud Company (Company A) has already submitted a License Validation request for this license to the License Owners, and because only one request can be in progress at a time, another License Validation request from Company B for the same license key has not been submitted.
 
+<figure><img src="../../../../../../../.gitbook/assets/image (2089).png" alt=""><figcaption></figcaption></figure>
+
+
+
+\*\*\*
+
 <figure><img src="../../../../../../../.gitbook/assets/image (2087).png" alt="‘License Validation Pending’ screen" width="563"><figcaption></figcaption></figure>
 
 When you click **Close**, the **Home** page updates to show **License Validation Pending**, and the banner changes to **License validation has been requested by another Cloud Company and is awaiting review by the license owner**.
