@@ -28,17 +28,46 @@ See [License Validation Pending](license-validation-pending.md) for more informa
 
 When you click **Close**, the **License Validation Pending** section appears on the **Home** page along with the **A license validation request is pending** banner.
 
-<figure><img src="../../../../../../../.gitbook/assets/image (2068).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/image (2068).png" alt="" width="563"><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+**Note**
 
+If you are performing License Validation for an existing Cloud Company, it will continue to function normally whilst a Validation Request is Pending.
 
+However, if you are performing License Validation for a new Cloud Company, it will remain in Read-Only mode until License Validation is successfully completed.
+{% endhint %}
 
+What happens next depends on whether the License Validation request is:
 
+* [Approved](validation-pending.md#approved)
+* [Declined](validation-pending.md#declined)
+* [Expires](validation-pending.md#expires)
 
+## Approved
 
+If either the License Owner approves your License Validation request or the email address of the user used to submit a License Validation request for a Patch My PC (PMPC) Cloud Company matches the License Owner we have on record, then you will see the behavior detailed in [License Validation Has Been Completed Successfully](license-validation-completed-successfully.md).
 
+## Declined
 
+If the License Owner declines your License Validation request, you will see the behavior detailed in [License Validation Declined](validation-declined.md).
 
+{% hint style="info" %}
+**Note**
 
+If a License Validation request is declined for an existing Cloud Company, it will continue to function normally.
 
+However, if a License Validation request is declined for a new Cloud Company, it will remain in Read-Only mode until License Validation is successfully completed.
+{% endhint %}
 
+## Expires
+
+If the License Owner does not approve your License Validation request within seven days, it expires, and you will see the behavior detailed in [Validation Request Expired](validation-request-expired.md).
+
+{% hint style="info" %}
+**Note**
+
+If a License Validation request is declined for an existing Cloud Company, it will continue to function normally.
+
+However, if a License Validation request is declined for a new Cloud Company, it will remain in Read-Only mode until License Validation is successfully completed.
+{% endhint %}
