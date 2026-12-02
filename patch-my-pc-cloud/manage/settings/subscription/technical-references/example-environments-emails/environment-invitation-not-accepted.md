@@ -16,4 +16,4 @@ Whenever a Patch My PC (PMPC) Cloud Company [adds another Cloud Company as an En
 
 If they click [Decline](../../environments/accept-invitation-join-environment.md#to-review-an-invitation) when reviewing the invitation, or if the invitation expires (after seven days), any Full Admins at the Cloud Company that sent the invitation will receive the **Environment Invitation Not Accepted** email, similar to the example below.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2139).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2139).png" alt="Example ‘Environment Invitation Not Accepted’ email" width="425"><figcaption></figcaption></figure>
