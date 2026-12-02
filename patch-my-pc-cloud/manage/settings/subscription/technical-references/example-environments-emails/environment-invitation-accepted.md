@@ -16,5 +16,10 @@ Whenever a Patch My PC (PMPC) Cloud Company [adds another Cloud Company as an En
 
 If they click [Accept Invitation](../../environments/accept-invitation-join-environment.md#to-review-an-invitation), any Full Admins at the Cloud Company that sent the invitation will receive the **Environment Invitation Accepted** email, similar to the example below.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2137).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2137).png" alt="Example ‘Environment Invitation Accepted’ email" width="509"><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+**Note**
+
+See [Accept an Invitation to join an Environment](../../environments/accept-invitation-join-environment.md) for details of how to accept the invitation.
+{% endhint %}
