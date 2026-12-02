@@ -32,5 +32,10 @@ Click through the wizard to gain an overview of the _Environments_ feature. When
 
 You will also notice that the banner message at the top of the Cloud Portal has changed to **License validation completed successfully**.
 
-<figure><img src="../../../../../../../.gitbook/assets/image (2084).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/image (2084).png" alt="‘License validation completed successfully’ popup" width="421"><figcaption></figcaption></figure>
 
+On the **Subscription** page, your email address is listed under the **License Owner** section on the **Subscription Plans** tab, and the new **Environments** tab is visible.
+
+The user who submitted the License Validation request will also receive the [License Validation Request Approved](../../../technical-references/example-license-validation-emails/license-validation-request-approved.md) email, confirming their request was approved.
+
+The License Owners will receive the [License Ownership Updated](../../../technical-references/example-license-validation-emails/license-ownership-updated.md) email so they know the validated user has been added to the list of License Owners for this license key.
