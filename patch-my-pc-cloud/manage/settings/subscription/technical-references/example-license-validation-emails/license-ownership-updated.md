@@ -12,3 +12,6 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
+Whenever the License Ownership for a Patch My PC (PMPC) Cloud License that is shared by multiple Cloud Companies is successfully updated, the **License Ownership Updated** email similar to the example below is sent to all **Full Admins** we have on file.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2122).png" alt=""><figcaption></figcaption></figure>
