@@ -20,7 +20,7 @@ Depending on the outcome, we display one of the following validation status mess
 * [Validation Pending](validation-pending.md)
 * [License Validation Pending](license-validation-pending.md)
 * [License Already in Use](license-already-use.md)
-* [Validation Declined](validation-declined.md)
+* [License Validation Request Declined](license-validation-request-declined.md)
 * [Validation Request Couldn’t Be Sent](validation-request-not-sent.md)
 * [Validation Request Expired](validation-request-expired.md)
 

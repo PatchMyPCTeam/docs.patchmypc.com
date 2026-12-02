@@ -50,7 +50,7 @@ If either the License Owner approves your License Validation request or the emai
 
 ## Declined
 
-If the License Owner declines your License Validation request, you will see the behavior detailed in [License Validation Declined](validation-declined.md).
+If the License Owner declines your License Validation request, you will see the behavior detailed in [License Validation Declined](license-validation-request-declined.md).
 
 {% hint style="info" %}
 **Note**
