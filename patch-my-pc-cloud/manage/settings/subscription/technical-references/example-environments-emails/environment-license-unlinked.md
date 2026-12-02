@@ -14,7 +14,7 @@ Once this feature is released, it will be announced, and this banner will be rem
 
 If a Patch My PC (PMPC) Cloud Company whose license is managed by another Cloud Company successfully changes its license key, it is automatically unlinked from the Cloud Company that was managing it.
 
-For example, Company A has added Company B as an Environment. But Company B has now successfully changed its license key. In this scenario, any **Full Admins** at Company A (which added Company B as an Environment) are sent the “Environment License Unlinked ” email, similar to the example below.
+For example, Company A has added Company B as an Environment. But Company B has now successfully changed its license key. In this scenario, any **Full Admins** at Company A (which added Company B as an Environment) are sent the “Environment License Unlinked ” email, similar to the example below, so they know Company B has unlinked from them.
 
 <figure><img src="../../../../../../.gitbook/assets/image (2123).png" alt="Example ‘Environment License Unlinked’ email" width="478"><figcaption></figcaption></figure>
 
