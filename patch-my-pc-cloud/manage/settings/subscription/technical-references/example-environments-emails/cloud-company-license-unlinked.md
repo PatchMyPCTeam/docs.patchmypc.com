@@ -16,5 +16,10 @@ Whenever a Patch My PC (PMPC) Cloud Company is [unlinked](../../environments/unl
 
 For example, Company A has previously added Company B as an Environment. But now Company A decides to unlink Company B. In this scenario, any **Full Admins** at Company B receive this email so they know Company A has unlinked them.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2127).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2127).png" alt="Example ‘Cloud Company License Unlinked’ email" width="563"><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+**Note**
+
+See [Unlink an Environment](../../environments/unlink-environment.md) for more details about this email.
+{% endhint %}
