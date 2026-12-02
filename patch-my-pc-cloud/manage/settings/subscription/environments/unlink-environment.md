@@ -34,7 +34,7 @@ Sign in to the relevant Cloud Company that added the additional Cloud Company.
 {% endstep %}
 
 {% step %}
-### Navigate to the 'Environments' tab.
+### Navigate to the 'Environments' tab
 
 Navigate to **Settings | Subscription** and click the **Environments** tab.
 {% endstep %}
@@ -44,7 +44,17 @@ Navigate to **Settings | Subscription** and click the **Environments** tab.
 
 On the **Environments** tab, click the ellipsis (“**⋮**”) beside the relevant environment and select **Unlink environment**.
 
-<figure><img src="../../../../../.gitbook/assets/image (2054).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (2054).png" alt="Clicking ‘Unlink environment’" width="563"><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Complete the 'Reason' field and click Confirm
+
+On the **Unlink Environment** screen, complete the **Reason** field with the reason for unlinking, then click **Confirm**.
+
+<figure><img src="../../../../../.gitbook/assets/image (2062).png" alt=""><figcaption></figcaption></figure>
+
+
 {% endstep %}
 {% endstepper %}
 
@@ -54,21 +64,7 @@ On the **Environments** tab, click the ellipsis (“**⋮**”) beside the relev
 
 
 
-On the Environments tab, click the ellipsis (“⋮”) beside the relevant environment and select **Unlink environment**
 
-
-
-
-
-\[CH1] \[LB2] .
-
-***
-
-&#x20;\[CH1]Why not just “Unlink” for consistency?
-
-&#x20;\[LB2]Fair point. we can consider changing it after private preview.
-
-CC: [@Kateryna Havrysh](mailto:kateryna.havrysh@patchmypc.com)
 
 
 
