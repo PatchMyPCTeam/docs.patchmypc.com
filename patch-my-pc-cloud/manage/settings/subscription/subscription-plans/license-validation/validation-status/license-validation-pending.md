@@ -48,19 +48,21 @@ You can only submit a maximum of three License Validation requests in a 24-hour 
 
 If the License Owners approve the License Validation request submitted by Company A, in Company B, the **License Validation Updated** screen is shown, stating that this license key has already been validated for a different Cloud Company by the License Owners whose obfuscated email address is shown, and that the license key is now managed by a different Cloud Company.
 
-<figure><img src="../../../../../../../.gitbook/assets/image (2090).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/image (2090).png" alt="‘License Validation Updated’ screen" width="563"><figcaption></figcaption></figure>
 
+The banner at the top of the Cloud Portal also updates to:
 
+**The license in use by this Cloud Company has been validated by another Cloud Company.**
 
+{% hint style="info" %}
+**Note**
 
+Even though the license has been validated and is now managed by another company (Company A in this example), this Cloud Company’s functionality (Company B in this example) is not affected.
+{% endhint %}
 
+Also, the License Owners in Company B will receive the [License Ownership Updated](../../../technical-references/example-license-validation-emails/license-ownership-updated.md) email, but this time it will state that license management has been transferred to a different company.
 
+At this point, Company B can either:
 
-
-
-
-
-
-
-
-
+* Contact the License Owners and request that their Cloud Company (Company B) be added as an [Environment](../../../environments/overview.md) of the Cloud Company that is now responsible for managing this license key (Company A).
+* [Reclaim the license](../reclaim-license.md) if they believe this is a mistake and that they should be managing the license.
