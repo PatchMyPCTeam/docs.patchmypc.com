@@ -14,7 +14,27 @@ Once this feature is released, it will be announced, and this banner will be rem
 
 If the email address of the account used to submit the License Validation request does not match the License Owner we have on record, after submitting the License Validation request, you will see the **Validation Pending** screen stating that the request has been sent to the License Owners we have on file for review.
 
-<figure><img src="../../../../../../../.gitbook/assets/image (2064).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/image (2064).png" alt="‘Validation Pending’ screen" width="563"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+**Note**
+
+You will be unable to submit a new License Validation request until either the current request is declined or expires after seven days.
+
+If another Cloud Company using the same PMPC Cloud license has already submitted a License Validation request, the **License Validation Pending** screen will appear instead.&#x20;
+
+See [License Validation Pending](license-validation-pending.md) for more information.
+{% endhint %}
+
+When you click **Close**, the **License Validation Pending** section appears on the **Home** page along with the **A license validation request is pending** banner.
+
+<figure><img src="../../../../../../../.gitbook/assets/image (2068).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
 
 
 
