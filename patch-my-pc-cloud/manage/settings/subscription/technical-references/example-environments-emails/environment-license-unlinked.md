@@ -16,13 +16,10 @@ If a Patch My PC (PMPC) Cloud Company whose license is managed by another Cloud 
 
 For example, Company A has added Company B as an Environment. But Company B has now successfully changed its license key. In this scenario, any **Full Admins** at Company A (which added Company B as an Environment) are sent the “Environment License Unlinked ” email, similar to the example below.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2123).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2123).png" alt="Example ‘Environment License Unlinked’ email" width="478"><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+**Note**
 
-
-
-
-
-
-
-
+See [Use a Different License Key](../../subscription-plans/license/license-key.md#use-a-different-license-key) for more details about this email.
+{% endhint %}
