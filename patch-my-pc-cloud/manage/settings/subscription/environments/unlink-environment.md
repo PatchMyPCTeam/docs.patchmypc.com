@@ -48,17 +48,17 @@ On the **Environments** tab, click the ellipsis (“**⋮**”) beside the relev
 {% endstep %}
 
 {% step %}
-### Complete the 'Reason' field and click Confirm
+### Complete the 'Reason' field and click 'Unlink'
 
-On the **Unlink Environment** screen, complete the **Reason** field with the reason for unlinking, then click **Confirm**.
+On the **Unlink Environment** screen, complete the **Reason** field with the reason for unlinking, then click **Unlink**.
 
-<figure><img src="../../../../../.gitbook/assets/image (2062).png" alt=""><figcaption></figcaption></figure>
-
-
+<figure><img src="../../../../../.gitbook/assets/image (2062).png" alt="Completing the ‘Reason’ field and clicking ‘Unlink’" width="523"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
+The **Success - Environment unlinked successfully** notification is shown.
 
+<figure><img src="../../../../../.gitbook/assets/image (2063).png" alt=""><figcaption></figcaption></figure>
 
 
 
