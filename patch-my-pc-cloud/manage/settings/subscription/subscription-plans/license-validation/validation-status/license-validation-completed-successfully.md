@@ -26,7 +26,11 @@ When you click **Continue**, the **Welcome to Environments** wizard appears, pro
 See [Overview of Environments](../../../environments/overview.md) for more information.
 {% endhint %}
 
-<figure><img src="../../../../../../../.gitbook/assets/image (2083).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/image (2083).png" alt="‘Welcome to Environments’ popup" width="563"><figcaption></figcaption></figure>
 
+Click through the wizard to gain an overview of the _Environments_ feature. When you click **Get Started**, the **Subscriptions** tab is shown, and the wizard continues to provide an overview of the feature.
 
+You will also notice that the banner message at the top of the Cloud Portal has changed to **License validation completed successfully**.
+
+<figure><img src="../../../../../../../.gitbook/assets/image (2084).png" alt=""><figcaption></figcaption></figure>
 
