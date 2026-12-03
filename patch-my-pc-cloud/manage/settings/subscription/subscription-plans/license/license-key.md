@@ -103,14 +103,6 @@ The **Edit License** screen is shown, prompting you to enter the new license key
 
 {% endhint %}
 
-
-
-
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (3573).png" alt="&#x27;License Screen&#x27; showing providing details of your current license" width="563"><figcaption></figcaption></figure>
-
 To enter a new license key, paste/type it into the **Enter License Key** field, then click **Activate Now**
 
 {% hint style="info" %}
