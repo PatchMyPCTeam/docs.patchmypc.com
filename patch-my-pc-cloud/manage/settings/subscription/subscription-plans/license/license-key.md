@@ -42,15 +42,15 @@ Click your license key.
 
 <figure><img src="../../../../../../.gitbook/assets/image (2169).png" alt=""><figcaption></figcaption></figure>
 
-
-
-
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (4221).png" alt="Clicking your license key" width="212"><figcaption></figcaption></figure>
-
 The **Success - License Key copied** notification is shown.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2170).png" alt=""><figcaption></figcaption></figure>
+
+\*\*\*\*\*
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (4220).png" alt="The &#x27;Success - License Key copied&#x27; notification is shown" width="563"><figcaption></figcaption></figure>
 
