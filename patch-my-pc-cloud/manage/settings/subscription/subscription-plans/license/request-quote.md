@@ -17,12 +17,18 @@ You can request a quote for whichever Patch My PC (PMPC) Cloud subscription leve
 * [Enterprise Plus subscription](request-quote.md#requesting-a-quote-for-an-enterprise-plus-subscription)
 * [Enterprise Premium subscription](request-quote.md#requesting-a-quote-for-an-enterprise-premium-subscription)
 
-### Requesting a quote for an Enterprise Plus subscription
+## To request a quote for an Enterprise Plus subscription
 
 To request a quote for an Enterprise Plus subscription:
 
-1. Navigate to **Settings | Subscription**
+1. Navigate to **Settings | Subscription | Subscription Plan**
 2. Click **Request a Quote** under **Enterprise Plus**
+
+<figure><img src="../../../../../../.gitbook/assets/image (2189).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (3593).png" alt="Clicking ‘Request a Quote’ under ‘Enterprise Plus’" width="563"><figcaption></figcaption></figure>
 
@@ -36,7 +42,7 @@ To request a quote for an Enterprise Plus subscription:
 
 A member of our Sales Team will review your request and email the quote to you at the email address you have provided.
 
-### Requesting a quote for an Enterprise Premium subscription
+## To request a quote for an Enterprise Premium subscription
 
 To request a quote for an Enterprise Premium subscription:
 
