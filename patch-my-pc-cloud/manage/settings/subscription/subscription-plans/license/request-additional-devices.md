@@ -14,8 +14,18 @@ Once this feature is released, it will be announced, and this banner will be rem
 
 If you determine you need additional licenses for your Patch My PC (PMPC) Cloud subscription, these can be requested as follows:
 
-1. Navigate to **Settings | Subscription**
-2. Under your current plan, click **Request More**
+1. Navigate to **Settings | Subscription | Subscription Plan**
+2. Under your current plan, click **Request Devices**
+
+<figure><img src="../../../../../../.gitbook/assets/image (2206).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (3557).png" alt="Clicking ‘Request More’ under your current plan" width="563"><figcaption></figcaption></figure>
 
