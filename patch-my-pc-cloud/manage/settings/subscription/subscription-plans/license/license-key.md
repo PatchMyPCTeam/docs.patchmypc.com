@@ -87,6 +87,20 @@ The **License Key** field updates to show the newly activated license.
 
 <figure><img src="../../../../../../.gitbook/assets/image (4226).png" alt="Updated &#x27;License Key&#x27; field" width="208"><figcaption></figcaption></figure>
 
+
+
+
+
+<figure><img src="../../../../../../.gitbook/assets/image (2208).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
+
+##
+
 ## To use a different License Key
 
 To enter a different license key:

@@ -17,17 +17,7 @@ If you determine you need additional licenses for your Patch My PC (PMPC) Cloud 
 1. Navigate to **Settings | Subscription | Subscription Plan**
 2. Under your current plan, click **Request Devices**
 
-<figure><img src="../../../../../../.gitbook/assets/image (2206).png" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (3557).png" alt="Clicking ‘Request More’ under your current plan" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2206).png" alt="Clicking &#x27;Request Devices&#x27;" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
@@ -35,7 +25,7 @@ If you determine you need additional licenses for your Patch My PC (PMPC) Cloud 
 If you have less than 90 days remaining on your subscription, you will be unable to request additional licenses to add to your current subscription. Instead, the text on the button will show as **Request a Quote** and you should [request a quote](../../license/request-quote.md) for a new subscription to include the increased number of devices.
 {% endhint %}
 
-3. On the **Request Devices** screen, verify your email address, then increase the number of devices you are currently licensed for to the required number, then click **Send Request**
+3. On the **Request Devices** screen, verify your email address, then increase the number of devices you are currently licensed for to the required number, then click **Send Request**.
 
 <figure><img src="../../../../../../.gitbook/assets/image (3558).png" alt="Completing the ‘Request Devices’ screen and clicking ‘Send Request’" width="563"><figcaption></figcaption></figure>
 
