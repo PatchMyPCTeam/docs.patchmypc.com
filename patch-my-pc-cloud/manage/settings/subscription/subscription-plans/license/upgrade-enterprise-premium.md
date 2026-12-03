@@ -22,8 +22,16 @@ To upgrade an existing Enterprise Plus subscription to an Enterprise Premium tri
 
 <figure><img src="../../../../../../.gitbook/assets/image (3591).png" alt="Clicking ‘Upgrade Now’" width="563"><figcaption></figcaption></figure>
 
-4. On the Subscriptions page, click either:
+4. On the **Subscription Plans** tab of the **Subscription** page, click either:
    1. [Start 30-day trial](../../../company-settings/sign-up-enterprise-premium-trial.md)
    2. [Request a Quote](../../license/request-quote.md) to request a quote for an Enterprise Premium subscription.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2152).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (3592).png" alt="‘Subscription’ page" width="563"><figcaption></figcaption></figure>

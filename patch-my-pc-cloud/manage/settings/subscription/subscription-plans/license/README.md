@@ -12,9 +12,9 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
-From the **Subscriptions** page you can perform the following management-related tasks for your Patch My PC (PMPC) Cloud license:
+From the **Subscriptions Plans** page you can perform the following management-related tasks for your Patch My PC (PMPC) Cloud license:
 
-* [Upgrade to Enterprise Premium](../../license/upgrade-enterprise-premium.md)
-* [Manage Your Patch My PC Cloud License Key](../../license/license-key.md)
-* [Request a Quote for a Cloud Subscription](../../license/request-quote.md)
-* [Request additional Cloud Licenses](../../license/request-additional-devices.md)
+* [Upgrade to Enterprise Premium](upgrade-enterprise-premium.md)
+* [Manage Your License Key](license-key.md)
+* [Request a Quote for a Cloud Subscription](request-quote.md)
+* [Request Additional Patch My PC Cloud Devices](request-additional-devices.md)
