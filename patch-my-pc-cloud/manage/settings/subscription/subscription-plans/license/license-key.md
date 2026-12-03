@@ -34,15 +34,13 @@ To view your current PMPC Cloud license key, click the _eye_ icon:
 
 Your full license key will then be shown:
 
-<figure><img src="../../../../../../.gitbook/assets/image (2162).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2162).png" alt="Full license key shown" width="220"><figcaption></figcaption></figure>
 
 
 
 
 
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (4219).png" alt="Full license key shown" width="197"><figcaption></figcaption></figure>
+\*\*\*
 
 ## To copy your License Key
 
