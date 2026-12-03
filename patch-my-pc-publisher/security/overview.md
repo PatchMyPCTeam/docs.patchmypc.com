@@ -1,4 +1,27 @@
-# Overview of Security in Patch My  PC Publisher
+---
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
+# Overview of Security in Patch My PC Publisher
 
 _Applies to: Patch My PC Publisher V3.x_
 
@@ -14,11 +37,11 @@ For a detailed walkthrough of our security model and catalog validation process,
 
 ## Industry Comparison Narrative
 
-Traditional third-party software packaging workflows often rely on implicit trust. An administrator downloads an installer from a vendor's website, performs limited validation, packages it, and deploys it.&#x20;
+Traditional third-party software packaging workflows often rely on implicit trust. An administrator downloads an installer from a vendor's website, performs limited validation, packages it, and deploys it.
 
 Whilst this process is common and generally well-intentioned, it typically depends on a single trust decision made at download time and may lack structured governance, repeatable validation controls, and separation of responsibilities.
 
-Patch My PC’s model replaces that single trust checkpoint with a controlled, repeatable validation pipeline. Instead of assuming integrity, it verifies it at multiple stages before content ever reaches a customer's environment.&#x20;
+Patch My PC’s model replaces that single trust checkpoint with a controlled, repeatable validation pipeline. Instead of assuming integrity, it verifies it at multiple stages before content ever reaches a customer's environment.
 
 This approach reflects modern supply chain security principles, in which integrity is treated as a continuously enforced condition rather than a one-time assumption.
 
@@ -28,7 +51,7 @@ By combining automation with structured oversight, Patch My PC reduces operation
 
 Patch My PC maintains a curated catalog. Updates are not submitted by external contributors and are not automatically ingested from public repositories. Each update is intentionally reviewed, validated, tested, and approved before release.
 
-This differs significantly from crowdsourced packaging models, where external contributors may introduce content into the update pipeline.&#x20;
+This differs significantly from crowdsourced packaging models, where external contributors may introduce content into the update pipeline.
 
 A curated approach reduces supply chain exposure by enforcing controlled release workflows, defined approval gates, and separation of duties throughout the catalog lifecycle.
 
@@ -44,7 +67,7 @@ For more information on why curated catalogs are more secure than community-base
 
 When a new third-party update is added to the catalog, the binary is downloaded directly from the vendor’s official distribution source.
 
-The original download URL and cryptographic file hash are recorded in the catalog metadata. This hash serves as the authoritative reference for later validation during publishing.&#x20;
+The original download URL and cryptographic file hash are recorded in the catalog metadata. This hash serves as the authoritative reference for later validation during publishing.
 
 Before release, binaries undergo malware and integrity validation. Files are uploaded to VirusTotal and scanned across dozens of antivirus engines.
 
@@ -66,7 +89,7 @@ This separation of duties reduces insider risk and strengthens release integrity
 
 Publisher retrieves the catalog over HTTPS on port 443 from `api.patchmypc.com`. Before the catalog is delivered, the API verifies the customer’s license to ensure only authorized customers can download it.
 
-Once downloaded, Publisher validates the catalog’s digital signature. The catalog CAB file is dual code-signed using a hardware-protected certificate.&#x20;
+Once downloaded, Publisher validates the catalog’s digital signature. The catalog CAB file is dual code-signed using a hardware-protected certificate.
 
 If the signature does not match Patch My PC’s trusted certificate, processing stops immediately, and the catalog is discarded.
 
@@ -78,7 +101,7 @@ The combination of encrypted HTTPS transport, license validation, and strict sig
 
 Security validation continues inside the customer environment.
 
-When publishing an update, Publisher downloads the vendor binary directly from the official vendor source using the URL stored in the catalog metadata.&#x20;
+When publishing an update, Publisher downloads the vendor binary directly from the official vendor source using the URL stored in the catalog metadata.
 
 It then calculates the hash of the downloaded file and compares it to the original hash recorded during catalog creation.
 
@@ -90,7 +113,7 @@ This ensures that the file deployed in the customer environment is byte-for-byte
 
 For WSUS, updates are re-signed using the customer’s WSUS code-signing certificate before deployment. Client devices install only updates signed by a certificate trusted within their own environment.
 
-For Intune environments, publishing operations are performed using a tenant-controlled [App Registration](../requirements/intune-requirements/entra-id-app-registration/) with Microsoft Graph permissions scoped to that tenant.&#x20;
+For Intune environments, publishing operations are performed using a tenant-controlled [App Registration](../requirements/intune-requirements/entra-id-app-registration/) with Microsoft Graph permissions scoped to that tenant.
 
 The Enterprise Application used for a Custom App is used solely for user authentication and does not perform publishing operations.
 
@@ -100,11 +123,11 @@ These mechanisms ensure customers maintain full control of trust within their ow
 
 Patch My PC Publisher is built around a defense-in-depth security model. Rather than relying on any single safeguard, multiple independent controls work together across the entire update lifecycle, from the moment a vendor's software is acquired through to installation on your endpoints.
 
-Transport security comes first. All catalog delivery occurs over encrypted HTTPS with license validation, protecting against in-transit interception.&#x20;
+Transport security comes first. All catalog delivery occurs over encrypted HTTPS with license validation, protecting against in-transit interception.
 
 The catalog itself is dual-code-signed with hardware-backed keys, and Publisher enforces strict digital signature verification before the catalog is processed, so any tampering is caught immediately.
 
-On the software supply chain side, vendor binaries are scanned for malware before release, and cryptographic hashes are recorded at catalog creation and verified again at publish time.&#x20;
+On the software supply chain side, vendor binaries are scanned for malware before release, and cryptographic hashes are recorded at catalog creation and verified again at publish time.
 
 This means even a compromise of a vendor's own distribution infrastructure won't go undetected. To further reduce insider risk, the catalog build, signing, and approval stages are handled with separation of duties, so no single person can push a change through unilaterally.
 
