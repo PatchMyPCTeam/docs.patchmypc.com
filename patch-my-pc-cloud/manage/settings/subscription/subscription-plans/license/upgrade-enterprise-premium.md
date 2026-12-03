@@ -45,6 +45,12 @@ On the **Subscription Plans** tab of the **Subscription** page, click either:
 * [Start 30-day trial](../../../company-settings/sign-up-enterprise-premium-trial.md)
 * [Request a Quote](../../license/request-quote.md) to request a quote for an Enterprise Premium subscription.
 
+{% hint style="info" %}
+**Note**
+
+If you do not see the **Subscription Plans** and **Environments** tabs, you are not part of the Private Preview for these and should use [this version](../../license/upgrade-enterprise-premium.md) of this article instead.
+{% endhint %}
+
 <figure><img src="../../../../../../.gitbook/assets/image (2197).png" alt="&#x27;Subscription Plans&#x27; tab of the &#x27;Subscription&#x27; page" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}

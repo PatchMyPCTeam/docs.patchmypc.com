@@ -21,6 +21,12 @@ You can request additional devices for your Patch My PC (PMPC) Cloud subscriptio
 ### **Navigate to Subscription Plans**
 
 Navigate to **Settings | Subscription | Subscription Plans**
+
+{% hint style="info" %}
+**Note**
+
+If you do not see the **Subscription Plans** and **Environments** tabs, you are not part of the Private Preview for these and should use [this version](../../license/request-additional-devices.md) of this article instead.
+{% endhint %}
 {% endstep %}
 
 {% step %}

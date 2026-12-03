@@ -24,6 +24,12 @@ You can request a quote for whichever Patch My PC (PMPC) Cloud subscription leve
 ### **Navigate to 'Subscription Plans'**
 
 Navigate to **Settings | Subscription | Subscription Plans**
+
+{% hint style="info" %}
+**Note**
+
+If you do not see the **Subscription Plans** and **Environments** tabs, you are not part of the Private Preview for these and should use [this version](../../license/request-quote.md) of this article instead.
+{% endhint %}
 {% endstep %}
 
 {% step %}

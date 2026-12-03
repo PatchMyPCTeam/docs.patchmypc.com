@@ -12,6 +12,12 @@ Each Patch My PC Cloud (PMPC) Subscription level has Product Limits.
 
 Navigate to **Settings | Subscription | Subscription Plans**
 
+{% hint style="info" %}
+**Note**
+
+If you do not see the **Subscription Plans** and **Environments** tabs, you are not part of the Private Preview for these and should use [this version](../../view-product-limits.md) of this article instead.
+{% endhint %}
+
 <figure><img src="../../../../../../.gitbook/assets/image (2226).png" alt="Navigating to &#x27;Settings | Subscription | Subscription Plans&#x27;" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 

@@ -18,3 +18,5 @@ From the **Subscriptions Plans** page you can perform the following management-r
 * [Manage Your License Key](license-key.md)
 * [Request a Quote for a Cloud Subscription](request-quote.md)
 * [Request Additional Patch My PC Cloud Devices](request-additional-devices.md)
+* [View Product Limits](view-product-limits.md)
+* [View Product Features](view-features.md)
