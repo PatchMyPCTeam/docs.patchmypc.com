@@ -1,3 +1,26 @@
+---
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # Binary Validation in Patch My PC Publisher
 
 _Applies to: Patch My PC Publisher V3.x_
@@ -118,31 +141,10 @@ The file download process can be observed in the **PatchMyPC.log**
 
 After downloading the binary, Publisher calculates its cryptographic hash. That calculated hash is compared to the original hash recorded during catalog creation.
 
-Publishing proceeds only if the hashes match exactly. Specifically, if:
-
-* The vendor distribution point was compromised
-* The file was altered after initial validation
-* A malicious file was served from the same URL.
-
-The hash comparison would fail, and publishing would stop. The update would not be published to Microsoft WSUS, ConfigMgr, or Intune.
+If the hash comparison fails the update would not be published to Microsoft WSUS, ConfigMgr, or Intune.
 
 The hash (digest) verification can be observed in the **PatchMyPC.log**.
 
 <figure><img src="../../.gitbook/assets/image (4173).png" alt="PatchMyPC.log" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
-
-## Supply Chain Integrity Controls
-
-This two-phase validation model protects against several supply chain risks:
-
-* Vendor mirror compromise
-* Content tampering after initial release
-* Man-in-the-middle content replacement
-* Unauthorized file substitution.
-
-Even if a vendor's server were compromised after the catalog release, the stored hash would prevent altered binaries from being published.
-
-The catalog’s digital signature protects the integrity of metadata. The hash validation protects binary integrity.
-
-Both controls must succeed for publishing to proceed.
