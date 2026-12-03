@@ -2,7 +2,29 @@
 
 _Applies to: Patch My PC Cloud_
 
-To view the Features for each Patch My PC Cloud (PMPC) Subscription level:
+Each Patch My PC Cloud (PMPC) Subscription level has different Features.
+
+## To view the different Features available
+
+{% stepper %}
+{% step %}
+### **Navigate to 'Subscription Plans'**
+
+Navigate to **Settings | Subscription | Subscription Plans**
+
+<figure><img src="../../../../../../.gitbook/assets/image (2227).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+###
+
+
+{% endstep %}
+{% endstepper %}
+
+
+
+
 
 1. Navigate to **Settings | Subscription**
 

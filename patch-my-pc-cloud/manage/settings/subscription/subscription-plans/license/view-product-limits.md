@@ -8,29 +8,19 @@ Each Patch My PC Cloud (PMPC) Subscription level has Product Limits.
 
 {% stepper %}
 {% step %}
-### **Navigate to Settings | Subscription | Subscription Plans**
+### **Navigate to 'Subscription Plans'**
 
-Navigate to **Subscription Plans**
+Navigate to **Settings | Subscription | Subscription Plans**
 
-<figure><img src="../../../../../../.gitbook/assets/image (2226).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2226).png" alt="Navigating to &#x27;Settings | Subscription | Subscription Plans&#x27;" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
-###
+### **Expand 'Cloud Limits' to view the product limits**
 
-
+Expand the **Cloud Limits** section to view a list of product limits per subscription level.
 {% endstep %}
 {% endstepper %}
-
-##
-
-1. Navigate to **Settings | Subscription**
-
-<figure><img src="../../../../../../.gitbook/assets/image (27).png" alt="Navigating to &#x27;Settings | Subscription&#x27;" width="155"><figcaption></figcaption></figure>
-
-2. Expand the **Cloud Limits** section to view a list of product limits per subscription level.
-
-<figure><img src="../../../../../../.gitbook/assets/image (28).png" alt="Expanding the &#x27;Cloud Limits&#x27; section" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
