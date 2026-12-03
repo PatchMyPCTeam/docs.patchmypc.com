@@ -14,19 +14,29 @@ Once this feature is released, it will be announced, and this banner will be rem
 
 You can perform the following management-related tasks for your Patch My PC (PMPC) Cloud License Key:
 
-* [View your License Key](license-key.md#view-your-license-key)
-* [Copy your License Key](license-key.md#copy-your-license-key)
-* [Activate a new License](license-key.md#activate-a-new-license)
-* [Use a Different License Key](license-key.md#use-a-different-license-key)
+* [View your License Key](license-key.md#to-view-your-license-key)
+* [Copy your License Key](license-key.md#to-copy-your-license-key)
+* [Activate a new License](license-key.md#to-activate-a-new-license)
+* [Use a Different License Key](license-key.md#to-use-a-different-license-key)
 
-To perform any of these tasks:
+## To perform any of these tasks
 
 1. Sign in to the Cloud Portal.
-2. Navigate to **Settings | Subscription**
+2. Navigate to **Settings | Subscription | Subscription Plans**
+
+<figure><img src="../../../../../../.gitbook/assets/image (2153).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (27).png" alt="Navigating to &#x27;Settings | Subscription&#x27;" width="155"><figcaption></figcaption></figure>
 
-## View your License Key
+## To view your License Key
 
 To view your current PMPC Cloud license key, click the _eye_ icon:
 
@@ -36,7 +46,7 @@ Your full license key will then be shown:
 
 <figure><img src="../../../../../../.gitbook/assets/image (4219).png" alt="Full license key shown" width="197"><figcaption></figcaption></figure>
 
-## Copy your License Key
+## To copy your License Key
 
 To copy your current PMPC Cloud license key, click the license key.
 
@@ -56,7 +66,7 @@ Only user accounts granted the following roles can copy license keys:
 * Intune App Admin
 {% endhint %}
 
-## Activate a new License
+## To activate a new License
 
 To activate a license key for a new company:
 
@@ -76,7 +86,7 @@ The **License Key** field updates to show the newly activated license.
 
 <figure><img src="../../../../../../.gitbook/assets/image (4226).png" alt="Updated &#x27;License Key&#x27; field" width="208"><figcaption></figcaption></figure>
 
-## Use a Different License Key
+## To use a different License Key
 
 To enter a different license key:
 
