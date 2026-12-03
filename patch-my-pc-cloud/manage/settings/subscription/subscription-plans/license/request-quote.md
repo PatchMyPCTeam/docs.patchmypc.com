@@ -24,15 +24,17 @@ To request a quote for an Enterprise Plus subscription:
 1. Navigate to **Settings | Subscription | Subscription Plan**
 2. Click **Request a Quote** under **Enterprise Plus**
 
-<figure><img src="../../../../../../.gitbook/assets/image (2189).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2189).png" alt="Clicking ‘Request a Quote’ under ‘Enterprise Plus’" width="563"><figcaption></figcaption></figure>
+
+3. On the **Enterprise Plus** screen, add your email address and select the number of devices you want a quote for, then click **Send Request**.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2192).png" alt=""><figcaption></figcaption></figure>
 
 
 
 
 
-<figure><img src="../../../../../../.gitbook/assets/image (3593).png" alt="Clicking ‘Request a Quote’ under ‘Enterprise Plus’" width="563"><figcaption></figcaption></figure>
 
-3. On the **Enterprise Plus** screen, add your email address and select the number of devices you want a quote for, then click **Send Request**
 
 <figure><img src="../../../../../../.gitbook/assets/image (3594).png" alt="Adding your email address, selecting the number of devices you want a quote for and clicking ‘Send Request’" width="563"><figcaption></figcaption></figure>
 
