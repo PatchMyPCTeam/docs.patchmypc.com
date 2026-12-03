@@ -28,7 +28,7 @@ You can perform the following management-related tasks for your Patch My PC (PMP
 
 ## To view your License Key
 
-To view your current PMPC Cloud license key, click the _eye_ icon:
+Click the _eye_ icon:
 
 <figure><img src="../../../../../../.gitbook/assets/image (2161).png" alt="Clicking the eye icon" width="224"><figcaption></figcaption></figure>
 
@@ -36,15 +36,17 @@ Your full license key will then be shown:
 
 <figure><img src="../../../../../../.gitbook/assets/image (2162).png" alt="Full license key shown" width="220"><figcaption></figcaption></figure>
 
-
-
-
-
-\*\*\*
-
 ## To copy your License Key
 
-To copy your current PMPC Cloud license key, click the license key.
+Click your license key.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2169).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (4221).png" alt="Clicking your license key" width="212"><figcaption></figcaption></figure>
 
