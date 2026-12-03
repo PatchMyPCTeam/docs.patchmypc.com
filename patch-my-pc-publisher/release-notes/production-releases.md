@@ -12,12 +12,13 @@ Details the production release history for Patch My PC (PMPC) Publisher, the mos
 
 ### Important
 
-* Publisher now checks repository paths for both Additional Content and Staged Content. These checks help prevent content operations from writing to unsafe locations, such as network shares, device paths, or protected system folders. Existing non-compliant paths can still be used for publishing, but browse, upload, and delete are disabled, and Publisher displays a warning. Publisher blocks new non-compliant paths before saving. Learn about repository folder requirements
+* Publisher now checks repository paths for both Additional Content and Staged Content. These checks help prevent content operations from writing to unsafe locations, such as network shares, device paths, or protected system folders. Existing non-compliant paths can still be used for publishing, but browse, upload, and delete are disabled, and Publisher displays a warning. Publisher blocks new non-compliant paths before saving.&#x20;
+  * [Learn about repository folder requirements](https://docs.patchmypc.com/patch-my-pc-publisher/manage/advanced-tab/content-repositories#content-repository-folder-requirements)
 
 ### Features
 
 * Public preview of Remote UI.
-* Documentation: [Patch My PC Publisher Remote User Interface | Patch My PC documentation](../remote-ui/)
+  * Documentation: [Patch My PC Publisher Remote User Interface | Patch My PC documentation](../remote-ui/)
 
 ### Improvements
 
