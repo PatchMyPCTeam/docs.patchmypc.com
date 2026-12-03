@@ -232,6 +232,8 @@
             * [Manage your License Key in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/subscription-plans/license/license-key.md "License Key")
             * [Request a Quote for a Patch My PC Cloud Subscription](patch-my-pc-cloud/manage/settings/subscription/subscription-plans/license/request-quote.md "Request a Quote")
             * [Request Additional Patch My PC Cloud Devices](patch-my-pc-cloud/manage/settings/subscription/subscription-plans/license/request-additional-devices.md "Request Additional Devices")
+            * [View the Product Limits for each Patch My PC Cloud Subscription Level](patch-my-pc-cloud/manage/settings/subscription/subscription-plans/license/view-product-limits.md "View Product Limits")
+            * [View the Features of each Patch My PC Cloud Subscription Level](patch-my-pc-cloud/manage/settings/subscription/subscription-plans/license/view-features.md "View Features")
           * [License Validation in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/subscription-plans/license-validation/README.md "License Validation")
             * [Overview of License Validation in Patch My PC Cloud](patch-my-pc-cloud/manage/settings/subscription/subscription-plans/license-validation/overview.md "Overview of License Validation")
             * [Validate Ownership of Your Patch My PC Cloud License](patch-my-pc-cloud/manage/settings/subscription/subscription-plans/license-validation/validate-ownership.md "Validate Ownership")
