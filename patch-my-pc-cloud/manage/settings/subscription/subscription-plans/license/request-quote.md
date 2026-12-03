@@ -39,11 +39,7 @@ A member of our Sales Team will review your request and email the quote to you a
 1. Navigate to **Settings | Subscription | Subscription Plans**
 2. Click **Request a Quote** under **Enterprise Premium**
 
-<figure><img src="../../../../../../.gitbook/assets/image (2205).png" alt=""><figcaption></figcaption></figure>
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (3596).png" alt="Clicking ‘Request a Quote’ under ‘Enterprise Premium’" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2205).png" alt="Clicking ‘Request a Quote’ under ‘Enterprise Premium’" width="563"><figcaption></figcaption></figure>
 
 3. On the **Enterprise Premium** screen, add your email address and select the number of devices you want a quote for, then click Send Request
 
