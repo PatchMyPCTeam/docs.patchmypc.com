@@ -21,8 +21,26 @@ You can perform the following management-related tasks for your Patch My PC (PMP
 
 ## To perform any of these tasks
 
-1. Sign in to the Cloud Portal.
-2. Navigate to **Settings | Subscription | Subscription Plans**
+{% stepper %}
+{% step %}
+### Sign in
+
+Sign in to the Cloud Portal.
+{% endstep %}
+
+{% step %}
+### **Navigate to Settings | Subscription | Subscription Plans**
+
+<figure><img src="../../../../../../.gitbook/assets/image (2211).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+
+
+
+
+1.
+2.
 
 <figure><img src="../../../../../../.gitbook/assets/image (2153).png" alt="Navigating to &#x27;Settings | Subscription | Subscription Plans&#x27;" width="563"><figcaption></figcaption></figure>
 
@@ -88,6 +106,16 @@ The **License Key** field updates to show the newly activated license.
 <figure><img src="../../../../../../.gitbook/assets/image (4226).png" alt="Updated &#x27;License Key&#x27; field" width="208"><figcaption></figcaption></figure>
 
 
+
+
+
+
+
+
+
+
+
+The version of the **Edit License** screen you see will depend on whewther you are changing the license key for a Cloud Company that is not part of&#x20;
 
 
 
