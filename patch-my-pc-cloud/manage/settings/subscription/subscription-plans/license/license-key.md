@@ -29,9 +29,27 @@ Sign in to the Cloud Portal.
 {% endstep %}
 
 {% step %}
-### **Navigate to Settings | Subscription | Subscription Plans**
+### **Navigate to Subscription Plans**
 
-<figure><img src="../../../../../../.gitbook/assets/image (2211).png" alt=""><figcaption></figcaption></figure>
+Navigate to **Settings | Subscription | Subscription Plans**
+
+<figure><img src="../../../../../../.gitbook/assets/image (2211).png" alt="Navigating to &#x27;Settings | Subscription | Subscription Plans&#x27;" width="563"><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+## To view your License Key
+
+{% stepper %}
+{% step %}
+### _Click the eye icon_
+
+<figure><img src="../../../../../../.gitbook/assets/image (2212).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+###
+
+
 {% endstep %}
 {% endstepper %}
 
@@ -39,12 +57,9 @@ Sign in to the Cloud Portal.
 
 
 
-1.
-2.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2153).png" alt="Navigating to &#x27;Settings | Subscription | Subscription Plans&#x27;" width="563"><figcaption></figcaption></figure>
 
-## To view your License Key
+
 
 Click the _eye_ icon:
 
