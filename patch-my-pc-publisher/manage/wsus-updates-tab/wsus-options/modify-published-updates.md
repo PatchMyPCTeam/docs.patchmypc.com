@@ -12,7 +12,7 @@ It provides a centralized view of published updates and lets administrators safe
 
 Clicking **Run Wizard** opens the **Update Manager**, which is commonly used for troubleshooting, republishing workflows, and ongoing maintenance to ensure WSUS and ConfigMgr evaluate and display only the correct updates.
 
-<figure><img src="../../../../.gitbook/assets/image (1) (1).png" alt="Update Manager" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (1) (1) (1).png" alt="Update Manager" width="563"><figcaption></figcaption></figure>
 
 ## About the Update Manager
 

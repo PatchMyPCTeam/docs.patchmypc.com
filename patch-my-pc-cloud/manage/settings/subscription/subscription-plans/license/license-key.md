@@ -95,7 +95,19 @@ To enter a different license key:
 
 <figure><img src="../../../../../../.gitbook/assets/image (4224).png" alt="Clicking the pencil icon" width="213"><figcaption></figcaption></figure>
 
-The **License Screen** is shown, providing details of your current license.
+The **Edit License** screen is shown, prompting you to enter the new license key in the **Enter License Key** field.
+
+<figure><img src="../../../../../../.gitbook/assets/image.png" alt="&#x27;Edit License&#x27; screen" width="563"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+
+{% endhint %}
+
+
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (3573).png" alt="&#x27;License Screen&#x27; showing providing details of your current license" width="563"><figcaption></figcaption></figure>
 
