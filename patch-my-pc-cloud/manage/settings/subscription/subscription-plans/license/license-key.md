@@ -30,19 +30,17 @@ You can perform the following management-related tasks for your Patch My PC (PMP
 
 To view your current PMPC Cloud license key, click the _eye_ icon:
 
-<figure><img src="../../../../../../.gitbook/assets/image (2161).png" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (4218).png" alt="Clicking the eye icon" width="210"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2161).png" alt="Clicking the eye icon" width="224"><figcaption></figcaption></figure>
 
 Your full license key will then be shown:
+
+<figure><img src="../../../../../../.gitbook/assets/image (2162).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (4219).png" alt="Full license key shown" width="197"><figcaption></figcaption></figure>
 
