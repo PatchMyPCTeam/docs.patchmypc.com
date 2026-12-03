@@ -5,6 +5,20 @@ _Applies to: Patch My PC Advanced Insights_
 Details the production release history for Patch My PC's Advanced Insights, the most recent release being shown first.
 
 {% updates format="full" %}
+{% update date="2026-12-03" tags="fixes" %}
+## 3.26.11007
+
+**Fixes and improvements**
+
+* Fixed month navigation on percentage dashboard statistics and BitLocker compliance click-throughs for counts above 1,000.
+* Fixed collection removal so it removes the selected membership and displays the correct confirmation.
+* Improved role editing and saving, including default ConfigMgr collection settings.
+* Improved license handling during API outages by allowing use of a cached license for up to 30 days.
+* Fixed device disk and memory capacity calculations and Task Sequence status reporting for non-default Windows branches.
+* Fixed PMPCData queries to honor the configured timeout.
+* Improved custom dashboard name handling and updated dashboard documentation links.
+{% endupdate %}
+
 {% update date="2026-10-28" tags="fixes,misc" %}
 ## 3.0.3
 
