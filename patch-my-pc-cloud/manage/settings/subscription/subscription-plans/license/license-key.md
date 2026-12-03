@@ -24,17 +24,7 @@ You can perform the following management-related tasks for your Patch My PC (PMP
 1. Sign in to the Cloud Portal.
 2. Navigate to **Settings | Subscription | Subscription Plans**
 
-<figure><img src="../../../../../../.gitbook/assets/image (2153).png" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (27).png" alt="Navigating to &#x27;Settings | Subscription&#x27;" width="155"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2153).png" alt="Navigating to &#x27;Settings | Subscription | Subscription Plans&#x27;" width="563"><figcaption></figcaption></figure>
 
 ## To view your License Key
 
