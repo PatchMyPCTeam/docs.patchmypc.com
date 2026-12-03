@@ -19,8 +19,6 @@ You can request a quote for whichever Patch My PC (PMPC) Cloud subscription leve
 
 ## To request a quote for an Enterprise Plus subscription
 
-To request a quote for an Enterprise Plus subscription:
-
 1. Navigate to **Settings | Subscription | Subscription Plan**
 2. Click **Request a Quote** under **Enterprise Plus**
 
@@ -28,15 +26,7 @@ To request a quote for an Enterprise Plus subscription:
 
 3. On the **Enterprise Plus** screen, add your email address and select the number of devices you want a quote for, then click **Send Request**.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2192).png" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (3594).png" alt="Adding your email address, selecting the number of devices you want a quote for and clicking ‘Send Request’" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2192).png" alt="Adding your email address, selecting the number of devices you want a quote for and clicking ‘Send Request’" width="517"><figcaption></figcaption></figure>
 
 4. On the **Request Sent** screen, click **Close**
 
@@ -44,11 +34,17 @@ To request a quote for an Enterprise Plus subscription:
 
 A member of our Sales Team will review your request and email the quote to you at the email address you have provided.
 
+
+
+
+
+
+
+
+
 ## To request a quote for an Enterprise Premium subscription
 
-To request a quote for an Enterprise Premium subscription:
-
-1. Navigate to **Settings | Subscription**
+1. Navigate to **Settings | Subscription | Subscri\[tion Plans**
 2. Click **Request a Quote** under **Enterprise Premium**
 
 <figure><img src="../../../../../../.gitbook/assets/image (3596).png" alt="Clicking ‘Request a Quote’ under ‘Enterprise Premium’" width="563"><figcaption></figcaption></figure>
