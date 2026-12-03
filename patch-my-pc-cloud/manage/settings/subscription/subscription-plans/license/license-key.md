@@ -51,6 +51,7 @@ The **Success - License Key copied** notification is shown.
 
 Only user accounts granted the following roles can copy license keys:
 
+* License Admin (only once License Validation has been completed successfully)
 * Full Admin With Access Management
 * Full Admin
 * Intune App Admin
@@ -59,6 +60,18 @@ Only user accounts granted the following roles can copy license keys:
 ## To activate a new License
 
 1. Click the pencil icon beside the **License Key** field.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2175).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (2172).png" alt=""><figcaption></figcaption></figure>
 
