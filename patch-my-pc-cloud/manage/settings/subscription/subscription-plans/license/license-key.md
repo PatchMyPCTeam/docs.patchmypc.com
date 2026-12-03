@@ -44,15 +44,7 @@ Click your license key.
 
 The **Success - License Key copied** notification is shown.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2170).png" alt=""><figcaption></figcaption></figure>
-
-\*\*\*\*\*
-
-
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (4220).png" alt="The &#x27;Success - License Key copied&#x27; notification is shown" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2170).png" alt="&#x27;Success - License Key copied&#x27; notification" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
@@ -66,9 +58,11 @@ Only user accounts granted the following roles can copy license keys:
 
 ## To activate a new License
 
-To activate a license key for a new company:
-
 1. Click the pencil icon beside the **License Key** field.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2172).png" alt=""><figcaption></figcaption></figure>
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (4224).png" alt="Clicking the pencil icon" width="213"><figcaption></figcaption></figure>
 
