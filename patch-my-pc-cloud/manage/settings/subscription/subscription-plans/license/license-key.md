@@ -43,27 +43,9 @@ Navigate to **Settings | Subscription | Subscription Plans**
 {% step %}
 ### _Click the eye icon_
 
-<figure><img src="../../../../../../.gitbook/assets/image (2212).png" alt=""><figcaption></figcaption></figure>
-{% endstep %}
-
-{% step %}
-###
-
-
+<figure><img src="../../../../../../.gitbook/assets/image (2212).png" alt="Clicking the eye icon" width="224"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
-
-
-
-
-
-
-
-
-
-Click the _eye_ icon:
-
-<figure><img src="../../../../../../.gitbook/assets/image (2161).png" alt="Clicking the eye icon" width="224"><figcaption></figcaption></figure>
 
 Your full license key will then be shown:
 
@@ -71,7 +53,7 @@ Your full license key will then be shown:
 
 ## To copy your License Key
 
-Click your license key.
+Click your license key,
 
 <figure><img src="../../../../../../.gitbook/assets/image (2169).png" alt=""><figcaption></figcaption></figure>
 
@@ -92,23 +74,27 @@ Only user accounts granted the following roles can copy license keys:
 
 ## To activate a new License
 
-1. Click the pencil icon beside the **License Key** field.
+{% stepper %}
+{% step %}
+### Click the pencil icon
+
+Click the pencil icon beside the **License Key** field.
 
 <figure><img src="../../../../../../.gitbook/assets/image (2175).png" alt="Clicking the pencil icon beside the &#x27;License Key&#x27; field" width="224"><figcaption></figcaption></figure>
 
-2. Paste/type the license key into the **Enter License Key** field, then click **Activate Now**.
 
+{% endstep %}
 
+{% step %}
+### **Paste the license key and click 'Activate Now'**
 
+Paste/type the license key into the **Enter License Key** field, then click **Activate Now**.
+{% endstep %}
+{% endstepper %}
 
-
-
-
-
-
-
-
-
+{% hint style="danger" %}
+This section is under development.
+{% endhint %}
 
 <figure><img src="../../../../../../.gitbook/assets/image (4230).png" alt="Entering the license key into the &#x27;Enter License Key field&#x27; and clicking &#x27;Activate Now&#x27;" width="491"><figcaption></figcaption></figure>
 
@@ -130,27 +116,33 @@ The **License Key** field updates to show the newly activated license.
 
 
 
-The version of the **Edit License** screen you see will depend on whewther you are changing the license key for a Cloud Company that is not part of&#x20;
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (2208).png" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-
-
-##
-
 ## To use a different License Key
 
-To enter a different license key:
+{% hint style="danger" %}
+This section is under development.
+{% endhint %}
 
-1. Click the pencil icon beside the **License Key** field.
+{% stepper %}
+{% step %}
+### **Click the pencil icon**
+
+Click the pencil icon beside the **License Key** field.
 
 <figure><img src="../../../../../../.gitbook/assets/image (4224).png" alt="Clicking the pencil icon" width="213"><figcaption></figcaption></figure>
+
+
+{% endstep %}
+
+{% step %}
+###
+
+
+{% endstep %}
+{% endstepper %}
+
+
+
+
 
 The **Edit License** screen is shown, prompting you to enter the new license key in the **Enter License Key** field.
 
@@ -177,3 +169,26 @@ The **You have successfully activated your license** screen is displayed, which 
 The **License Key** field updates to show the newly activated license.
 
 <figure><img src="../../../../../../.gitbook/assets/image (4226).png" alt="Updated &#x27;License Key&#x27; field" width="208"><figcaption></figcaption></figure>
+
+
+
+## Versions of the 'Edit License' screen
+
+{% hint style="danger" %}
+This section is under development.
+{% endhint %}
+
+Whenever you either [activate a new License](license-key.md#to-activate-a-new-license) or [use a different License Key](license-key.md#to-use-a-different-license-key), the version of the **Edit License** screen you see depends on whether or not the Cloud Company whose license you are changing is an [Environment](../../environments/overview.md) of another Cloud Company.
+
+* If the Cloud Company is not an Environment of another Cloud Company, you will see the screen below.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2208).png" alt="Edit License screen for a Cloud Company that is not part of an Environment" width="563"><figcaption></figcaption></figure>
+
+* If the Cloud Company is an Environment of another Cloud Company, you will see the screen below, which states this under the **Change License** heading.
+
+
+
+
+
+
+
