@@ -12,10 +12,21 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
-If you determine you need additional licenses for your Patch My PC (PMPC) Cloud subscription, these can be requested as follows:
+You can request additional devices for your Patch My PC (PMPC) Cloud subscription if required.
 
-1. Navigate to **Settings | Subscription | Subscription Plan**
-2. Under your current plan, click **Request Devices**
+## To request additional devices
+
+{% stepper %}
+{% step %}
+### **Navigate to Subscription Plans**
+
+Navigate to **Settings | Subscription | Subscription Plans**
+{% endstep %}
+
+{% step %}
+### **Click 'Request Devices'**
+
+Under your current plan, click **Request Devices**
 
 <figure><img src="../../../../../../.gitbook/assets/image (2206).png" alt="Clicking &#x27;Request Devices&#x27;" width="563"><figcaption></figcaption></figure>
 
@@ -24,11 +35,21 @@ If you determine you need additional licenses for your Patch My PC (PMPC) Cloud 
 
 If you have less than 90 days remaining on your subscription, you will be unable to request additional licenses to add to your current subscription. Instead, the text on the button will show as **Request a Quote** and you should [request a quote](../../license/request-quote.md) for a new subscription to include the increased number of devices.
 {% endhint %}
+{% endstep %}
 
-3. On the **Request Devices** screen, verify your email address, then increase the number of devices you are currently licensed for to the required number, then click **Send Request**.
+{% step %}
+### Complete the 'Request Devices' screen
+
+On the **Request Devices** screen, verify your email address, then increase the number of devices you are currently licensed for to the required number, then click **Send Request**.
 
 <figure><img src="../../../../../../.gitbook/assets/image (3558).png" alt="Completing the ‘Request Devices’ screen and clicking ‘Send Request’" width="563"><figcaption></figcaption></figure>
+{% endstep %}
 
-4. Click **Close** on the **Request Sent** screen.
+{% step %}
+### **Close the 'Request Sent' screen**
+
+Click **Close** on the **Request Sent** screen.
 
 <figure><img src="../../../../../../.gitbook/assets/image (3559).png" alt="Clicking ‘Close’ on the ‘Request Sent’ screen" width="526"><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
