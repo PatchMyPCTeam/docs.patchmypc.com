@@ -9,7 +9,7 @@ To view the Product Limits for each Patch My PC Cloud (PMPC) Subscription level:
 {% hint style="info" %}
 **Note**
 
-If you see the **Subscription Plans** and **Environments** tabs, they are part of an upcoming release, and you should use [this version](subscription-plans/license/view-product-limits.md) of this article instead.
+If you see the **Subscription Plans** and **Environments** tabs, they are part of an upcoming release, and you should use [this version](subscription-plans/view-product-limits.md) of this article instead.
 {% endhint %}
 
 <figure><img src="../../../../.gitbook/assets/image (27).png" alt="Navigating to &#x27;Settings | Subscription&#x27;" width="155"><figcaption></figcaption></figure>

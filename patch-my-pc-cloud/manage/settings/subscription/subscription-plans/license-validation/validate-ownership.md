@@ -12,7 +12,7 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
-The **Validate License Ownership** screen is used to submit a license validation request. It is shown when you click **Learn More** beside the **License Validation Required** banner/section on the **Home** page.
+The **Validate License Ownership** screen is used to submit a License Validation request. It is shown when you click **Learn More** beside the **License Validation Required** banner/section on the **Home** page.
 
 {% hint style="info" %}
 **Note**
