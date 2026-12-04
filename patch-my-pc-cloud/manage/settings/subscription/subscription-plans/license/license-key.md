@@ -112,10 +112,6 @@ The **License Key** field updates to show the newly activated license.
 
 ## To use a different License Key
 
-{% hint style="danger" %}
-This section is under development.
-{% endhint %}
-
 {% stepper %}
 {% step %}
 ### **Click the pencil icon**
@@ -137,6 +133,10 @@ Click the pencil icon beside the **License Key** field.
 
 
 
+
+{% hint style="danger" %}
+This section is under development.
+{% endhint %}
 
 The **Edit License** screen is shown, prompting you to enter the new license key in the **Enter License Key** field.
 
