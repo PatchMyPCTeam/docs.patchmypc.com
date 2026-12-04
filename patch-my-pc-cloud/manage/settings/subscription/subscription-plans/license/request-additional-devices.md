@@ -18,7 +18,7 @@ You can request additional devices for your Patch My PC (PMPC) Cloud subscriptio
 
 {% stepper %}
 {% step %}
-### **Navigate to Subscription Plans**
+### **Navigate to 'Subscription Plans'**
 
 Navigate to **Settings | Subscription | Subscription Plans**
 
@@ -39,7 +39,7 @@ Under your current plan, click **Request Devices**
 {% hint style="info" %}
 **Note**
 
-If you have less than 90 days remaining on your subscription, you will be unable to request additional licenses to add to your current subscription. Instead, the text on the button will show as **Request a Quote** and you should [request a quote](../../license/request-quote.md) for a new subscription to include the increased number of devices.
+If you have less than 90 days remaining on your subscription, you will be unable to request additional licenses to add to your current subscription. Instead, the text on the button will show as **Request a Quote**, and you should [request a quote](request-quote.md) for a new subscription to include the increased number of devices.
 {% endhint %}
 {% endstep %}
 
