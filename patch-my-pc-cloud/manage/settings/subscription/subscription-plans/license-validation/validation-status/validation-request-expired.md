@@ -12,7 +12,7 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
-If the License Owner does not approve your License Validation request within seven days, it expires.
+In Patch My PC (PMPC) Cloud, if the License Owner does not approve your License Validation request within seven days, it expires.
 
 The **Validation Request Expired** screen is shown on the Cloud Company that submitted the request.
 
