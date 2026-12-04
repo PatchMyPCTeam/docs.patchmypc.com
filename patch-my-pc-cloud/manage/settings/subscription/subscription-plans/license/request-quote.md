@@ -14,8 +14,8 @@ Once this feature is released, it will be announced, and this banner will be rem
 
 You can request a quote for whichever Patch My PC (PMPC) Cloud subscription level you are interested in:
 
-* [Enterprise Plus subscription](request-quote.md#requesting-a-quote-for-an-enterprise-plus-subscription)
-* [Enterprise Premium subscription](request-quote.md#requesting-a-quote-for-an-enterprise-premium-subscription)
+* [Enterprise Plus subscription](request-quote.md#to-request-a-quote-for-an-enterprise-plus-subscription)
+* [Enterprise Premium subscription](request-quote.md#to-request-a-quote-for-an-enterprise-premium-subscription)
 
 ## To request a quote for an Enterprise Plus subscription
 

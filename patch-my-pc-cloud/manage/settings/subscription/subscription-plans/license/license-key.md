@@ -100,7 +100,7 @@ Paste/type the license key into the **Enter License Key** field, then click **Ac
 {% endstep %}
 
 {% step %}
-### **Click 'Close**
+### **Click 'Close'**
 
 Click **Close** on the **You have successfully activated your license** screen.
 
@@ -126,7 +126,7 @@ Click the pencil icon beside the **License Key** field.
 {% endstep %}
 
 {% step %}
-### Review the 'Edit' License screen
+### Review the 'Edit License' screen
 
 The **Edit License** screen is shown, prompting you to enter the new license key in the **Enter License Key** field.
 
