@@ -1147,6 +1147,7 @@
   * [Book a Guided Setup Call](https://patchmypc.com/setup-call?utm_source=github\&utm_medium=referral\&utm_content=docs-sidebar)
   * [Book an Environment Review Call](https://patchmypc.com/environment-review-call?utm_source=github\&utm_medium=referral\&utm_content=docs-sidebar)
 * [Log Reference Guide for Patch My PC Products](get-help/log-reference-guide.md "Log Reference Guide")
+* [Log Reference Guide (draft)](get-help/log-reference.md)
 * [Schedule Guided Install](get-help/schedule-guided-install.md)
 
 ## 🤝 Resources
