@@ -18,7 +18,7 @@ If you are an existing Patch My PC (PMPC) Cloud customer with an Enterprise Plus
 
 {% stepper %}
 {% step %}
-### Sign in to the Cloud Portal.
+### Sign in to the Cloud Portal
 
 
 {% endstep %}
@@ -26,11 +26,11 @@ If you are an existing Patch My PC (PMPC) Cloud customer with an Enterprise Plus
 {% step %}
 ### **Navigate to any Enterprise Premium feature**
 
-Navigate to any Enterprise Premium feature such as **Reporting**
+Navigate to any Enterprise Premium feature such as **Reporting**.
 {% endstep %}
 
 {% step %}
-### **Click Upgrade Now**
+### **Click 'Upgrade Now'**
 
 <figure><img src="../../../../../../.gitbook/assets/image (3591).png" alt="Clicking ‘Upgrade Now’" width="563"><figcaption></figcaption></figure>
 
@@ -38,12 +38,12 @@ Navigate to any Enterprise Premium feature such as **Reporting**
 {% endstep %}
 
 {% step %}
-### Either Start a trial or Request a quote
+### Click either 'Start 30-DayTrial' or 'Request a Quote'
 
 On the **Subscription Plans** tab of the **Subscription** page, click either:
 
 * [Start 30-day trial](../../../company-settings/sign-up-enterprise-premium-trial.md)
-* [Request a Quote](../../license/request-quote.md) to request a quote for an Enterprise Premium subscription.
+* [Request a Quote](request-quote.md) to request a quote for an Enterprise Premium subscription.
 
 {% hint style="info" %}
 **Note**
