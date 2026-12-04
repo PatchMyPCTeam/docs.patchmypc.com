@@ -46,7 +46,7 @@ The request email contains all the relevant details you need to confirm whether 
 {% step %}
 ### Click either 'Decline' or 'Approve'
 
-Either click **Approve** or **Decline**.
+Click either **Decline** or **Approve**.
 
 <figure><img src="../../../../../../.gitbook/assets/image (1726).png" alt="‘Approve’ or ‘Decline’" width="534"><figcaption></figcaption></figure>
 {% endstep %}
@@ -58,7 +58,7 @@ Click **Decline** if you do not recognize the Cloud Company or do not want it to
 
 <figure><img src="../../../../../../.gitbook/assets/image (1848).png" alt="‘Request Declined’ screen" width="563"><figcaption></figcaption></figure>
 
-The user submitting the License Validation request will receive the [License Validation Request Declined](../../technical-references/example-license-validation-emails/license-validation-request-declined.md) email informing them that their validation request has been declined and they cannot co-manage the license.
+The user submitting the License Validation request will receive the [License Validation Request Declined](../../technical-references/example-license-validation-emails/license-validation-request-declined.md) email informing them that their License Validation request has been declined and they cannot co-manage the license.
 
 They will also be able to resubmit a new License Validation request if they disagree with their request being declined.
 
@@ -74,7 +74,7 @@ Up to three License Validation requests can be submitted in a 24-hour period. If
 {% step %}
 ### Click 'Approve'
 
-Click **Approve** if you recognize the Cloud Company and are happy for the person submitting the request to assign it to this Cloud Company. The **Request Approved** screen is displayed, confirming your decision and providing additional information. The user submitting the License Validation request will receive the [License Validation Request Approved](../../technical-references/example-license-validation-emails/license-validation-request-approved.md) email informing them that their validation request has been approved and that they are now responsible for managing the license.
+Click **Approve** if you recognize the Cloud Company and are happy for the person submitting the License Validation request to assign it to this Cloud Company. The **Request Approved** screen is displayed, confirming your decision and providing additional information. The user submitting the License Validation request will receive the [License Validation Request Approved](../../technical-references/example-license-validation-emails/license-validation-request-approved.md) email informing them that their License Validation request has been approved and they can now manage the license.
 
 <figure><img src="../../../../../../.gitbook/assets/image (1809).png" alt="‘Request Approved’ screen" width="563"><figcaption></figcaption></figure>
 {% endstep %}
@@ -88,7 +88,7 @@ If the license has more than one License Owner, only the first approved response
 
 or
 
-* A License Owner changes their mind and tries to click a different option on the License Validation request they previously actioned, then the **Request Already Processed** screen is displayed.
+* A License Owner changes their mind and tries to click a different option on the License Validation request that they previously actioned; then the **Request Already Processed** screen is displayed.
 
 <figure><img src="../../../../../../.gitbook/assets/image (1855).png" alt="‘Request Already Processed’ screen" width="563"><figcaption></figcaption></figure>
 
