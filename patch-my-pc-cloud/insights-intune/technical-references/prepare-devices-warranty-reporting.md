@@ -65,40 +65,115 @@ The PMPC Client reads existing Dell warranty data. It does not install **Dell Co
 
 ## Configure HP devices <a href="#hp" id="hp"></a>
 
-The device client reads warranty data that the **HP Client Management Script Library (CMSL)** publishes through HP Instrumented Services.
+The Patch My PC Client reads warranty data that the **HP Client Management Script Library (HP CMSL)** publishes through HP Instrumented Services.
 
-1. Install **HP CSML** using HP's supported deployment method.
-2. Open an elevated PowerShell session.
-3.  Run the **HP CMSL** warranty command:
+Deploy the **HP Client Management Script Library** from the PMPC Cloud Catalog to each supported HP device. Add the post-install script below to run the HP warranty lookup and confirm that HP populated the warranty WMI class.
 
-    ```powershell
-    Get-HPWarrantyInfo
-    ```
-4.  Confirm that HP populated the warranty class:
+1. Create a deployment for **HP Client Management Script Library** in PMPC Cloud.
+2. Open the deployment.
+3. Go to **Configurations**.
+4. Expand **Scripts**.
+5. Under **Install Scripts**, add a **Post-Install** script.
+6. Add the following PowerShell script:
 
-    ```powershell
-    Get-CimInstance `
-        -Namespace 'root\HP\InstrumentedServices\v1' `
-        -ClassName 'HP_Warranty'
-    ```
-5. Confirm that the command returns one or more warranty records.
-6. Allow the next Patch My PC warranty inventory run to complete.
+```powershell
+$ErrorActionPreference = 'Stop'
+$Namespace = 'root\HP\InstrumentedServices\v1'
+$ClassName = 'HP_Warranty'
+try {
+    $ComputerSystem = Get-CimInstance `
+        -ClassName 'Win32_ComputerSystem' `
+        -ErrorAction Stop
+    if ($ComputerSystem.Manufacturer -notmatch 'HP|Hewlett-Packard') {
+        throw "The device manufacturer is '$($ComputerSystem.Manufacturer)', not HP."
+    }
+    $WarrantyCommand = Get-Command `
+        -Name 'Get-HPWarrantyInfo' `
+        -ErrorAction SilentlyContinue
+    if (-not $WarrantyCommand) {
+        throw 'Get-HPWarrantyInfo is unavailable. Confirm that HP CMSL installed successfully.'
+    }
+    Get-HPWarrantyInfo -ErrorAction Stop | Out-Null
+    $WarrantyRecords = Get-CimInstance `
+        -Namespace $Namespace `
+        -ClassName $ClassName `
+        -ErrorAction Stop
+    if (-not $WarrantyRecords) {
+        throw "Get-HPWarrantyInfo completed, but $Namespace\$ClassName contains no records."
+    }
+    Write-Output 'HP warranty information was populated successfully.'
+    Write-Output "Warranty records found: $(@($WarrantyRecords).Count)"
+    exit 0
+}
+catch {
+    Write-Error "HP warranty initialization failed: $($_.Exception.Message)"
+    exit 1
+}
+```
 
-The device client reads these HP fields when available:
+7. Deploy **HP Client Management Script Library** to the required HP devices.
+8. Allow the next PMPC warranty inventory run to complete.
+
+The post-install script:
+
+* Confirms that the device manufacturer is HP.
+* Confirms that `Get-HPWarrantyInfo` is available.
+* Runs the HP warranty lookup.
+* Confirms that the `HP_Warranty` WMI class contains at least one record.
+* Returns a failure if HP CMSL does not populate usable warranty data.
+
+{% hint style="info" %}
+HP limits warranty lookups to 300 requests per five minutes per public IP address. Consider using ring deployment groups when deploying HP CMSL to a large number of devices that share the same outbound IP address.
+
+HP CMSL reuses warranty information cached within the last 30 days. Avoid clearing the HP warranty cache or repeatedly running the lookup unless HP Support directs you to do so.
+{% endhint %}
+
+{% hint style="info" %}
+A post-install script normally runs as **Local System**. Confirm that the device’s proxy, firewall, TLS inspection, and internet-access configuration allow the warranty lookup in that context.
+
+A command that works in an interactive administrator session might fail as Local System if the network requires user-based proxy authentication.
+{% endhint %}
+
+#### Verify HP warranty data manually
+
+To confirm that HP populated the warranty class, run the following command in an elevated PowerShell session:
+
+```powershell
+Get-CimInstance 
+    -Namespace 'root\HP\InstrumentedServices\v1'
+    -ClassName 'HP_Warranty'
+```
+
+The command should return one or more warranty records.
+
+If `Get-HPWarrantyInfo` is not available, confirm that HP CMSL installed successfully:
+
+`Get-Command -Name 'Get-HPWarrantyInfo' -ErrorAction SilentlyContinue`
+
+To run the warranty lookup manually:
+
+`Get-HPWarrantyInfo`
+
+#### The device client reads these HP fields when available:
 
 * Service type
 * Serial number
 * Warranty start date
 * Warranty end date
-* Last HPCMSL check
+* Last HP CMSL check
 
 {% hint style="info" %}
-**Note**
+The Patch My PC Client reads existing HP warranty data. It does not install HP CMSL, run `Get-HPWarrantyInfo`, or retrieve warranty data directly from the HP web API.
 
-The Patch My PC Client reads existing HP warranty data. It does not install **HP CMSL** or run `Get-HPWarrantyInfo`.
+Installing HP CMSL does not by itself populate the warranty WMI class. You must run `Get-HPWarrantyInfo`, either through the post-install script above or manually, before the Patch My PC Client can collect the warranty information.
 {% endhint %}
 
-If the WMI class is missing, the device client reports that the HP dependency is missing. If the class exists but contains no records, **HP CMSL** may not have refreshed the warranty data yet.
+If the `HP_Warranty` class is missing, the device client reports that the HP dependency is missing. If the class exists but contains no records, check whether:
+
+* `Get-HPWarrantyInfo` completed successfully.
+* The device could access the HP warranty service in the script’s execution context.
+* An HP request-rate limit affected the lookup.
+* HP Instrumented Services successfully wrote the warranty data to WMI.
 
 ## Configure Lenovo Commercial Vantage to expose warranty information in WMI <a href="#lenovo" id="lenovo"></a>
 
