@@ -12,7 +12,7 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
-If you are registered as the License Owner of a Patch My PC (PMPC) Cloud license and someone submits a [License Validation request](validate-ownership.md#to-submit-a-license-validation-request), you will receive a License Validation request email.
+If you are registered as a License Owner of a Patch My PC (PMPC) Cloud license and someone submits a [License Validation request](validate-ownership.md#to-submit-a-license-validation-request), you will receive a License Validation request email.
 
 This email allows you to validate a license associated with your organization.
 
@@ -26,7 +26,7 @@ You do not need a Cloud Portal account to respond to the License Validation requ
 
 {% stepper %}
 {% step %}
-### Open the email.
+### Open the email
 
 Open the **License Validation** request email.
 
@@ -44,7 +44,7 @@ The request email contains all the relevant details you need to confirm whether 
 {% endstep %}
 
 {% step %}
-### Approve or Decline
+### Click either 'Decline' or 'Approve'
 
 Either click **Approve** or **Decline**.
 
@@ -52,15 +52,7 @@ Either click **Approve** or **Decline**.
 {% endstep %}
 
 {% step %}
-### Either click 'Approve'
-
-Click **Approve** if you recognize the Cloud Company and are happy for the person submitting the request to assign it to this Cloud Company. The **Request Approved** screen is displayed, confirming your decision and providing additional information. The user submitting the License Validation request will receive the [License Validation Request Approved](../../technical-references/example-license-validation-emails/license-validation-request-approved.md) email informing them that their validation request has been approved and that they are now responsible for managing the license.
-
-<figure><img src="../../../../../../.gitbook/assets/image (1809).png" alt="‘Request Approved’ screen" width="563"><figcaption></figcaption></figure>
-{% endstep %}
-
-{% step %}
-### Or click 'Decline'
+### Click 'Decline'
 
 Click **Decline** if you do not recognize the Cloud Company or do not want it to manage the license. The **Request Declined** screen is displayed, confirming your decision and providing additional information.
 
@@ -77,6 +69,14 @@ Up to three License Validation requests can be submitted in a 24-hour period. If
 
 **You’ve reached the maximum number of send validation attempts. Please try again later.**
 {% endhint %}
+{% endstep %}
+
+{% step %}
+### Click 'Approve'
+
+Click **Approve** if you recognize the Cloud Company and are happy for the person submitting the request to assign it to this Cloud Company. The **Request Approved** screen is displayed, confirming your decision and providing additional information. The user submitting the License Validation request will receive the [License Validation Request Approved](../../technical-references/example-license-validation-emails/license-validation-request-approved.md) email informing them that their validation request has been approved and that they are now responsible for managing the license.
+
+<figure><img src="../../../../../../.gitbook/assets/image (1809).png" alt="‘Request Approved’ screen" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
