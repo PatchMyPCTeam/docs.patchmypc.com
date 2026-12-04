@@ -26,6 +26,6 @@ If you do not see the **Subscription Plans** and **Environments** tabs, you are 
 
 Scroll down to the **Features** section to view a list of product features by subscription level; expand each to see more details.
 
-<figure><img src="../../../../../.gitbook/assets/image (2337).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (2337).png" alt="&#x27;Features&#x27; section" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}

@@ -31,7 +31,7 @@ The _License Validation_ feature also lays the foundation for additional license
 
 The functionality of existing Cloud Companies is unaffected if License Validation has not been started or is in progress.
 
-However, all new Cloud Companies will need to successfully complete license validation and will be in read-only mode  until they do so.
+However, all new Cloud Companies will be in Read-Only mode until they successfully complete License Validation.
 {% endhint %}
 
 As License Validation is required to be completed for all Cloud Companies, if you sign in to your Cloud Company with a user account with the [Full Admin](../../../users/user-roles-reference.md) role, you will see the **Validate License Ownership** screen, which means you can start the License Validation process.
