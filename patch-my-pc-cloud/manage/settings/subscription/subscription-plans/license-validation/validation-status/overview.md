@@ -34,7 +34,7 @@ You will also see the following behaviors:
 * A banner on the **Home** page indicating the status of License Validation and any required action.
 * The **Subscription** page shows a more detailed status of License Validation and any available actions.
 * Various pop-ups are shown at user sign-in or immediately afterward to indicate important state changes with License Validation.
-* Various emails are sent to the License Owners, the user submitting the License Validation request, or affected Cloud Company administrators depending on the event.
+* [Various emails](../../../technical-references/example-license-validation-emails/) are sent to the License Owners, the user submitting the License Validation request, or affected Cloud Company administrators depending on the event.
 
 {% hint style="info" %}
 **Note**
