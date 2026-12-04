@@ -82,9 +82,17 @@ Only user accounts granted the following roles can copy license keys:
 
 {% stepper %}
 {% step %}
-### Click the pencil icon
+### Click the '+' icon
 
-Click the pencil icon beside the **License Key** field.
+Click the '**+**' icon beside the **License Key** field.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2234).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
 
 <figure><img src="../../../../../../.gitbook/assets/image (2175).png" alt="Clicking the pencil icon beside the &#x27;License Key&#x27; field" width="224"><figcaption></figcaption></figure>
 {% endstep %}
