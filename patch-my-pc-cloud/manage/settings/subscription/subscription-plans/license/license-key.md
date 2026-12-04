@@ -94,7 +94,19 @@ Click the '**+**' icon beside the **License Key** field.
 
 Paste/type the license key into the **Enter License Key** field, then click **Activate Now**.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2251).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2251).png" alt="Entering the license key in the &#x27;Enter License Key&#x27; field and clicking &#x27;Activate Now&#x27;." width="510"><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+###
+
+<figure><img src="../../../../../../.gitbook/assets/image (2261).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+###
+
+
 {% endstep %}
 {% endstepper %}
 
