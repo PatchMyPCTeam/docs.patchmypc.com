@@ -38,4 +38,10 @@ Once your Cloud Company that should have license management capabilities has had
 
 Once you click **Submit**, we check that the email address of the person submitting the License Validation request matches the License Owners we have on record.
 
+{% hint style="info" %}
+**Note**
+
+When submitting a License Validation request, you do not receive an email confirmation. You only receive an email when the License Owner acts on your License Validation request.
+{% endhint %}
+
 Depending on the outcome, we display the relevant [validation status messages](validation-status/).

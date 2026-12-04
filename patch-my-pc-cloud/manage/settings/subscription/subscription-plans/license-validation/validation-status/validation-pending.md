@@ -12,7 +12,7 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
-If the email address of the account used to submit the License Validation request does not match the License Owner we have on record, after submitting the License Validation request, you will see the **Validation Pending** screen stating that the request has been sent to the License Owners we have on file for review.
+In Patch My PC (PMPC) Cloud, if the email address of the account used to submit the License Validation request does not match the License Owners we have on record, after submitting the License Validation request, you will see the **Validation Pending** screen stating that the request has been sent to the License Owners for review.
 
 <figure><img src="../../../../../../../.gitbook/assets/image (2064).png" alt="‘Validation Pending’ screen" width="563"><figcaption></figcaption></figure>
 
@@ -46,11 +46,11 @@ What happens next depends on whether the License Validation request is:
 
 ## Approved
 
-If either the License Owner approves your License Validation request or the email address of the user used to submit a License Validation request for a Patch My PC (PMPC) Cloud Company matches the License Owner we have on record, then you will see the behavior detailed in [License Validation Has Been Completed Successfully](license-validation-completed-successfully.md).
+If either the License Owners approve your License Validation request or the email address of the user used to submit a License Validation request for a Cloud Company matches the License Owners we have on record, then you will see the behavior detailed in [License Validation Has Been Completed Successfully](license-validation-completed-successfully.md).
 
 ## Declined
 
-If the License Owner declines your License Validation request, you will see the behavior detailed in [License Validation Declined](license-validation-request-declined.md).
+If a License Owner declines your License Validation request, you will see the behavior detailed in [License Validation Declined](license-validation-request-declined.md).
 
 {% hint style="info" %}
 **Note**
@@ -62,12 +62,12 @@ However, if a License Validation request is declined for a new Cloud Company, it
 
 ## Expires
 
-If the License Owner does not approve your License Validation request within seven days, it expires, and you will see the behavior detailed in [Validation Request Expired](validation-request-expired.md).
+If a License Owner does not approve your License Validation request within seven days, it expires, and you will see the behavior detailed in [Validation Request Expired](validation-request-expired.md).
 
 {% hint style="info" %}
 **Note**
 
-If a License Validation request is declined for an existing Cloud Company, it will continue to function normally.
+If a License Validation request expires for an existing Cloud Company, it will continue to function normally.
 
-However, if a License Validation request is declined for a new Cloud Company, it will remain in Read-Only mode until License Validation is successfully completed.
+However, if a License Validation request expires for a new Cloud Company, it will remain in Read-Only mode until License Validation is successfully completed.
 {% endhint %}
