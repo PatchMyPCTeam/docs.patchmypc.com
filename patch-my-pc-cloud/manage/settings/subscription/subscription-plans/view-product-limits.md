@@ -26,7 +26,7 @@ If you do not see the **Subscription Plans** and **Environments** tabs, you are 
 
 Expand the **Cloud Limits** section to view a list of product limits per subscription level.
 
-<figure><img src="../../../../../.gitbook/assets/image (2332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (2332).png" alt="Expanding the &#x27;Cloud Limits&#x27; section" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
