@@ -180,7 +180,7 @@ Whenever you either [activate a new License](license-key.md#to-activate-a-new-li
 
 * If the Cloud Company is an Environment of another Cloud Company, you will see the screen below, which states this under the **Change License** heading.
 
-
+<figure><img src="../../../../../../.gitbook/assets/image (2269).png" alt=""><figcaption></figcaption></figure>
 
 
 
