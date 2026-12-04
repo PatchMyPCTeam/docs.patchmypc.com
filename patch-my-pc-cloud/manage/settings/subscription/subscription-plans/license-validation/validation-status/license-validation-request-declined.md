@@ -12,7 +12,7 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
-If the License Owner declines your License Validation request, you will receive the [License Validation Request Declined](../../../technical-references/example-license-validation-emails/license-validation-request-declined.md) email stating this. The banner at the top of your Cloud Portal will also change to:
+In Patch My PC (PMPC) Cloud, if a License Owner declines your License Validation request, you will receive the [License Validation Request Declined](../../../technical-references/example-license-validation-emails/license-validation-request-declined.md) email stating this. The banner at the top of your Cloud Portal will also change to:
 
 **A license validation request was declined**
 
@@ -23,7 +23,7 @@ The Cloud Portal will also display the **License Validation Request Declined** s
 {% hint style="danger" %}
 **Important**
 
-If a License Validation Request is declined for an existing Cloud Company, it will continue to function normally.
+If a License Validation request is declined for an existing Cloud Company, it will continue to function normally.
 
 However, if a License Validation Request is declined for a new Cloud Company, that company will be in Read-Only mode until License Validation is successfully completed.
 {% endhint %}
