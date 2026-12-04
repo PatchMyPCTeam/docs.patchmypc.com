@@ -124,9 +124,23 @@ Click the pencil icon beside the **License Key** field.
 {% endstep %}
 
 {% step %}
-###
+### Review the 'Edit' License screen
 
+The **Edit License** screen is shown, prompting you to enter the new license key in the **Enter License Key** field.
 
+{% hint style="danger" %}
+**Important**
+
+There are two different versions of this screen, depending on whether your Cloud Company is an Environment of another Cloud Company. See [About the Versions of the 'Edit License' screen](license-key.md#about-the-versions-of-the-edit-license-screen) for more details as you need to understand the implications before proceeding.
+{% endhint %}
+{% endstep %}
+
+{% step %}
+### Enter the License Key and  click&#x20;
+
+??
+
+<figure><img src="../../../../../../.gitbook/assets/image (2270).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -134,13 +148,13 @@ Click the pencil icon beside the **License Key** field.
 
 
 
-{% hint style="danger" %}
-This section is under development.
-{% endhint %}
-
 The **Edit License** screen is shown, prompting you to enter the new license key in the **Enter License Key** field.
 
 <figure><img src="../../../../../../.gitbook/assets/image.png" alt="&#x27;Edit License&#x27; screen" width="563"><figcaption></figcaption></figure>
+
+{% hint style="danger" %}
+This section is under development.
+{% endhint %}
 
 {% hint style="info" %}
 
@@ -166,7 +180,7 @@ The **License Key** field updates to show the newly activated license.
 
 
 
-## Versions of the 'Edit License' screen
+## About the Versions of the 'Edit License' screen
 
 Whenever you either [activate a new License](license-key.md#to-activate-a-new-license) or [use a different License Key](license-key.md#to-use-a-different-license-key), the version of the **Edit License** screen you see depends on whether or not the Cloud Company whose license you are changing is an [Environment](../../environments/overview.md) of another Cloud Company.
 
