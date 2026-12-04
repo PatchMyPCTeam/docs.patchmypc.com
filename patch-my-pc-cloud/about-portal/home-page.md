@@ -139,7 +139,7 @@ This section auto-updates as we add content.
 
 ## Managed Apps Install States
 
-The **Managed Apps Install States** section of the **Home** page shows the [Managed App Install States (Donut chart)](../insights-intune/about-dashboards/intune-page.md#managed-app-install-states-donut-chart), which provides a count of Windows and macOS managed app install states, based on data from Intune.
+The **Managed Apps Install States** section of the **Home** page shows the [Managed App Install States (Donut chart)](../insights-intune/about-dashboards/intune-page/#managed-app-install-states-donut-chart), which provides a count of Windows and macOS managed app install states, based on data from Intune.
 
 <figure><img src="../../.gitbook/assets/image (1689).png" alt="&#x27;Managed Apps Install States&#x27; section" width="563"><figcaption></figcaption></figure>
 
