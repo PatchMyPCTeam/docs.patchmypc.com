@@ -38,14 +38,14 @@ As License Validation is required to be completed for all Cloud Companies, if yo
 
 <figure><img src="../../../../../../.gitbook/assets/image (1693).png" alt="‘Validate License Ownership’ screen" width="563"><figcaption></figcaption></figure>
 
-If this appears, it does not mean there is a problem with your Cloud Company. We are simply asking you to confirm which Cloud Company is authorized to manage the license through a process we call a _License Validation Request._
+If this appears, it does not mean there is a problem with your Cloud Company. We are simply asking you to confirm which Cloud Company is authorized to manage the license through a process we call a _License Validation request._
 
 Your Cloud Company will continue to function normally unless you:
 
 * Change the license key your Cloud Company uses from one that has been validated to one that has not. Functionality of your Cloud Company will be paused until License Validation is completed successfully. Whilst validation is pending, or if the validation fails or cannot be completed, then functionality of your Cloud Company will remain paused.
 * Are a new customer and enter a license key for which you are not the License Owner.
 
-If you click **Close**, you will see the **License Validation Required** banner/section appear on the **Home** and **Subscription** pages.
+When you click **Close** on the **Validate License Ownership** screen, the **License Validation Required** banner/section appears on the **Home** and **Subscription** pages.
 
 <figure><img src="../../../../../../.gitbook/assets/image (1694).png" alt="‘License Validation Required’" width="563"><figcaption></figcaption></figure>
 
@@ -54,10 +54,10 @@ If you click **Close**, you will see the **License Validation Required** banner/
 
 Clicking **Learn More** re-opens the [Validate License Ownership](validate-ownership.md) screen where you can find out more information.
 
-You will see the **License Validation Required** banner/section appear if you [Use a Different License Key](../license/license-key.md#use-a-different-license-key).
+You will see the **License Validation Required** banner/section appear if you [Use a Different License Key](../license/license-key.md#to-use-a-different-license-key).
 {% endhint %}
 
-The **License Validation Required** banner/section will continue to appear until you have completed [License Validation](validation-status/license-validation-completed-successfully.md) successfully.
+The **License Validation Required** banner/section will continue to appear until you have successfully completed License Validation.
 
 {% hint style="info" %}
 **Note**
