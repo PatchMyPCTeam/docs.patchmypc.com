@@ -86,21 +86,15 @@ Only user accounts granted the following roles can copy license keys:
 
 Click the '**+**' icon beside the **License Key** field.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2234).png" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-
-
-<figure><img src="../../../../../../.gitbook/assets/image (2175).png" alt="Clicking the pencil icon beside the &#x27;License Key&#x27; field" width="224"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2234).png" alt="Click the &#x27;+&#x27; icon beside the License Key field" width="232"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### **Paste the license key and click 'Activate Now'**
 
 Paste/type the license key into the **Enter License Key** field, then click **Activate Now**.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2251).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
