@@ -136,49 +136,19 @@ There are two different versions of this screen, depending on whether your Cloud
 {% endstep %}
 
 {% step %}
-### Enter the License Key and  click&#x20;
+### Enter the License Key and click 'Change License'
 
-??
+Enter the new license key in the **Enter License Key** field, then click **Change License**.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2270).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2270).png" alt="Entering the new license key in the &#x27;Enter License Key&#x27; field, then clicking &#x27;Change License&#x27;." width="563"><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Complete License Validation
+
+To be able to use the new license key you will need to submit a [License Validation](../license-validation/validate-ownership.md#to-submit-a-license-validation-request) request.
 {% endstep %}
 {% endstepper %}
-
-
-
-
-
-The **Edit License** screen is shown, prompting you to enter the new license key in the **Enter License Key** field.
-
-<figure><img src="../../../../../../.gitbook/assets/image.png" alt="&#x27;Edit License&#x27; screen" width="563"><figcaption></figcaption></figure>
-
-{% hint style="danger" %}
-This section is under development.
-{% endhint %}
-
-{% hint style="info" %}
-
-{% endhint %}
-
-To enter a new license key, paste/type it into the **Enter License Key** field, then click **Activate Now**
-
-{% hint style="info" %}
-**Note**
-
-If you have already activated a different license key, it will show under the **Use Existing License** section. To switch to a different key, click the relevant license followed by **Select** which will switch your Cloud Company to use this License Key.
-{% endhint %}
-
-<figure><img src="../../../../../../.gitbook/assets/image (4227).png" alt="Entering the license key and clicking &#x27;Activate Now&#x27;" width="563"><figcaption></figcaption></figure>
-
-The **You have successfully activated your license** screen is displayed, which you can click **Close** on to dismiss.
-
-<figure><img src="../../../../../../.gitbook/assets/image (4225).png" alt="&#x27;You have successfully activated your license&#x27; screen" width="263"><figcaption></figcaption></figure>
-
-The **License Key** field updates to show the newly activated license.
-
-<figure><img src="../../../../../../.gitbook/assets/image (4226).png" alt="Updated &#x27;License Key&#x27; field" width="208"><figcaption></figcaption></figure>
-
-
 
 ## About the Versions of the 'Edit License' screen
 
