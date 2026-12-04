@@ -838,6 +838,9 @@
 * [Patch My PC Product References](patch-my-pc-product-reference/README.md "Patch My PC Product Reference")
   * [How Microsoft Intune Multi-Admin Approval affects Patch My PC products](patch-my-pc-product-reference/how-intune-maa-affects-patch-my-pc-products.md "How Intune MAA affects Patch My PC products")
   * [Language Support in Patch My PC Publisher and Cloud](patch-my-pc-product-reference/language-support.md "Language Support")
+  * [Log Reference Guide](patch-my-pc-product-reference/log-reference/README.md)
+    * [Product Logs and Events](patch-my-pc-product-reference/log-reference/product-logs-and-events.md)
+    * [Management Platform Logs](patch-my-pc-product-reference/log-reference/management-platform-logs.md)
   * [Supported Variables in Patch My PC Publisher and Cloud](patch-my-pc-product-reference/supported-variables.md "Supported Variables")
   * [Patch My PC Trust Center](patch-my-pc-product-reference/trust-center.md "Trust Center")
 * [Home Updater](home-updater/README.md)
@@ -1153,7 +1156,6 @@
   * [Book a Guided Setup Call](https://patchmypc.com/setup-call?utm_source=github\&utm_medium=referral\&utm_content=docs-sidebar)
   * [Book an Environment Review Call](https://patchmypc.com/environment-review-call?utm_source=github\&utm_medium=referral\&utm_content=docs-sidebar)
 * [Log Reference Guide for Patch My PC Products](get-help/log-reference-guide.md "Log Reference Guide")
-* [Log Reference Guide (draft)](get-help/log-reference.md)
 * [Schedule Guided Install](get-help/schedule-guided-install.md)
 
 ## 🤝 Resources

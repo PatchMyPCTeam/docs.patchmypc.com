@@ -1,0 +1,2 @@
+# Management Platform Logs
+
