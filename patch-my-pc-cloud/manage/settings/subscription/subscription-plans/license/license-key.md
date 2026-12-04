@@ -104,19 +104,17 @@ Click **Close** on the **You have successfully activated your license** screen.
 
 <figure><img src="../../../../../../.gitbook/assets/image (2261).png" alt="Clicking &#x27;Close&#x27; on the &#x27;You have successfully activated your license&#x27; screen" width="317"><figcaption></figcaption></figure>
 {% endstep %}
-
-{% step %}
-###
-
-
-{% endstep %}
 {% endstepper %}
+
+The **License Key** field updates to show the newly activated license.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2268).png" alt=""><figcaption></figcaption></figure>
+
+
 
 {% hint style="danger" %}
 This section is under development.
 {% endhint %}
-
-The **License Key** field updates to show the newly activated license.
 
 <figure><img src="../../../../../../.gitbook/assets/image (4226).png" alt="Updated &#x27;License Key&#x27; field" width="208"><figcaption></figcaption></figure>
 
