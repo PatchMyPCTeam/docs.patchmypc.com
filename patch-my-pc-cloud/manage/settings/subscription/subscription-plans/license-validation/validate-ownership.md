@@ -22,11 +22,9 @@ See [Overview of License Validation](overview.md) for more information about the
 
 <figure><img src="../../../../../../.gitbook/assets/image (1717).png" alt="‘Validate License Ownership’ screen" width="563"><figcaption></figcaption></figure>
 
-&#x20;
-
 ## To submit a License Validation request
 
-Review all of the information on the **Validate License Ownership** screen carefully, and if you want to submit a License Validation request to confirm that this license is used with this Cloud Company, click **Submit**.
+Review all of the information on the **Validate License Ownership** screen carefully, and if you want to submit a License Validation request to confirm that this license is to be used with this Cloud Company, click **Submit**.
 
 {% hint style="danger" %}
 **Important**
