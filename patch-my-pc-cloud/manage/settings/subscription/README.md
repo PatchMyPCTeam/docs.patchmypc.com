@@ -5,7 +5,7 @@ _Applies to: Patch My PC Cloud_
 {% hint style="danger" %}
 **Important**&#x20;
 
-We are currently overhauling how licensing works in PMPC Cloud. This new functionality is being tested through an invitation-only Private Preview with certain customers.&#x20;
+We are currently overhauling how licensing works in Patch My PC (PMPC) Cloud. This new functionality is being tested through an invitation-only Private Preview with certain customers.&#x20;
 
 These changes do **NOT** affect how any current or new Cloud Companies work.&#x20;
 
