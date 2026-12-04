@@ -98,9 +98,11 @@ Paste/type the license key into the **Enter License Key** field, then click **Ac
 {% endstep %}
 
 {% step %}
-###
+### **Click 'Close**
 
-<figure><img src="../../../../../../.gitbook/assets/image (2261).png" alt=""><figcaption></figcaption></figure>
+Click **Close** on the **You have successfully activated your license** screen.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2261).png" alt="Clicking &#x27;Close&#x27; on the &#x27;You have successfully activated your license&#x27; screen" width="317"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -113,12 +115,6 @@ Paste/type the license key into the **Enter License Key** field, then click **Ac
 {% hint style="danger" %}
 This section is under development.
 {% endhint %}
-
-<figure><img src="../../../../../../.gitbook/assets/image (4230).png" alt="Entering the license key into the &#x27;Enter License Key field&#x27; and clicking &#x27;Activate Now&#x27;" width="491"><figcaption></figcaption></figure>
-
-The **You have successfully activated your license** screen is displayed, which you can click **Close** on to dismiss.
-
-<figure><img src="../../../../../../.gitbook/assets/image (4225).png" alt="&#x27;You have successfully activated your license&#x27; screen" width="263"><figcaption></figcaption></figure>
 
 The **License Key** field updates to show the newly activated license.
 
