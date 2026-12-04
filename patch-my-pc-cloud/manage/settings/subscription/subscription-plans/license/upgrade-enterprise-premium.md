@@ -38,7 +38,7 @@ Navigate to any Enterprise Premium feature such as **Reporting**.
 {% endstep %}
 
 {% step %}
-### Click either 'Start 30-DayTrial' or 'Request a Quote'
+### Click either 'Start 30-Day Trial' or 'Request a Quote'
 
 On the **Subscription Plans** tab of the **Subscription** page, click either:
 

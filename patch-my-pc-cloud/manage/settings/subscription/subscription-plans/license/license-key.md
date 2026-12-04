@@ -29,7 +29,7 @@ Sign in to the Cloud Portal.
 {% endstep %}
 
 {% step %}
-### **Navigate to Subscription Plans**
+### **Navigate to 'Subscription Plans'**
 
 Navigate to **Settings | Subscription | Subscription Plans**
 
@@ -47,19 +47,19 @@ If you do not see the **Subscription Plans** and **Environments** tabs, you are 
 
 {% stepper %}
 {% step %}
-### _Click the eye icon_
+### Click the _eye_ icon
 
 <figure><img src="../../../../../../.gitbook/assets/image (2212).png" alt="Clicking the eye icon" width="224"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
-Your full license key will then be shown:
+Your full license key is shown:
 
 <figure><img src="../../../../../../.gitbook/assets/image (2162).png" alt="Full license key shown" width="220"><figcaption></figcaption></figure>
 
 ## To copy your License Key
 
-Click your license key,
+Click your license key.
 
 <figure><img src="../../../../../../.gitbook/assets/image (2169).png" alt=""><figcaption></figcaption></figure>
 
@@ -76,6 +76,8 @@ Only user accounts granted the following roles can copy license keys:
 * Full Admin With Access Management
 * Full Admin
 * Intune App Admin
+
+See [User Roles](../../../users/user-roles-reference.md) for more information.
 {% endhint %}
 
 ## To activate a new License
