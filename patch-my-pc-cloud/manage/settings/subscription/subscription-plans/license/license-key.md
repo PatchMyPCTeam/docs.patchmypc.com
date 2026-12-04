@@ -168,21 +168,12 @@ The **License Key** field updates to show the newly activated license.
 
 ## Versions of the 'Edit License' screen
 
-{% hint style="danger" %}
-This section is under development.
-{% endhint %}
-
 Whenever you either [activate a new License](license-key.md#to-activate-a-new-license) or [use a different License Key](license-key.md#to-use-a-different-license-key), the version of the **Edit License** screen you see depends on whether or not the Cloud Company whose license you are changing is an [Environment](../../environments/overview.md) of another Cloud Company.
 
-* If the Cloud Company is not an Environment of another Cloud Company, you will see the screen below.
+* If the Cloud Company is not an Environment of another Cloud Company, you will see the version of the **Edit License** screen below.
 
 <figure><img src="../../../../../../.gitbook/assets/image (2208).png" alt="Edit License screen for a Cloud Company that is not part of an Environment" width="563"><figcaption></figcaption></figure>
 
-* If the Cloud Company is an Environment of another Cloud Company, you will see the screen below, which states this under the **Change License** heading.
+* If the Cloud Company is [an Environment](../../environments/overview.md) of another Cloud Company, you will see the version of the **Edit License** screen below, which states this under the **Change License** heading.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2269).png" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
+<figure><img src="../../../../../../.gitbook/assets/image (2269).png" alt="Edit License screen for a Cloud Company that is part of an Environment" width="563"><figcaption></figcaption></figure>
