@@ -108,25 +108,7 @@ Click **Close** on the **You have successfully activated your license** screen.
 
 The **License Key** field updates to show the newly activated license.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2268).png" alt=""><figcaption></figcaption></figure>
-
-
-
-{% hint style="danger" %}
-This section is under development.
-{% endhint %}
-
-<figure><img src="../../../../../../.gitbook/assets/image (4226).png" alt="Updated &#x27;License Key&#x27; field" width="208"><figcaption></figcaption></figure>
-
-
-
-
-
-
-
-
-
-
+<figure><img src="../../../../../../.gitbook/assets/image (2268).png" alt="&#x27;License Key&#x27; field updates" width="232"><figcaption></figcaption></figure>
 
 ## To use a different License Key
 
