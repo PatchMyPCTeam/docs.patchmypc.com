@@ -56,7 +56,27 @@ Click **Yes** to uninstall the current Client so the latest version can be insta
 
 On the **Configuration** page, select the relevant **Location** from the dropdown for where the PMPC Client will be downloaded from.
 
-<figure><img src="../../../.gitbook/assets/image (2345).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2345).png" alt="Selecting the relevant location" width="563"><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Select the Release Channel
+
+From the **Release Channel** dropdown, select the channel this computer should use to receive updates to the Client. We release new versions of the Client to the **Preview** channel first.
+{% endstep %}
+
+{% step %}
+### Enter the unique 'Company ID' and click 'Next'
+
+In the **Company ID** field, enter the unique Company ID of the Cloud Company you want to enroll this Client in and click **Next**.
+
+{% hint style="info" %}
+**Note**
+
+See [Manage Company Settings](../../../patch-my-pc-cloud/manage/settings/company-settings/) for more information.
+{% endhint %}
+
+<figure><img src="../../../.gitbook/assets/image (2373).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
