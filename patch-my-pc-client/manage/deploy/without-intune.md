@@ -41,19 +41,22 @@ On the **Welcome** page of the PMPC Client Installer, click **Next**.
 {% hint style="info" %}
 **Note**
 
-If the PMPC Client is already installed on this computer, you will see the PMPC Client Already Installed dialog, which will prompt whether to uninstall it.
+If the Client is already installed on this computer, you will see the **PMPC Client Already Installed** dialog, prompting whether to uninstall it.
 
-![](<../../../.gitbook/assets/image (2339).png>)
+![Clicking ‘Yes’ to uninstall the existing Client, if detected](<../../../.gitbook/assets/image (2339).png>)
 
 
 
-Click Yes to have the current Client uninstalled so that the latest version of the Client can be installed.
-
-\<Alt-text\
-Clicking ‘Yes’ to uninstall the existing Client, if detected
+Click **Yes** to uninstall the current Client so the latest version can be installed.
 {% endhint %}
+{% endstep %}
 
+{% step %}
+### Select the relevant 'Location'
 
+On the **Configuration** page, select the relevant **Location** from the dropdown for where the PMPC Client will be downloaded from.
+
+<figure><img src="../../../.gitbook/assets/image (2345).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
