@@ -14,7 +14,7 @@ The Client can also be deployed with [Microsoft Intune.](with-intune.md)
 
 {% stepper %}
 {% step %}
-### Download the Client Installer
+### Download the Client Bootstrapper
 
 Download [PatchMyPC.Client.Tools.Bootstrap.exe](https://api.patchmypc.com/downloads/exe/PatchMyPC.Client.Bootstrapper.exe).
 {% endstep %}
@@ -34,7 +34,7 @@ Run **PatchMyPC.Client.Tools.Bootstrap.exe**
 {% step %}
 ### Click 'Next'.
 
-On the **Welcome** page of the PMPC Client Installer, click **Next**.
+On the **Welcome** page of the **PMPC Client Installer**, click **Next**.
 
 <figure><img src="../../../.gitbook/assets/image (2338).png" alt="‘Welcome’ page of the PMPC Client Installer" width="563"><figcaption></figcaption></figure>
 
@@ -143,5 +143,5 @@ This process can also be used to re-enroll a non-Intune-enrolled device that has
 {% hint style="info" %}
 **Note**&#x20;
 
-The Client does an enrollment check on startup. If this fails, the Client will use an exponential retry delay (to avoid frequent retries/spamming the client), where the next cycle could be delayed for up to 12 hours. Restarting the **Patch My PC Client** service resets this interval and forces the Client to perform an enrollment check.
+The Client does an enrollment check on startup. If this fails, the Client will use an exponential retry delay (to avoid frequent retries/spamming the Client), where the next cycle could be delayed for up to 12 hours. Restarting the **Patch My PC Client** service resets this interval and forces the Client to perform an enrollment check.
 {% endhint %}
