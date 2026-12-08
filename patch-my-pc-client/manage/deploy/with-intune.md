@@ -4,6 +4,12 @@ _Applies to: Patch My PC Client_
 
 The Patch My PC (PMPC) Client can be deployed with Microsoft Intune.
 
+{% hint style="info" %}
+**Note**
+
+The Client can be deployed without [Microsoft Intune](without-intune.md).
+{% endhint %}
+
 ## To deploy the Client with Intune
 
 {% stepper %}
@@ -31,7 +37,7 @@ The **Deploy Client** screen is shown, which is split into two sections:
 {% step %}
 ### **Click the 'Groups' dropdown**&#x20;
 
-To deploy the Client (**Preview** or **Production**), click the **Groups** dropdown&#x20;
+To deploy the Client (**Preview** or **Production**), click the **Groups** dropdown.&#x20;
 {% endstep %}
 
 {% step %}
