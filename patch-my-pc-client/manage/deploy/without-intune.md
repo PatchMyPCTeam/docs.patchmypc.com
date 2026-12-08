@@ -90,11 +90,41 @@ When you click **Next**, the:
 
 Click **Next** once the installation is complete.
 
-<figure><img src="../../../.gitbook/assets/image (2374).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2374).png" alt="Clicking ‘Next’ once the installation is complete." width="563"><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Decide whether to uncheck the 'Launch Interactive Enrollment' option
+
+On the **Complete** page, leave the **Launch Interactive Enrollment** option checked if you want to interactively enroll the Client now.
+
+{% hint style="info" %}
+**Note**
+
+If you leave the **Launch Interactive Enrollment** option checked, when you click **Close**, a browser page opens where you can enter credentials to complete the Client enrollment process. Only users with the Full Admin role can successfully complete interactive enrollment.
+
+If you cannot enroll the Client at this time, uncheck the **Launch Interactive Enrollment** option, and you will need to [manually enroll the Client interactively](without-intune.md#manual-client-enrollment).
+{% endhint %}
+
+{% hint style="danger" %}
+**Important**
+
+The newly installed Client will not function until it has been successfully enrolled.
+{% endhint %}
+
+<figure><img src="../../../.gitbook/assets/image (2375).png" alt=""><figcaption></figcaption></figure>
+
+??
 
 ??
 {% endstep %}
 {% endstepper %}
+
+
+
+
+
+## Manual Client Enrollment
 
 
 
