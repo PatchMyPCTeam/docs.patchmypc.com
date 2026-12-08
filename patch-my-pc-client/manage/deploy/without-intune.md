@@ -112,27 +112,36 @@ If you cannot enroll the Client at this time, uncheck the **Launch Interactive E
 The newly installed Client will not function until it has been successfully enrolled.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (2375).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2375).png" alt="‘Installation Complete’ screen" width="563"><figcaption></figcaption></figure>
+{% endstep %}
 
-??
-
-??
+{% step %}
+### Click 'Close'
 {% endstep %}
 {% endstepper %}
 
-
-
-
-
 ## Manual Client Enrollment
 
+A Patch My PC Client can be interactively enrolled manually if required.
 
+{% hint style="info" %}
+**Note**
 
-
-
-{% hint style="danger" %}
-Under development
+This process can also be used to re-enroll a non-Intune-enrolled device that has lost its trust with the PMPC Cloud services.
 {% endhint %}
 
+### To interactively enroll a Client manually
 
+1. Sign in to the relevant computer using an account with local **Administrator** rights.
+2. Run `%ProgramFiles%\PatchMyPC\Client\Enroll.exe`
+3. In the browser window that opens, sign in with the credentials of a user with the Full Admin role in the PMPC Cloud Company the Client is being enrolled with.\
+   \
+   If successful, a message stating authentication is complete is displayed.\
+   \
+   The Client will automatically detect the change in enrollment state on its next check.
 
+{% hint style="info" %}
+**Note**&#x20;
+
+The Client does an enrollment check on startup. If this fails, the Client will use an exponential retry delay (to avoid frequent retries/spamming the client), where the next cycle could be delayed for up to 12 hours. Restarting the **Patch My PC Client** service resets this interval and forces the Client to perform an enrollment check.
+{% endhint %}
