@@ -672,6 +672,7 @@
       * [Show Package Info option in Patch My PC Publisher](patch-my-pc-publisher/customizations/list-customizations/show-package-info.md "Show Package Info")
       * [Show Staged Content Repository option in Patch My PC Publisher](patch-my-pc-publisher/customizations/list-customizations/show-staged-content-repository.md "Show Staged Content Repository")
       * [Switch to Full Content/Metadata Only option in Patch My PC Publisher](patch-my-pc-publisher/customizations/list-customizations/switch-full-content-metadata-only.md "Switch to Full Content/Metadata Only")
+    * [Deploy multiple configurations of an app](patch-my-pc-publisher/customizations/deploy-multiple-configurations-of-an-app.md)
   * [Security in Patch My PC Publisher](patch-my-pc-publisher/security/README.md "Security")
     * [Overview of Security in Patch My PC Publisher](patch-my-pc-publisher/security/overview.md "Overview")
     * [Binary Validation in Patch My PC Publisher](patch-my-pc-publisher/security/binary-validation.md "Binary Validation")
