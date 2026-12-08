@@ -36,7 +36,24 @@ Run **PatchMyPC.Client.Tools.Bootstrap.exe**
 
 On the **Welcome** page of the PMPC Client Installer, click **Next**.
 
-<figure><img src="../../../.gitbook/assets/image (2338).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2338).png" alt="‘Welcome’ page of the PMPC Client Installer" width="563"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+**Note**
+
+If the PMPC Client is already installed on this computer, you will see the PMPC Client Already Installed dialog, which will prompt whether to uninstall it.
+
+![](<../../../.gitbook/assets/image (2339).png>)
+
+
+
+Click Yes to have the current Client uninstalled so that the latest version of the Client can be installed.
+
+\<Alt-text\
+Clicking ‘Yes’ to uninstall the existing Client, if detected
+{% endhint %}
+
+
 {% endstep %}
 {% endstepper %}
 
