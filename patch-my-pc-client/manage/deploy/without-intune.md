@@ -76,7 +76,23 @@ In the **Company ID** field, enter the unique Company ID of the Cloud Company yo
 See [Manage Company Settings](../../../patch-my-pc-cloud/manage/settings/company-settings/) for more information.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (2373).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2373).png" alt="Entering the ‘Company ID’ and clicking ‘Next’." width="563"><figcaption></figcaption></figure>
+
+When you click **Next**, the:
+
+* Existing Client (if installed) will be removed.
+* Client installer is downloaded and invoked.
+* Latest version of the Client is installed.
+{% endstep %}
+
+{% step %}
+### Click 'Next'
+
+Click **Next** once the installation is complete.
+
+<figure><img src="../../../.gitbook/assets/image (2374).png" alt=""><figcaption></figcaption></figure>
+
+??
 {% endstep %}
 {% endstepper %}
 
