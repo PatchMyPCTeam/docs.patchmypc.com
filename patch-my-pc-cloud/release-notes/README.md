@@ -25,6 +25,34 @@ Release Notes for previous years can be accessed using the following links:
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-11-11" tags="new-features-improvements,fixes" %}
+## November 4th - 11th, 2026
+
+### New Features/Improvements
+
+#### Cloud Portal
+
+* **App Catalog sorting –** When viewing the App Catalog in List mode, you can now sort it by either the **App Name** or **Last Updated** columns.
+
+### Fixes
+
+#### Cloud Portal
+
+* Resolved an issue where unsubscribing from Cloud email notifications resulted in a **Response status: 403 Forbidden** error.&#x20;
+
+#### Advanced/Patch Insights for Intune
+
+* Resolved an issue where clicking on the **Managed Apps Install States** widget on the Cloud Portal **Home** page resulted in a **getModalKey is not defined** error.
+
+#### Custom Apps
+
+* Resolved an issue where removing custom requirement scripts from a deployment did not remove them from Intune.
+
+#### Migration
+
+* Resolved an issue where the **Migration** page would not open for a previously failed app after it was reset.
+{% endupdate %}
+
 {% update date="2026-11-03" tags="new-features-improvements,fixes" %}
 ## October 14th – November 3rd, 2026
 
