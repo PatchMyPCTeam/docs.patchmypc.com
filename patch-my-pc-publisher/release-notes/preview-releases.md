@@ -11,6 +11,40 @@ You can find the Preview release notes below, and you can also learn more about 
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-09" tags="fixes,new-features-improvements" %}
+## 3.26.12032.0
+
+#### **Features** <a href="#h-features" id="h-features"></a>
+
+* Adds configurable Intune device restart behavior for applications and updates, globally or per product.
+* Includes staging status in Package Details CSV exports.
+* Shows each Intune tenant name in schedule tenant picker entries.
+* Preserves the selected products when you change an Intune tenant, and asks whether to keep them after switching Microsoft Entra tenants.
+
+#### **Improvements** <a href="#h-improvements" id="h-improvements"></a>
+
+* Aligns Intune App Certificate and Code-Signing Certificate fields with the neighboring Authentication fields.
+* Clears the "WSUS administration tools missing" banner after settings reload detects the tools are installed.
+* Clears webhook details immediately after you remove the last webhook in Publisher Settings.
+* Improves accessibility, keyboard navigation, and readability across the Publisher.
+
+#### **Fixes** <a href="#h-fixes" id="h-fixes"></a>
+
+* Prevents App Manager timeouts during large Intune report runs by limiting report fan-out and releasing the shared lock sooner.
+* Stops Intune tenant syncs from skipping large settings files with a "connecting to Intune" error.
+* Stops App Manager from logging an exception when a tenant has no local package encryption info.
+* Stops scheduled syncs from stalling when the SMTP server does not respond.
+* Disables Apply after the first saved product edit and removes the false unsaved-changes prompt on close.
+* Fixes CVE selection checkboxes becoming partially hidden when groups expand.
+* Keeps copied products visible under the Enabled filter in WSUS Updates, Configuration Manager Apps, Intune Apps, and Intune Updates.
+* Preserves publishing changes made while product trees are still loading.
+* Fixes duplicate and contradictory content repository validation messages for protected or unsupported paths.
+* Refreshes WSUS content mode labels in the tree after Configuration Wizard changes.
+* Shows the app being deleted in the Intune Application Manager progress Details panel.
+* Lets the WSUS page and product tree respond immediately when Advanced WSUS is enabled.
+* Fixes the `Set Application Architecture Requirements` menu item checkmark and warning state for default architectures.
+{% endupdate %}
+
 {% update date="2026-11-23" tags="fixes" %}
 ## 3.26.11032.0
 
