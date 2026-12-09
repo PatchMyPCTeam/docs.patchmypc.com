@@ -25,8 +25,30 @@ Release Notes for previous years can be accessed using the following links:
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-11-03" tags="new-features-improvements,fixes" %}
+## October 14th – November 3rd, 2026
+
+### New Features/Improvements
+
+#### Cloud Portal
+
+* **Improved visibility –** Added vertical scrollbars to the drawer for apps to improve visibility for customers using lower screen resolutions.
+
+### Fixes
+
+#### Cloud Portal
+
+* Resolved an issue where the **Pending Install User Count** and **Pending Install Device Count** states are missing from the **Managed Apps Install States** chart on the Cloud Portal **Home** page.
+
+#### Intune Apps
+
+* Resolved an issue where editing a macOS deployment pre-migration resulted in an error.
+{% endupdate %}
+
 {% update date="2026-10-13" tags="fixes" %}
 ## October 7th - 13th, 2026
+
+### Fixes
 
 #### Binary Free Apps
 
