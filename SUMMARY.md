@@ -143,6 +143,7 @@
         * [Operating Systems tab](patch-my-pc-cloud/insights-intune/about-dashboards/intune-page/operating-systems-tab.md)
     * [Working with Patch My PC Advanced/Patch Insights for Intune Dashboards](patch-my-pc-cloud/insights-intune/working-dashboards.md "Working with Dashboards")
     * [Technical references for Patch My PC Advanced/Patch Insights for Intune](patch-my-pc-cloud/insights-intune/technical-references/README.md "Technical references")
+      * [Automatic hiding of Inactive Devices in Patch My PC Advanced Insights for Intune](patch-my-pc-cloud/insights-intune/technical-references/automatic-hiding-of-inactive-devices-in-patch-my-pc-advanced-insights-for-intune.md "Automatic hiding of Inactive Devices")
       * [Client Data Collection in Patch My PC Advanced/Patch Insights for Intune](patch-my-pc-cloud/insights-intune/technical-references/client-data-collection/README.md "Client Data Collection")
         * [Hardware Inventory Data Collection in Patch My PC Advanced/Patch Insights for Intune](patch-my-pc-cloud/insights-intune/technical-references/client-data-collection/hardware-inventory-data.md "Hardware Inventory Data")
         * [Software Inventory Data Collection in Patch My PC Advanced/Patch Insights for Intune](patch-my-pc-cloud/insights-intune/technical-references/client-data-collection/software-inventory-data.md "Software Inventory Data")
