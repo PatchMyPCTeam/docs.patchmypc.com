@@ -25,6 +25,23 @@ Release Notes for previous years can be accessed using the following links:
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-09" tags="new-features-improvements,fixes" %}
+## November 18th - 24th, 2026
+
+### New Features/Improvements
+
+#### Cloud Portal
+
+* **Improved Items per Page –** Options to view **50** or **100** items per page have been added to the Cloud Portal nodes.
+* **Blocked JavaScript –** When users on restricted workstations attempt to access blocked JavaScript, they will now see the **Code editor couldn’t be loaded** message.
+
+### Fixes
+
+#### Intune Apps
+
+* Resolved an issue where multiple instances of the same app version were being created in Intune following the latest sync from Patch My PC Cloud.
+{% endupdate %}
+
 {% update date="2026-11-17" tags="fixes" %}
 ## November 12th - 17th, 2026
 
