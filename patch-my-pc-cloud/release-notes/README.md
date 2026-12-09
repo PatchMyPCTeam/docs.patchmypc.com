@@ -25,6 +25,19 @@ Release Notes for previous years can be accessed using the following links:
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-11-17" tags="fixes" %}
+## November 12th - 17th, 2026
+
+### Fixes
+
+#### Intune Apps
+
+* Resolved an issue where duplicate versions with different revisions are displayed in the **Update Now** dropdown for a deployment using Update Rings.
+* Resolved an issue where if conflicting processes and assignments are edited for a deployment, the assignments are not changed in Intune.
+* Resolved an issue where some apps were deployed multiple times for the same customer.
+* Resolved an issue where Discovery data collection is stuck on **Collecting Data**.
+{% endupdate %}
+
 {% update date="2026-11-11" tags="new-features-improvements,fixes" %}
 ## November 4th - 11th, 2026
 
