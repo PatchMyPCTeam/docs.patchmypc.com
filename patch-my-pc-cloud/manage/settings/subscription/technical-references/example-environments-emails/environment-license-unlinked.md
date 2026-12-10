@@ -21,5 +21,5 @@ For example, Company A adds Company B as an Environment. Some time later, Compan
 {% hint style="info" %}
 **Note**
 
-See [Use a Different License Key](../../subscription-plans/license/license-key.md#use-a-different-license-key) for more details about this email.
+See [Use a Different License Key](../../subscription-plans/license/license-key.md#to-use-a-different-license-key) for more details about this email.
 {% endhint %}
