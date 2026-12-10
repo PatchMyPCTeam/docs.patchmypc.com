@@ -25,7 +25,7 @@ Release Notes for previous years can be accessed using the following links:
 {% endhint %}
 
 {% updates format="full" %}
-{% update date="2026-12-09" tags="new-features-improvements,fixes" %}
+{% update date="2026-11-24" tags="new-features-improvements,fixes" %}
 ## November 18th - 24th, 2026
 
 ### New Features/Improvements
