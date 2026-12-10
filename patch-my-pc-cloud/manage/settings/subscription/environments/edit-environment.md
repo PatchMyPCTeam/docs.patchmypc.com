@@ -18,16 +18,38 @@ After [adding an Environment](add-environment.md), you may want to edit it to ad
 
 ## To edit an Environment
 
-1. Sign in to the relevant Cloud Company that added the additional Cloud Company.
-2. Navigate to **Settings | Subscription** and click the **Environments** tab.
-3. On the **Environments** tab, click the ellipsis (“**⋮**”) beside the relevant environment and select **Edit**.
+{% stepper %}
+{% step %}
+### Sign in to the relevant Cloud Company
+
+Sign in to the relevant Cloud Company that added the additional Cloud Company.
+{% endstep %}
+
+{% step %}
+### **Navigate to 'Settings | Subscription | Environments'**
+
+Navigate to **Settings | Subscription** and click the **Environments** tab.
+
+
+{% endstep %}
+
+{% step %}
+### **Click the ellipsis beside the relevant environment and select Edit**
+
+On the **Environments** tab, click the ellipsis (“**⋮**”) beside the relevant environment and select **Edit**.
 
 <figure><img src="../../../../../.gitbook/assets/image (1695).png" alt="Clicking ‘Edit’" width="563"><figcaption></figcaption></figure>
+{% endstep %}
 
-4. On the **Edit Environment** screen, adjust the number of **Devices Allocated** and click **Save**.
+{% step %}
+### **Adjust the number of 'Devices Allocated' and click 'Save'**
+
+On the **Edit Environment** screen, adjust the number of **Devices Allocated** and click **Save**.
 
 <figure><img src="../../../../../.gitbook/assets/image (1697).png" alt="‘Edit Environment’ screen" width="430"><figcaption></figcaption></figure>
 
 The **Devices** section and the number of **Allocated Devices** assigned to the edited Cloud Company are updated.
 
 <figure><img src="../../../../../.gitbook/assets/image (1698).png" alt="Updated ‘Devices’ and ‘Allocated Devices’ entries" width="563"><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
