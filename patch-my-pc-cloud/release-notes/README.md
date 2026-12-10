@@ -30,10 +30,6 @@ Release Notes for previous years can be accessed using the following links:
 
 ### New Features/Improvements
 
-#### Advanced/Patch Insights for Intune
-
-* **‘No Intune Connection’ improvements –** Previously, when you clicked on the **Advanced Insights** node without your Cloud Company being connected to Intune, we displayed the **AI Insights aren't available yet** message. In this scenario we now prompt you to connect to Intune.
-
 #### Managed Service Provider
 
 * **Home page functionality –** The Cloud Portal **Home** page is now available for MSP Parent and Child companies, with the same tiles as Enterprise Plus customers. MSP customers now get a per-company overview.
@@ -57,8 +53,6 @@ Release Notes for previous years can be accessed using the following links:
 #### Migration
 
 * Resolved an issue where after creating a deployment for a migrated Custom App, the Status remained stuck in **Uploading** or **In progress**.
-
-
 {% endupdate %}
 
 {% update date="2026-11-24" tags="new-features-improvements,fixes" %}
