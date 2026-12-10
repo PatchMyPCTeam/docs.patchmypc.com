@@ -12,4 +12,4 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
-This section contains various subscription-related articles for Patch My PC (PMPC) Cloud.
+This section contains various Subscription-related articles for Patch My PC (PMPC) Cloud.
