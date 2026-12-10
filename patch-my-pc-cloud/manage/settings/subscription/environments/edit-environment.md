@@ -26,7 +26,7 @@ Sign in to the relevant Cloud Company that added the additional Cloud Company.
 {% endstep %}
 
 {% step %}
-### **Navigate to 'Settings | Subscription | Environments'**
+### **Navigate to 'Environments' tab**
 
 Navigate to **Settings | Subscription** and click the **Environments** tab.
 
