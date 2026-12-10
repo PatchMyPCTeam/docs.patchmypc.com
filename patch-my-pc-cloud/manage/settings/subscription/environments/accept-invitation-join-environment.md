@@ -54,7 +54,7 @@ A Cloud Company can be linked as an Environment only when eligible.
 Cloud Companies are not eligible if they already:
 
 * Manage another license and have their own Environments.
-* Have an association with an MSP Plus license (applies to both Parent and Child customers.
+* Have an association with an MSP Plus license (applies to both Parent and Child customers).
 * Invited a user who does not hold the **Full Admin** or **License Admin** user roles.
 {% endhint %}
 {% endstep %}
