@@ -53,12 +53,12 @@ On the **Environments** tab, click the ellipsis (“**⋮**”) beside the relev
 On the **Unlink Environment** screen, complete the **Reason** field with the reason for unlinking, then click **Unlink**.
 
 <figure><img src="../../../../../.gitbook/assets/image (2062).png" alt="Completing the ‘Reason’ field and clicking ‘Unlink’" width="523"><figcaption></figcaption></figure>
-{% endstep %}
-{% endstepper %}
 
 The **Success - Environment unlinked successfully** notification is shown, and the **Environments** tab refreshes to show that the unlinked Cloud Company is no longer present, and the **Devices** and **Environments** sections update to reflect the unlinking.
 
 <figure><img src="../../../../../.gitbook/assets/image (2063).png" alt="‘Success - Environment unlinked successfully’ notification and ‘Environments’ tab refreshing" width="563"><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
 
 Any users assigned either the **Full Admin** or **License Admin** roles in the Cloud Company that has been unlinked will also receive the [Cloud Company License Unlinked](../technical-references/example-environments-emails/cloud-company-license-unlinked.md) email informing them that their Cloud Company has been unlinked.
 
