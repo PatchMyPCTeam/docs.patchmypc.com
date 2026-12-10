@@ -25,6 +25,42 @@ Release Notes for previous years can be accessed using the following links:
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-08" tags="new-features-improvements,fixes" %}
+## December 2nd – 8th, 2026
+
+### New Features/Improvements
+
+#### Advanced/Patch Insights for Intune
+
+* **‘No Intune Connection’ improvements –** Previously, when you clicked on the **Advanced Insights** node without your Cloud Company being connected to Intune, we displayed the **AI Insights aren't available yet** message. In this scenario we now prompt you to connect to Intune.
+
+#### Managed Service Provider
+
+* **Home page functionality –** The Cloud Portal **Home** page is now available for MSP Parent and Child companies, with the same tiles as Enterprise Plus customers. MSP customers now get a per-company overview.
+
+### Fixes
+
+#### Cloud Portal
+
+* Resolved an issue where users invited to a Cloud Company as either a **Custom App Admin** or **Intune App Admin** received a **403 Forbidden error** after accepting an invitation.
+* Resolved an issue where signing out of the Cloud Portal resulted in a blank screen.
+
+#### Advanced/Patch Insights for Intune
+
+* Resolved various UI-related issues.
+
+#### Managed Service Provider
+
+* Resolved an issue where the App Set details panel did not update deployment status in real time.
+* Resolved an issue where creating a company or an MSP Child shows an **isUnlinkedFromEnvironment** validation error.
+
+#### Migration
+
+* Resolved an issue where after creating a deployment for a migrated Custom App, the Status remained stuck in **Uploading** or **In progress**.
+
+
+{% endupdate %}
+
 {% update date="2026-11-24" tags="new-features-improvements,fixes" %}
 ## November 18th - 24th, 2026
 
