@@ -22,6 +22,12 @@ If you click **Close**, the **A license validation request expired** banner appe
 
 Clicking **Learn More** re-opens the **Validation Request Expired** screen, from which you can click **Resubmit** to submit a new License Validation request.
 
+{% hint style="info" %}
+**Note**
+
+We do not send an email notification to the user who submitted the License Validation request to tell them their request has expired.
+{% endhint %}
+
 {% hint style="danger" %}
 **Important**
 

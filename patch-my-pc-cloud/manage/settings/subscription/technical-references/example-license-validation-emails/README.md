@@ -18,4 +18,4 @@ During the various stages of [License Validation](../../subscription-plans/licen
 * [License Ownership Updated](license-ownership-updated.md)
 * [License Validation Request Approved](license-validation-request-approved.md)
 * [License Validation Request Declined](license-validation-request-declined.md)
-* [License Validation Request Expired](license-validation-request-expired.md)
+* [License Validation Request Expired](/broken/pages/q84LBXYugNZNClt7qayX)
