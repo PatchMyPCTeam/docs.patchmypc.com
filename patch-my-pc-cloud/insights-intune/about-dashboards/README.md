@@ -39,3 +39,47 @@ The _Charts_ section contains a series of donut charts.
 
 See [Home Page for Advanced/Patch Insights for Intune](home-page.md) for more information.
 {% endhint %}
+
+## Sharing Modals
+
+Clicking the _Share Modal_ control ("![share modal control](<../../../.gitbook/assets/image (1).png>)") allows you to share a Modal from within the Cloud Portal with another user in the same Cloud Company.
+
+### To share a Modal
+
+{% stepper %}
+{% step %}
+### Sign in
+
+Sign in to the Cloud Portal.
+{% endstep %}
+
+{% step %}
+### Open the relevant Modal
+
+Open the relevant Modal you want to share.
+{% endstep %}
+
+{% step %}
+### Click Share Modal
+
+Click the Share Modal control.
+
+<figure><img src="../../../.gitbook/assets/image.png" alt="Share Modal control" width="563"><figcaption></figcaption></figure>
+
+The **Success - Modal Link copied to Clipboard** notification is shown.
+
+<figure><img src="../../../.gitbook/assets/image (2).png" alt="&#x27;Success - Modal Link copied to Clipboard&#x27; notifcation" width="563"><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Share the link
+
+Share the link with other relevant users in the same Cloud Company.
+{% endstep %}
+
+{% step %}
+### Click the link
+
+Anyone who receives the shared link can open the Modal in a browser window without needing a user account in the Cloud Company the Modal belongs to.
+{% endstep %}
+{% endstepper %}

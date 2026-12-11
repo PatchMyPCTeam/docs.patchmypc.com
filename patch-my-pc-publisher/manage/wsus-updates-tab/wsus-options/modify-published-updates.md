@@ -12,7 +12,7 @@ It provides a centralized view of published updates and lets administrators safe
 
 Clicking **Run Wizard** opens the **Update Manager**, which is commonly used for troubleshooting, republishing workflows, and ongoing maintenance to ensure WSUS and ConfigMgr evaluate and display only the correct updates.
 
-<figure><img src="../../../../.gitbook/assets/image (1) (1) (1).png" alt="Update Manager" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (1) (1) (1) (1).png" alt="Update Manager" width="563"><figcaption></figcaption></figure>
 
 ## About the Update Manager
 
@@ -29,7 +29,7 @@ The main results grid displays each update along with key information, including
 
 The **UpdateID** column is highlighted in yellow when the update is in a WSUS state that is not considered complete or healthy.
 
-<figure><img src="../../../../.gitbook/assets/image (2).png" alt="&#x27;UpdateID&#x27; column highlighted in yellow" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2) (1).png" alt="&#x27;UpdateID&#x27; column highlighted in yellow" width="563"><figcaption></figcaption></figure>
 
 This typically indicates that publishing did not complete successfully or that update content is missing or not yet available. Common causes include incomplete content upload or metadata processing issues.
 
