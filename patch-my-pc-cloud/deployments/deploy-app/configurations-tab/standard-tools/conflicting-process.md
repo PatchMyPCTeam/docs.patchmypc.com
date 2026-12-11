@@ -35,14 +35,14 @@ This can result in data loss, so use it with care.
 
 The installation is skipped until the conflicting process is no longer in use. This will generate a 1602 error in the **PatchMyPC-ScriptRunner.log** and **AppWorkload.log** on the client side. In Intune, the status will shows as follows when you look under the Device/User Install Status blade of the package:
 
-`The user cancelled the app installation. (0x80070642)`&#x20;
+`The user cancelled the app installation. (0x80070642)`
 
 {% hint style="info" %}
 **Note**
 
 If the user snoozes/defers the update, Intune reports the installation as a failure and retries 24 hours later.
 
-See [Win32app Retry Interval – Demystified](https://patchtuesday.com/blog/tech-blog/win32app-retry-interval/) for more information about the retry behavior of Win32 packages in Intune.&#x20;
+See [Win32app Retry Interval – Demystified](https://patchtuesday.com/blog/tech-blog/win32app-retry-interval/) for more information about the retry behavior of Win32 packages in Intune.
 {% endhint %}
 
 This option can be configured with either of the following options:
@@ -57,7 +57,7 @@ This is the default option for software that cannot successfully install, update
 {% hint style="info" %}
 **Note**
 
-If the user snoozes/defers the update, Intune reports the installation as a failure and retries 24 hours later.&#x20;
+If the user snoozes/defers the update, Intune reports the installation as a failure and retries 24 hours later.
 {% endhint %}
 
 {% hint style="success" %}
@@ -137,7 +137,7 @@ You can also add or remove entries to suit your environment.
 
 ## Next Steps
 
-If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab.md) tab.
+If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab/) tab.
 
 Otherwise, navigate to the relevant tool to configure the required settings, which are explained in the relevant section.
 

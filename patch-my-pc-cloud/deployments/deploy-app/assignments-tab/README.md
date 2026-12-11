@@ -7,15 +7,15 @@ The **Assignments** tab of the Patch My PC (PMPC) Cloud deployment wizard allows
 {% hint style="info" %}
 **Note**
 
-See [Understand Patch My PC Cloud Assignments](../technical-references/understand-assignments.md) for more details about assignments and how they work in PMPC Cloud.
+See [Understand Patch My PC Cloud Assignments](../../technical-references/understand-assignments.md) for more details about assignments and how they work in PMPC Cloud.
 
-You can deploy an app without assignments as detailed in [Create a Deployment Without Assignments](../technical-references/deployment-without-assignments.md).
+You can deploy an app without assignments as detailed in [Create a Deployment Without Assignments](deployment-without-assignments.md).
 {% endhint %}
 
 From the **Assignments** page you can also:
 
-* Apply a [Template](../use-template.md) of pre-configured settings to this deployment.
-* [Enable Update Rings](../update-rings/create.md) for this deployment.
+* Apply a [Template](../../use-template.md) of pre-configured settings to this deployment.
+* [Enable Update Rings](../../update-rings/create.md) for this deployment.
 
 To add an Assignment to a deployment:
 
@@ -31,8 +31,8 @@ Assignments configured in the portal are the _source of truth_ for deployments w
 
 Also:
 
-* If your deployment uses a [Retention Policy](configurations-tab/additional-tools/retention-policy.md), using the **Update Only** assignment type will also retain the relevant number of versions of the app in addition to the regular deployment types in Intune.
-* Intune does not support using the **Update Only** assignment type with a deployment that is also configured to use [ESP Profiles](configurations-tab/additional-tools/esp-profiles.md). If you try to use this configuration, the **Deploy** button will be greyed out and the **Configurations** tab will show a red "**X**".\
+* If your deployment uses a [Retention Policy](../configurations-tab/additional-tools/retention-policy.md), using the **Update Only** assignment type will also retain the relevant number of versions of the app in addition to the regular deployment types in Intune.
+* Intune does not support using the **Update Only** assignment type with a deployment that is also configured to use [ESP Profiles](../configurations-tab/additional-tools/esp-profiles.md). If you try to use this configuration, the **Deploy** button will be greyed out and the **Configurations** tab will show a red "**X**".\
   \
   In this scenario, you either need to:
   * Remove the **Update Only** assignment type
@@ -46,7 +46,7 @@ d. **Add Uninstall –** A mandatory uninstall that will remove the application 
 
 We do not support the **Uninstall** assignment type for pkg installers.
 
-See [Uninstall a Custom App](../../custom-apps/uninstall-a-custom-app.md) for more details on how the Custom Apps uninstall feature works and its limitations.
+See [Uninstall a Custom App](../../../custom-apps/uninstall-a-custom-app.md) for more details on how the Custom Apps uninstall feature works and its limitations.
 {% endhint %}
 
 e. **Install App -** Allows the Intune admin to add **Required**, **Available**, or **Uninstall** assignments from within the Intune admin center.
@@ -56,12 +56,12 @@ f. **Update Only App -** Allows the Intune admin to add an **Update Only** assig
 {% hint style="info" %}
 **Note**
 
-See [Create a Deployment Without Assignments](../technical-references/deployment-without-assignments.md) for more details on deploying apps without assignments.
+See [Create a Deployment Without Assignments](deployment-without-assignments.md) for more details on deploying apps without assignments.
 
 Also, if the **Installed Apps Name** field on the **Configuration** tab of a Custom App is not completed, then the **Add Update Only** and **Update Only App** assignment types are unavailable, as per the tooltip you will see if you hover your mouse over either of these assignment types.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (3088).png" alt="Choosing the desired assignment type"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (3088).png" alt="Choosing the desired assignment type"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
@@ -76,7 +76,7 @@ Adding an **Available** assignment allows you to add an **Update Only** applicat
 | Include | If checked, all of the items in this group will receive the assigned app.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | Exclude | <p>If checked, all of the items in this group will not receive the assigned app.<br><br>Can be used in conjunction with <strong>Include</strong> to exclude a subset of devices when you have an <strong>Include</strong> of a superset of devices.<br><br>For example, you want to target all of your computers except for your test devices. To achieve this, you'd configure your Entra ID groups as follows:<br><br>o Check <strong>Include</strong> for your <strong>All Company Devices</strong> Entra ID group.<br>o Check <strong>Exclude</strong> for your <strong>Test Devices</strong> Entra ID group.</p> |
 
-<figure><img src="../../../.gitbook/assets/image (3089).png" alt="Choosing the relevant Entra ID security groups to target for this assignment" width="449"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (3089).png" alt="Choosing the relevant Entra ID security groups to target for this assignment" width="449"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
@@ -88,7 +88,7 @@ Also, as our portal uses application permissions to read Entra ID groups, all gr
 
 The **Assignments** page updates to show the newly added assignments, including their configuration.
 
-<figure><img src="../../../.gitbook/assets/image (3090).png" alt="“Assignments” page updates to show the newly added assignments"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (3090).png" alt="“Assignments” page updates to show the newly added assignments"><figcaption></figcaption></figure>
 
 3. Make any of the following optional modifications to the assignment(s).
 
@@ -111,6 +111,6 @@ You can click **Deploy** on this page if you don’t want to add additional assi
 {% endhint %}
 
 4. Add any additional assignments for this deployment by clicking **Add Assignment** and repeating the steps in this section.
-5.  If you are happy you have entered all of the details for the deployment correctly, click **Deploy** to deploy the app. However, we recommend you click **Next** to move to the [**Summary** ](summary-tab.md)tab, where you can verify the settings for this deployment before you deploy this app.<br>
+5.  If you are happy you have entered all of the details for the deployment correctly, click **Deploy** to deploy the app. However, we recommend you click **Next** to move to the [**Summary** ](../summary-tab.md)tab, where you can verify the settings for this deployment before you deploy this app.<br>
 
-    <figure><img src="../../../.gitbook/assets/image (3091).png" alt="Clicking &#x22;Deploy&#x22; to deploy the app"><figcaption></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/image (3091).png" alt="Clicking &#x22;Deploy&#x22; to deploy the app"><figcaption></figcaption></figure>

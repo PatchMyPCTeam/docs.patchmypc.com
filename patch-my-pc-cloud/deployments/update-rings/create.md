@@ -78,7 +78,7 @@ The updated name appears.
 {% hint style="info" %}
 **Note**
 
-See the [Assignments](../deploy-app/assignments-tab.md) section of the [Deploy an App](../deploy-app/) process for more information.
+See the [Assignments](../deploy-app/assignments-tab/) section of the [Deploy an App](../deploy-app/) process for more information.
 {% endhint %}
 
 {% hint style="success" %}

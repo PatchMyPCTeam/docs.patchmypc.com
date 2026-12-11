@@ -51,7 +51,7 @@ See [Check App Version Retention](../../../../technical-references/intune-refere
 
 ## Next Steps
 
-If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab.md) tab.
+If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab/) tab.
 
 Otherwise, navigate to the relevant tool to configure the required settings, which are explained in the relevant section.
 

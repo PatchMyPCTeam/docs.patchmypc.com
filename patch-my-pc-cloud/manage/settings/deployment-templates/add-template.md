@@ -39,7 +39,7 @@ If any configuration options mentioned on the [Configurations](../../../deployme
 {% hint style="info" %}
 **Note**
 
-See [Assignments](../../../deployments/deploy-app/assignments-tab.md) for more information about each Assignment Type.
+See [Assignments](../../../deployments/deploy-app/assignments-tab/) for more information about each Assignment Type.
 {% endhint %}
 
 8. Click **Save** to save the Template.
@@ -55,5 +55,5 @@ The **Templates** page is redisplayed along with the **Success - Template “<**
 
 You can create up to a maximum of 200 templates and at the top of the screen, we show the number of templates you have created:
 
-![Number of templates created ](<../../../../.gitbook/assets/image (572).png>)
+<img src="../../../../.gitbook/assets/image (572).png" alt="Number of templates created" data-size="original">
 {% endhint %}

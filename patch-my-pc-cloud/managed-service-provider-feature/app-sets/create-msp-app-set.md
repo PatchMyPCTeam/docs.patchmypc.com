@@ -121,7 +121,7 @@ In the current release, this page contains a subset of the options for creating 
 {% hint style="info" %}
 **Note**
 
-As this is an App Set, only certain assignment types are supported compared to a regular PMPC Cloud Deployment. See [Assignments (Deployments)](../../deployments/deploy-app/assignments-tab.md) for more details on each option.
+As this is an App Set, only certain assignment types are supported compared to a regular PMPC Cloud Deployment. See [Assignments (Deployments)](../../deployments/deploy-app/assignments-tab/) for more details on each option.
 
 Selecting the **Update Only** type (if available) will create an Update Only app in Intune alongside the Available or Required type selected.
 {% endhint %}

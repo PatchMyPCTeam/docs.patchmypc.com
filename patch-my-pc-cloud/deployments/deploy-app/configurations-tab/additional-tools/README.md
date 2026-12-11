@@ -13,13 +13,13 @@ To add one or more optional Additional Tools to a deployment, click **Add** in t
 {% hint style="success" %}
 **Tip**
 
-You can check the checkboxes beside multiple tools to add them to the list of **Additional Tools**. You can also click the **X** beside an additional tools you want to remove from the list.&#x20;
+You can check the checkboxes beside multiple tools to add them to the list of **Additional Tools**. You can also click the **X** beside an additional tools you want to remove from the list.
 {% endhint %}
 
 Any settings you configure for a deployment will be used for the current deployment and automatically applied to any new versions of the deployment as it's updated.
 
 ## Next Steps
 
-If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab.md) tab.
+If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab/) tab.
 
 Otherwise, navigate to the relevant tool to configure the required settings, which are explained in the relevant section.

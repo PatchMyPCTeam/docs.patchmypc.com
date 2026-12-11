@@ -2,7 +2,7 @@
 
 _Applies to: Patch My PC Cloud_
 
-The **App Info** tool of the Patch My PC (PMPC) Cloud deployment wizard allows you to define default values for items that will be included in the app’s metadata when it is packaged to Intune.&#x20;
+The **App Info** tool of the Patch My PC (PMPC) Cloud deployment wizard allows you to define default values for items that will be included in the app’s metadata when it is packaged to Intune.
 
 Any values set for the following items will appear in the app’s properties when viewed in the Intune admin center:
 
@@ -43,7 +43,7 @@ We pre-populate this screen with the information received from the vendor/added 
 
 ## Next Steps
 
-If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab.md) tab.
+If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab/) tab.
 
 Otherwise, navigate to the relevant tool to configure the required settings, which are explained in the relevant section.
 

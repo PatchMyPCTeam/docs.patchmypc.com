@@ -46,11 +46,11 @@ We support uploading files with the same name, provided they are in different fo
 {% hint style="info" %}
 **Note**
 
-The total number of extra folders/files is not limited, but their total size must not exceed the storage limits for your license type. See [Product Limitations](../../../../product-limits.md)  for more details.
+The total number of extra folders/files is not limited, but their total size must not exceed the storage limits for your license type. See [Product Limitations](../../../../product-limits.md) for more details.
 
 Also, if the **Installer Type** on the **General Information** page is set to **`.msi`**, the **MST File** section will be shown, allowing you to upload a single MST file. This file must have the **`.mst`** extension.
 
-!['Add MST File'](<../../../../../.gitbook/assets/image (3641).png>)
+<img src="../../../../../.gitbook/assets/image (3641).png" alt="&#x27;Add MST File&#x27;" data-size="original">
 
 \*\*
 
@@ -71,7 +71,7 @@ Once a deployment has been successfully created, you can add or remove any addit
 
 ## Next Steps
 
-If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab.md) tab.
+If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab/) tab.
 
 Otherwise, navigate to the relevant tool to configure the required settings, which are explained in the relevant section.
 

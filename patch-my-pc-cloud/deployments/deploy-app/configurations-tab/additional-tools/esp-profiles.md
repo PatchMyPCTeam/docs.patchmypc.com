@@ -42,7 +42,7 @@ At the time of writing, Intune supports a maximum of 51 profiles plus the defaul
 
 If an ESP Profile already contains the maximum of 100 apps, you will be unable to select it from the dropdown. If you hover over it, you'll see the **Total limit reached** tooltip.
 
-!['Total limit reached' tooltip](<../../../../../.gitbook/assets/image (636).png>)
+<img src="../../../../../.gitbook/assets/image (636).png" alt="&#x27;Total limit reached&#x27; tooltip" data-size="original">
 {% endhint %}
 
 The selected ESP Profile(s) are added to the **Add Profile** field.
@@ -72,20 +72,20 @@ The number of ESP Profiles selected is shown beside the **ESP Profiles** tool.
 {% hint style="info" %}
 **Note**
 
-To avoid potential conflicts, we highly recommend creating all deployments within the PMPC Cloud portal and using the ESP Profiles feature to control which apps belong to which ESP profiles. You should only use the **Enrollment Status Page** in the Intune admin center to create an ESP Profile.&#x20;
+To avoid potential conflicts, we highly recommend creating all deployments within the PMPC Cloud portal and using the ESP Profiles feature to control which apps belong to which ESP profiles. You should only use the **Enrollment Status Page** in the Intune admin center to create an ESP Profile.
 
 Other important points about ESP Profiles:
 
 * They are currently unavailable on macOS.
 * Different ESP Profiles can be used in different Update Rings if required.
 * If you edit an ESP Profile that is used in a deployment that uses Update Rings, the changes will only be applied to the version of the deployment that is applied to the ring with the lowest delay.
-* If during a Sync Schedule the number of apps within an ESP Profile exceeds 100, we do not fail the deployment. The deployment will be completed with any new versions being assigned. However, we will display a warning indicator in the portal and the message \
+* If during a Sync Schedule the number of apps within an ESP Profile exceeds 100, we do not fail the deployment. The deployment will be completed with any new versions being assigned. However, we will display a warning indicator in the portal and the message\
   \
   “**Failed to add application with version “<**_**version\_number**_**>” to “<**_**esp\_profile\_name**_**>**”.
 {% endhint %}
 
 ## Next Steps
 
-If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab.md) tab.
+If you do not want to configure any additional settings, click **Next** to move to the [Assignments](../../assignments-tab/) tab.
 
 Otherwise, navigate to the relevant tool to configure the required settings, which are explained in the relevant section.
