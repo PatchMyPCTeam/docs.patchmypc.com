@@ -1,3 +1,8 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Deploy the Patch My PC Client without Microsoft Intune
 
 _Applies to: Patch My PC Client_
