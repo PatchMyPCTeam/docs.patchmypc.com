@@ -48,24 +48,12 @@ This is why the warning message about this is displayed whenever you select eith
 
 If you choose the **Weekly** option, you can also choose which days it runs on, in addition to the sync time.
 
-<figure><img src="../../../.gitbook/assets/image (2394).png" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-
-
-
-
-
-
-<figure><img src="../../../.gitbook/assets/image (2818).png" alt="Choosing the &#x27;Weekly&#x27; option" width="563"><figcaption></figcaption></figure>
-
-
-
-
+<figure><img src="../../../.gitbook/assets/image (2394).png" alt="&#x27;Weekly&#x27; option" width="563"><figcaption></figcaption></figure>
 
 If you choose the **Monthly** option, as well as the time the sync runs, you can also choose to run it on a specific day of the month or a recurring pattern.
+
+
+
+
 
 <figure><img src="../../../.gitbook/assets/image (2819).png" alt="Choosing the “Monthly” option"><figcaption></figcaption></figure>
