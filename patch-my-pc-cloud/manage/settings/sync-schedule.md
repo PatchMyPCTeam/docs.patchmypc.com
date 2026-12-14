@@ -6,11 +6,35 @@ By default, every day our sync job runs at 2 AM Coordinated Universal Time (UTC)
 
 The _Sync Schedule_ allows you to set a different time and frequency for the sync job to run.
 
-To set a different time or frequency for the sync job:
+## To set a different time or frequency
 
-1.  Navigate to **Settings | Sync Schedule**.<br>
+{% stepper %}
+{% step %}
+### Sign in to the Cloud Portal
 
-    <figure><img src="../../../.gitbook/assets/image (2419).png" alt="Navigating to “Settings | Sync Schedule”"><figcaption></figcaption></figure>
+
+{% endstep %}
+
+{% step %}
+### **Navigate to 'Settings | Sync Schedule'.**
+
+
+{% endstep %}
+
+{% step %}
+### **Make the required changes, then click 'Save'.**
+
+On the **Sync Schedule** page, make the required changes, then click **Save**.
+
+<figure><img src="../../../.gitbook/assets/image (2377).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+
+
+
+
+1.
 2.  On the **Sync Schedule** page, make the required changes, then click **Save**.<br>
 
     <figure><img src="../../../.gitbook/assets/image-(464).png" alt="Clicking “Save” to save your changes"><figcaption></figcaption></figure>
