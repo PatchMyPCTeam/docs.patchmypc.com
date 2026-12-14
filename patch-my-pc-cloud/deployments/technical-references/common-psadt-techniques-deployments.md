@@ -57,7 +57,23 @@ See [Configure Scripts in a Deployment](../deploy-app/configurations-tab/additio
 
 Use this table to find the scenario you need and where to add its script. "Run before process checks" refers to the **Run the pre-update script before performing any auto-close or skip process checks** checkbox on a Pre-Install script.
 
-<table data-search="false"><thead><tr><th width="400.33331298828125" valign="top">Scenario</th><th width="144.6666259765625" valign="top">Add as</th><th width="213.00701904296875" valign="top">Run before process checks</th></tr></thead><tbody><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-an-installation-progress-dialog">Show an installation progress dialog</a></td><td valign="top">Pre-Install</td><td valign="top">No</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-a-message-when-the-installation-completes">Show a message when the installation completes</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-a-restart-prompt">Show a restart prompt</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#copy-files-to-all-user-profiles">Copy files to all user profiles</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#set-a-registry-value-for-all-users">Set a registry value for all users</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#allow-users-to-move-the-dialog">Allow users to move the conflicting process dialog</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#change-the-dialog-accent-color">Change the dialog accent color</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-a-custom-message">Show a custom message on the conflicting process dialog</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#relaunch-apps-that-were-closed-for-the-installation">Relaunch apps that were closed for the installation</a></td><td valign="top">Pre-Install and Post-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#prompt-for-and-validate-a-license-key">Prompt for and validate a license key</a></td><td valign="top">Pre-Install</td><td valign="top">No</td></tr></tbody></table>
+
+
+|   |   |   |
+| - | - | - |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+
+
+
+
+
+
+
+
+<table data-search="false"><thead><tr><th width="400.33331298828125" valign="top">Scenario</th><th width="113.5555419921875" valign="top">Add as</th><th width="224.11810302734375" valign="top">Run before process checks</th></tr></thead><tbody><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-an-installation-progress-dialog">Show an installation progress dialog</a></td><td valign="top">Pre-Install</td><td valign="top">No</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-a-message-when-the-installation-completes">Show a message when the installation completes</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-a-restart-prompt">Show a restart prompt</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#copy-files-to-all-user-profiles">Copy files to all user profiles</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#set-a-registry-value-for-all-users">Set a registry value for all users</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#allow-users-to-move-the-dialog">Allow users to move the conflicting process dialog</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#change-the-dialog-accent-color">Change the dialog accent color</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-a-custom-message">Show a custom message on the conflicting process dialog</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#relaunch-apps-that-were-closed-for-the-installation">Relaunch apps that were closed for the installation</a></td><td valign="top">Pre &#x26; Post-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#prompt-for-and-validate-a-license-key">Prompt for and validate a license key</a></td><td valign="top">Pre-Install</td><td valign="top">No</td></tr></tbody></table>
 
 ### User Dialogs
 
@@ -71,7 +87,7 @@ Shows a progress dialog to the user while the app installs.
 Show-ADTInstallationProgress
 ```
 
-The progress dialog closes automatically when the deployment ends. You only need to close it yourself if you want to show another dialog afterward. To do that, add this line to the top of a Post-Install script:
+The progress dialog closes automatically when the deployment ends. You only need to close it yourself if you want to show another dialog afterward, which you can do by adding this line to the top of a Post-Install script:
 
 ```powershell
 Close-ADTInstallationProgress
@@ -187,7 +203,7 @@ $PSDefaultParameterValues['Show-ADTInstallationWelcome:CustomText'] = $true
 
 Records which apps the signed-in user had open before they were closed, then relaunches them after the app installs. This scenario needs two scripts.
 
-**Step 1 - Add as:** Pre-Install, with the **Run the pre-update script before performing any auto-close or skip process checks** checkbox checked.
+**Script 1 - Add as:** Pre-Install, with the **Run the pre-update script before performing any auto-close or skip process checks** checkbox checked.
 
 Replace `'notepad', 'pwsh'` with the process names you want to relaunch.
 
@@ -195,9 +211,9 @@ Replace `'notepad', 'pwsh'` with the process names you want to relaunch.
 $RunningProcesses = Get-ADTRunningProcesses 'notepad', 'pwsh' | Where-Object { $_.Username -eq $RunAsActiveUser.NTAccount }
 ```
 
-**Step 2 - Add as:** Post-Install
+**Script 2 - Add as:** Post-Install
 
-This script selects one instance of each executable and relaunches it as the signed-in user, with its original arguments if it had any.
+This script selects one instance of each executable and relaunches it as the signed-in user, with its original arguments (where relevant).
 
 ```powershell
 if ($RunAsActiveUser) {
