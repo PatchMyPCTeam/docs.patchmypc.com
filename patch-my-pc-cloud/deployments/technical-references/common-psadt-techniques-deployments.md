@@ -12,7 +12,7 @@ This page explains:
 
 ## How PSADT is loaded
 
-As detailed in [Configure Scripts in a Deplyment](../deploy-app/configurations-tab/additional-tools/scripts/), you do not need to download, import, or upload the PSADT module yourself. PMPC Cloud detects PSADT functions in your script and bundles the toolkit with the deployment.
+As detailed in [Configure Scripts in a Deployment](../deploy-app/configurations-tab/additional-tools/scripts/), you do not need to download, import, or upload the PSADT module yourself. PMPC Cloud detects PSADT functions in your script and bundles the toolkit with the deployment.
 
 When you type or paste a PSADT function into the script editor:
 
