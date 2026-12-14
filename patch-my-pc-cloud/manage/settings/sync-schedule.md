@@ -26,7 +26,13 @@ The _Sync Schedule_ allows you to set a different time and frequency for the syn
 
 On the **Sync Schedule** page, make the required changes, then click **Save**.
 
-<figure><img src="../../../.gitbook/assets/image (2377).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2377).png" alt="Making the required changes, then clicking &#x27;Save&#x27;." width="563"><figcaption></figcaption></figure>
+
+The **Success – Sync Scheduler updated** notification is displayed.
+
+<figure><img src="../../../.gitbook/assets/image (2392).png" alt=""><figcaption></figcaption></figure>
+
+??
 {% endstep %}
 {% endstepper %}
 
@@ -35,9 +41,7 @@ On the **Sync Schedule** page, make the required changes, then click **Save**.
 
 
 1.
-2.  On the **Sync Schedule** page, make the required changes, then click **Save**.<br>
-
-    <figure><img src="../../../.gitbook/assets/image-(464).png" alt="Clicking “Save” to save your changes"><figcaption></figcaption></figure>
+2.
 
     \
     The **Success – Sync Scheduler updated** notification is displayed.<br>
