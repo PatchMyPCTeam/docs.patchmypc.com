@@ -1,4 +1,4 @@
-# Common PSADT Techniques for Deployments in Patch My PC Cloud
+# Common PSADT Techniques for Patch My PC Cloud Deployments
 
 _Applies to: Patch My PC Cloud_
 
@@ -12,14 +12,12 @@ This page explains:
 
 ## How PSADT is loaded
 
-You do not need to download, import, or upload the PSADT module yourself. PMPC Cloud detects PSADT functions in your script and bundles the toolkit with the deployment.
+As detailed in [Configure Scripts](../deploy-app/configurations-tab/additional-tools/scripts/), you do not need to download, import, or upload the PSADT module yourself. PMPC Cloud detects PSADT functions in your script and bundles the toolkit with the deployment.
 
 When you type or paste a PSADT function into the script editor:
 
 * The **Script Format** field changes from **.ps1** to **.ps1** plus the PSADT logo.
 * A warning appears confirming that PSADT functions were detected.
-
-<figure><img src="../../../.gitbook/assets/image (1660).png" alt="PSADT Function Detected" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
@@ -29,9 +27,13 @@ Devices that receive the deployment must have .NET Framework 4.7.2 or greater in
 
 * The **Enable PSADT Module** checkbox is checked, which uploads the toolkit to Intune when the deployment is created.
 
-<figure><img src="../../../.gitbook/assets/image (1661).png" alt="&#x27;Enable PSADT Module checkbox&#x27; checked" width="563"><figcaption></figcaption></figure>
-
 PSADT v3 and v4 functions are both supported. The examples on this page use v4 functions, which start with the `ADT` prefix, for example, `Show-ADTInstallationProgress`.
+
+{% hint style="info" %}
+**Note**
+
+See [Configure Scripts](../deploy-app/configurations-tab/additional-tools/scripts/) for more information.
+{% endhint %}
 
 ## Add a PSADT Script to a Deployment
 
