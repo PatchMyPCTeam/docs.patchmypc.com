@@ -1,6 +1,8 @@
-# "Warranty" tab of the "Hardware" page of Patch My PC Advanced Insights for Intune
+# 'Warranty' tab of Patch My PC Advanced Insights for Intune
 
-{% hint style="info" %}
+_Applies to: Advanced Insights for Intune_
+
+{% hint style="danger" %}
 **Private Preview**
 
 This documentation is for a pre-release feature still under development and, therefore, incomplete. As a result, both functionality and documentation are subject to change.
@@ -16,7 +18,7 @@ The dashboard considers a warranty active when its start date is before the curr
 
 ## Warranty Status List
 
-<table><thead><tr><th width="206.22222900390625" valign="top">Status</th><th valign="top">Meaning</th></tr></thead><tbody><tr><td valign="top">Active</td><td valign="top">At least one consolidated warranty period starts before the current date and ends after the current date.</td></tr><tr><td valign="top">Expired</td><td valign="top">The device has warranty data, but no consolidated warranty period covers the current date.</td></tr><tr><td valign="top">No Data</td><td valign="top">The manufacturer is supported, and the required dependency is available, but no warranty records were returned.</td></tr><tr><td valign="top">Dependency Missing</td><td valign="top">The manufacturer is supported, but the required manufacturer component or warranty data source is unavailable.</td></tr><tr><td valign="top">Unsupported</td><td valign="top">The device manufacturer is not supported for warranty collection.</td></tr></tbody></table>
+<table><thead><tr><th width="206.22222900390625" valign="top">Status</th><th valign="top">Meaning</th></tr></thead><tbody><tr><td valign="top">Active</td><td valign="top">At least one consolidated warranty period starts before the current date and ends after the current date.</td></tr><tr><td valign="top">Expired</td><td valign="top">The device has warranty data, but no consolidated warranty period covers the current date.</td></tr><tr><td valign="top">No Data</td><td valign="top">The manufacturer is supported, and the required dependency is available, but no warranty records were returned.</td></tr><tr><td valign="top">Dependency Missing</td><td valign="top">The manufacturer is supported, but the required manufacturer component or warranty data source is unavailable. Clicking this text opens our relevant documentation for setting up the collection of warranty data for that manufacturer.</td></tr><tr><td valign="top">Unsupported</td><td valign="top">The device manufacturer is not supported for warranty collection.</td></tr></tbody></table>
 
 Depending on the data available from the manufacturer, a warranty record can include:
 
@@ -39,9 +41,3 @@ Warranty data comes from the PMPC Client. The client reads data that manufacture
 
 See [Prepare Devices for Warranty Reporting](../../technical-references/prepare-devices-warranty-reporting.md) for supported manufacturers and setup instructions.
 {% endhint %}
-
-
-
-
-
-See [Prepare Devices for Warranty Reporting](/broken/pages/371314fb30f054f52547fab4df6b262c18d0cbbf) for supported manufacturers and setup instructions.
