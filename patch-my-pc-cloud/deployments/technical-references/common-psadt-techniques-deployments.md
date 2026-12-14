@@ -7,12 +7,12 @@ You can use PSAppDeployToolkit (PSADT) functions in the scripts of a Patch My PC
 This page explains:
 
 * [How PSADT is loaded](common-psadt-techniques-deployments.md#how-psadt-is-loaded)
-* [Add a PSADT Script to a Deployment](common-psadt-techniques-deployments.md#add-a-psadt-script-to-a-deployment)
+* [Add a PSADT Script to a Deployment](common-psadt-techniques-deployments.md#to-add-a-psadt-script-to-a-deployment)
 * [Example Scenarios](common-psadt-techniques-deployments.md#example-scenarios)
 
 ## How PSADT is loaded
 
-As detailed in [Configure Scripts](../deploy-app/configurations-tab/additional-tools/scripts/), you do not need to download, import, or upload the PSADT module yourself. PMPC Cloud detects PSADT functions in your script and bundles the toolkit with the deployment.
+As detailed in [Configure Scripts in a Deplyment](../deploy-app/configurations-tab/additional-tools/scripts/), you do not need to download, import, or upload the PSADT module yourself. PMPC Cloud detects PSADT functions in your script and bundles the toolkit with the deployment.
 
 When you type or paste a PSADT function into the script editor:
 
@@ -32,10 +32,10 @@ PSADT v3 and v4 functions are both supported. The examples on this page use v4 f
 {% hint style="info" %}
 **Note**
 
-See [Configure Scripts](../deploy-app/configurations-tab/additional-tools/scripts/) for more information.
+See [Configure Scripts in a Deployment](../deploy-app/configurations-tab/additional-tools/scripts/) for more information.
 {% endhint %}
 
-## Add a PSADT Script to a Deployment
+## To add a PSADT Script to a Deployment
 
 1. Either [deploy](../deploy-app/) or edit an existing deployment for the relevant app.
 2. Navigate to the **Configurations** tab.
@@ -50,7 +50,7 @@ See [Configure Scripts](../deploy-app/configurations-tab/additional-tools/script
 {% hint style="info" %}
 **Note**
 
-See [Configure Scripts in a Patch My PC Cloud Deployment](../deploy-app/configurations-tab/additional-tools/scripts/) for every option in the **Scripts** tool.
+See [Configure Scripts in a Deployment](../deploy-app/configurations-tab/additional-tools/scripts/) for more information.
 {% endhint %}
 
 ## Example Scenarios
