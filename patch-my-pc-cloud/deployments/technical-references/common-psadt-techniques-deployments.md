@@ -2,9 +2,13 @@
 
 _Applies to: Patch My PC Cloud_
 
-You can use PSAppDeployToolkit (PSADT) functions in the scripts of a Patch My PC (PMPC) Cloud deployment. This lets you do things the deployment wizard does not offer natively, such as showing an installation progress dialog, prompting the user, or copying files to every user profile.
+You can use PSAppDeployToolkit (PSADT) functions in the scripts of a Patch My PC (PMPC) Cloud deployment to perform actions that the Cloud deployment wizard does not natively offer (for example, showing an installation progress dialog, prompting the user, or copying files to every user profile).
 
-This page explains how PSADT is loaded, how to add a PSADT script to a deployment, and gives copy-and-paste examples for common scenarios.
+This page explains:
+
+* [How PSADT is loaded](common-psadt-techniques-deployments.md#how-psadt-is-loaded)
+* [Add a PSADT Script to a Deployment](common-psadt-techniques-deployments.md#add-a-psadt-script-to-a-deployment)
+* [Example Scenarios](common-psadt-techniques-deployments.md#example-scenarios)
 
 ## How PSADT is loaded
 
@@ -15,8 +19,6 @@ When you type or paste a PSADT function into the script editor:
 * The **Script Format** field changes from **.ps1** to **.ps1** plus the PSADT logo.
 * A warning appears confirming that PSADT functions were detected.
 
-
-
 <figure><img src="../../../.gitbook/assets/image (1660).png" alt="PSADT Function Detected" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
@@ -25,11 +27,11 @@ When you type or paste a PSADT function into the script editor:
 Devices that receive the deployment must have .NET Framework 4.7.2 or greater installed.
 {% endhint %}
 
-* The **Enable PSADT Module** checkbox is enabled, which uploads the toolkit to Intune when the deployment is created.
+* The **Enable PSADT Module** checkbox is checked, which uploads the toolkit to Intune when the deployment is created.
 
-<figure><img src="../../../.gitbook/assets/image (1661).png" alt="PSADT Module Enabled" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1661).png" alt="&#x27;Enable PSADT Module checkbox&#x27; checked" width="563"><figcaption></figcaption></figure>
 
-PSADT v3 and v4 functions are both supported. The examples on this page use v4 functions, which start with the `ADT` prefix, for example `Show-ADTInstallationProgress`.
+PSADT v3 and v4 functions are both supported. The examples on this page use v4 functions, which start with the `ADT` prefix, for example, `Show-ADTInstallationProgress`.
 
 ## Add a PSADT Script to a Deployment
 
@@ -39,17 +41,21 @@ PSADT v3 and v4 functions are both supported. The examples on this page use v4 f
 4. Click **Add** beside **Pre-Install** or **Post-Install**.
 5. Enter a **Script Name**.
 6. Leave **Script Format** set to **.ps1**.
-7. Paste an example from below into the script editor. The **Script Format** field changes to **.ps1** plus the PSADT logo, and a warning confirms that PSADT functions were detected.
+7. Paste an example from below into the Script Editor. The **Script Format** field changes to **.ps1** plus the PSADT logo, and a warning confirms that PSADT functions were detected.
 8. If the scenario requires it, check the **Run the pre-update script before performing any auto-close or skip process checks** checkbox.
 9. Click **Save**.
 
-See [Configure Scripts in a Patch My PC Cloud Deployment](../deploy-app/configurations-tab/additional-tools/scripts/) for every option in the **Scripts** tool.
+{% hint style="info" %}
+**Note**
 
-## Scenarios
+See [Configure Scripts in a Patch My PC Cloud Deployment](../deploy-app/configurations-tab/additional-tools/scripts/) for every option in the **Scripts** tool.
+{% endhint %}
+
+## Example Scenarios
 
 Use this table to find the scenario you need and where to add its script. "Run before process checks" refers to the **Run the pre-update script before performing any auto-close or skip process checks** checkbox on a Pre-Install script.
 
-<table data-search="false"><thead><tr><th valign="top">Scenario</th><th valign="top">Add as</th><th valign="top">Run before process checks</th></tr></thead><tbody><tr><td valign="top"><a href="common-psadt-techniques.md#show-an-installation-progress-dialog">Show an installation progress dialog</a></td><td valign="top">Pre-Install</td><td valign="top">No</td></tr><tr><td valign="top"><a href="common-psadt-techniques.md#show-a-message-when-the-installation-completes">Show a message when the installation completes</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques.md#show-a-restart-prompt">Show a restart prompt</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques.md#copy-files-to-all-user-profiles">Copy files to all user profiles</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques.md#set-a-registry-value-for-all-users">Set a registry value for all users</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques.md#allow-users-to-move-the-dialog">Allow users to move the conflicting process dialog</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques.md#change-the-dialog-accent-color">Change the dialog accent color</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques.md#show-a-custom-message">Show a custom message on the conflicting process dialog</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques.md#relaunch-apps-that-were-closed-for-the-installation">Relaunch apps that were closed for the installation</a></td><td valign="top">Pre-Install and Post-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques.md#prompt-for-and-validate-a-license-key">Prompt for and validate a license key</a></td><td valign="top">Pre-Install</td><td valign="top">No</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="400.33331298828125" valign="top">Scenario</th><th width="144.6666259765625" valign="top">Add as</th><th width="213.00701904296875" valign="top">Run before process checks</th></tr></thead><tbody><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-an-installation-progress-dialog">Show an installation progress dialog</a></td><td valign="top">Pre-Install</td><td valign="top">No</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-a-message-when-the-installation-completes">Show a message when the installation completes</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-a-restart-prompt">Show a restart prompt</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#copy-files-to-all-user-profiles">Copy files to all user profiles</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#set-a-registry-value-for-all-users">Set a registry value for all users</a></td><td valign="top">Post-Install</td><td valign="top">Not applicable</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#allow-users-to-move-the-dialog">Allow users to move the conflicting process dialog</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#change-the-dialog-accent-color">Change the dialog accent color</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#show-a-custom-message">Show a custom message on the conflicting process dialog</a></td><td valign="top">Pre-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#relaunch-apps-that-were-closed-for-the-installation">Relaunch apps that were closed for the installation</a></td><td valign="top">Pre-Install and Post-Install</td><td valign="top">Yes</td></tr><tr><td valign="top"><a href="common-psadt-techniques-deployments.md#prompt-for-and-validate-a-license-key">Prompt for and validate a license key</a></td><td valign="top">Pre-Install</td><td valign="top">No</td></tr></tbody></table>
 
 ### User Dialogs
 
