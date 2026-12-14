@@ -52,6 +52,14 @@ If you choose the **Weekly** option, you can also choose which days it runs on, 
 
 If you choose the **Monthly** option, as well as the time the sync runs, you can also choose to run it on a specific day of the month or a recurring pattern.
 
+<figure><img src="../../../.gitbook/assets/image (2400).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
+
 
 
 
