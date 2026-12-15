@@ -18,12 +18,37 @@ The _Usage_ feature is designed to help you monitor these usage limits so you ca
 The **Usage** tab is not available to MSPs and their child companies.
 {% endhint %}
 
-To see the usage information for your PMPC Cloud Company:
+## To see the usage information for your Cloud Company
 
-1. Navigate to **Settings | Company**
+{% stepper %}
+{% step %}
+### Sign in to the Cloud Portal
+
+
+{% endstep %}
+
+{% step %}
+### **Navigate to 'Settings | Company'.**
 
 <figure><img src="../../../../.gitbook/assets/image (3399).png" alt="Navigating to “Settings | Company”" width="563"><figcaption></figcaption></figure>
+{% endstep %}
 
+{% step %}
+### **Click the 'Usage' tab**
+
+On the **Company** page, click the **Usage** tab.
+
+<figure><img src="../../../../.gitbook/assets/image (2410).png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+
+
+
+
+
+
+1.
 2. On the **Company** page, click the **Usage** tab.
 
 <figure><img src="../../../../.gitbook/assets/image (3400).png" alt="Clicking the “Usage” tab" width="563"><figcaption></figcaption></figure>
