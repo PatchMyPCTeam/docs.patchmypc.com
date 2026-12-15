@@ -28,7 +28,7 @@ The **Usage** tab is not available to MSPs and their child companies.
 {% endstep %}
 
 {% step %}
-### **Navigate to 'Settings | Company'.**
+### **Navigate to 'Settings | Company'**
 
 <figure><img src="../../../../.gitbook/assets/image (3399).png" alt="Navigating to “Settings | Company”" width="563"><figcaption></figcaption></figure>
 {% endstep %}
