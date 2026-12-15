@@ -38,22 +38,11 @@ The **Usage** tab is not available to MSPs and their child companies.
 
 On the **Company** page, click the **Usage** tab.
 
-<figure><img src="../../../../.gitbook/assets/image (2410).png" alt=""><figcaption></figcaption></figure>
-{% endstep %}
-{% endstepper %}
-
-
-
-
-
-
-
-1.
-2. On the **Company** page, click the **Usage** tab.
-
-<figure><img src="../../../../.gitbook/assets/image (3400).png" alt="Clicking the “Usage” tab" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2410).png" alt="Clicking the &#x27;Usage&#x27; tab" width="563"><figcaption></figcaption></figure>
 
 The **Usage Info** for this company is shown, which is explained below.
+{% endstep %}
+{% endstepper %}
 
 {% hint style="info" %}
 **Note**
