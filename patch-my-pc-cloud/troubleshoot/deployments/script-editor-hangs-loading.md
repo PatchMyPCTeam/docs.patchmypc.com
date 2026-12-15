@@ -6,7 +6,17 @@ _Applies to: Patch My PC Cloud_
 
 Why trying to use a feature that uses the Patch My PC (PMPC) Cloud Script Editor, I see the **'Code editor couldn't be loaded'** message.
 
-<figure><img src="../../../.gitbook/assets/image (2430).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2440).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
+
+
+
+
+
+\*\*\*
 
 ### CAUSE
 
