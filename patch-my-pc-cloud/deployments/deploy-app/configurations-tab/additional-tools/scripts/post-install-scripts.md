@@ -2,7 +2,7 @@
 
 _Applies to: Patch My PC Cloud_
 
-A _Post-Install Script_ is a script that runs after the installer finishes.
+A _Post-Install Script_ runs after the installer finishes.
 
 ## To add a **Post-Install** script
 

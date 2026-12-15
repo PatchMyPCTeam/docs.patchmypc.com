@@ -2,7 +2,7 @@
 
 _Applies to: Patch My PC Cloud_
 
-A _Pre-Uninstall Script_ is a script that runs before the uninstaller.
+A _Pre-Uninstall Script_ runs before the uninstaller.
 
 ## To add a Pre-Uninstall script
 

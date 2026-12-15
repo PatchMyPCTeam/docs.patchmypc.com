@@ -2,7 +2,7 @@
 
 _Applies to: Patch My PC Cloud_
 
-A _Pre-Install Script_ is a script that runs before the installer.
+A _Pre-Install Script_ runs before the installer.
 
 ## To add a Pre-Install script
 
