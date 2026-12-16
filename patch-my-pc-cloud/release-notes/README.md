@@ -25,6 +25,20 @@ Release Notes for previous years can be accessed using the following links:
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-15" tags="fixes" %}
+## December 9th – 15th, 2026
+
+### Fixes
+
+#### Custom Apps
+
+* Resolved an issue with Custom App filtering when the **Source** and **Up To Date** filters were applied.
+
+#### Managed Service Provider
+
+* Resolved an issue where the details of an App Set did not update in real time after a change to deployment status.
+{% endupdate %}
+
 {% update date="2026-12-08" tags="new-features-improvements,fixes" %}
 ## December 2nd – 8th, 2026
 
