@@ -2,7 +2,7 @@
 
 _Applies to: Patch My PC Publisher V2.x and 3.x_
 
-Details the production release history for Patch My PC (PMPC) Publisher, the most recent release being shown first.
+Details the production release history for Patch My PC (PMPC) Publisher, with the most recent release shown first.
 
 {% updates format="full" %}
 {% update date="2026-11-30" %}

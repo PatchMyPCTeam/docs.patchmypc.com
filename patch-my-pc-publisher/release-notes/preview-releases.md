@@ -1,16 +1,61 @@
 # Preview Releases of Patch My PC Publisher
 
-_Applies to: Patch My PC Publisher V2.x_
+_Applies to: Patch My PC Publisher V2.x and 3.x_
 
-Details the production release history for preview versions of Patch My PC (PMPC) Publisher, the most recent release being shown first.
+Details the production release history for preview versions of Patch My PC (PMPC) Publisher, with the most recent release shown first.
 
 {% hint style="info" %}
 **Note**
 
-You can find the Preview release notes below, and you can also learn more about the Preview channel here: [Publisher Preview Channel](https://patchmypc.com/preview-channel).
+You can find the Preview release notes below and learn more about the Preview channel here: [Publisher Preview Channel](https://patchmypc.com/preview-channel).
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-17" tags="fixes,new-features-improvements" %}
+## 3.26.12060.0
+
+### Features <a href="#h-features" id="h-features"></a>
+
+* Adds multiple sync schedules as a public preview feature. **Install preview builds** must be enabled in the About tab.
+
+### Improvements <a href="#h-improvements" id="h-improvements"></a>
+
+* Expands products with multiple configurations when you use "Expand all tree nodes".
+* Keeps the ConfigMgr SUP sync label visible at the default window size.
+
+### Fixes <a href="#h-fixes" id="h-fixes"></a>
+
+* Fixes Apply staying disabled after reselecting an unbound Config API certificate in External Access Setup.
+* Fixes stale Intune data in App Manager and Scan Intune after retargeting a tenant card.
+* Fixes unapplied Advanced tab changes being lost when another action saves settings.
+* Fixes Intune Apps > Scan Intune showing stale results after Run Now.
+* Fixes ConfigMgr application saves failing after changing the SMS Provider connection.
+* Fixes SMS Provider connection testing and saving for resolvable short hostnames.
+* Fixes SMS Provider Test Connect passing for a changed provider name or user, then failing to save.
+* Fixes ConfigMgr application deletes by verifying retirement before removal.
+* Fixes published WSUS, ConfigMgr, and Intune updates showing the Publisher sync date instead of the catalog release date.
+* Prevents new Intune tenants from inheriting another tenant's product selections.
+* Disables the Configuration Wizard "OK" button when the selected tab has a validation error.
+* Fixes Publisher connection tests on IPv6-only servers.
+* Prevents Publisher Settings from crashing when WSUS administration tools are missing.
+* Reports successful, partial, and failed Intune deletions separately in Tenant Mismatch Checker.
+* Shows guidance for missing publishing-history CSV files instead of a raw file error in Analyze Tenants.
+* Saves Configuration Wizard script edits even when no other setting changes.
+* Fixes WSUS timestamp verification for MSP updates.
+* Refreshes saved tenant details after returning from Options or applying an Intune tenant rename.
+* Fixes content repository path change tracking and validation.
+* Reduces CPU use in the Publisher settings window when Intune Apps or WSUS Updates stays open on servers without a graphics card.
+* Shows "Completed with errors" in Sync History and HTML exports when publishing finishes with errors.
+* Fixes Intune detection log rollover for TEMP paths containing ".log" or short-path aliases.
+* Disables schedule configuration controls while a schedule is disabled.
+* Lets settings backups from older builds or other servers import successfully.
+* Fixes **Re-Sign Update** for large WSUS installers and stops one failed update from canceling the rest.
+* Preserves multi-configuration selections after reopening Publisher.
+* Fixes Intune multi-configuration products reenabling after unchecking them.
+* Preserves cloud connection settings when a cloud check fails.
+* Preserves complete webhook failure details when multiple webhooks fail.
+{% endupdate %}
+
 {% update date="2026-12-09" tags="fixes,new-features-improvements" %}
 ## 3.26.12032.0
 
