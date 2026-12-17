@@ -65,4 +65,4 @@ Also, the License Owners in Company B will receive the [License Ownership Update
 At this point, Company B can either:
 
 * Contact the License Owners and request that their Cloud Company (Company B) be added as an [Environment](../../../environments/overview.md) of the Cloud Company that is now responsible for managing this license key (Company A).
-* [Reclaim the license](../reclaim-license.md) if they believe this is a mistake and that they should be managing the license.
+* [Reclaim the license](../../license-reclaim/) if they believe this is a mistake and that they should be managing the license.

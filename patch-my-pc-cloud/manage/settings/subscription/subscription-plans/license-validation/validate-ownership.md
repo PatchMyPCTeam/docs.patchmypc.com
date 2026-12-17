@@ -31,7 +31,7 @@ Review all of the information on the **Validate License Ownership** screen caref
 
 As noted in the warning section of this screen, submit the validation request from the Cloud Company you want to use this license with going forward.
 
-If you submit the validation request from a different Cloud Company, the current License Owners will receive the request and can either decline or, if it was approved in error, [reclaim the license](reclaim-license.md).
+If you submit the validation request from a different Cloud Company, the current License Owners will receive the request and can either decline or, if it was approved in error, [reclaim the license](../license-reclaim/).
 
 Once your Cloud Company that should have license management capabilities has had its license validated, you can [invite your other Cloud Companies as Environments](../../environments/add-environment.md). It is also supported to leave them completely separate, which would have no negative impact
 {% endhint %}
