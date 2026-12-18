@@ -24,7 +24,7 @@ Detection scripts record whether an app or update is installed on the device. Ea
 
 <table><thead><tr><th width="473" valign="top">File</th><th valign="top">What it shows</th></tr></thead><tbody><tr><td valign="top"><code>PatchMyPC-SoftwareDetectionScript.log</code></td><td valign="top">App detection results.</td></tr><tr><td valign="top"><code>PatchMyPC-SoftwareUpdateDetectionScript.log</code></td><td valign="top">Update detection results.</td></tr><tr><td valign="top"><code>PatchMyPC-CustomSoftwareDetectionScript.log</code></td><td valign="top">Custom app detection results.</td></tr><tr><td valign="top"><code>PatchMyPC-CustomSoftwareUpdateDetectionScript.log</code></td><td valign="top">Custom update detection results.</td></tr><tr><td valign="top"><code>PatchMyPC-ExternalSoftwareDetectionScript.log</code></td><td valign="top">WinGet app detection results.</td></tr><tr><td valign="top"><code>PatchMyPC-ExternalSoftwareUpdateDetectionScript.log</code></td><td valign="top">WinGet update detection results.</td></tr></tbody></table>
 
-<table><thead><tr><th width="159" valign="top">Deployment</th><th width="361" valign="top">System installation</th><th valign="top">User installation</th></tr></thead><tbody><tr><td valign="top">Intune</td><td valign="top"><code>%ProgramData%\PatchMyPCIntuneLogs</code></td><td valign="top"><code>%TEMP%</code></td></tr><tr><td valign="top">ConfigMgr</td><td valign="top"><code>%WinDir%\CCM\Logs</code></td><td valign="top"><code>%TEMP%</code></td></tr><tr><td valign="top">WSUS</td><td valign="top">Not applicable</td><td valign="top">N/A</td></tr></tbody></table>
+<table><thead><tr><th width="159" valign="top">Deployment</th><th width="361" valign="top">System installation</th><th valign="top">User installation</th></tr></thead><tbody><tr><td valign="top">Intune</td><td valign="top"><code>%ProgramData%\PatchMyPCIntuneLogs</code></td><td valign="top"><code>%TEMP%</code></td></tr><tr><td valign="top">ConfigMgr</td><td valign="top"><code>%WinDir%\CCM\Logs</code></td><td valign="top"><code>%TEMP%</code></td></tr><tr><td valign="top">WSUS</td><td valign="top">N/A</td><td valign="top">N/A</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Note**
@@ -48,7 +48,7 @@ When installation logging is enabled, check these default folders on the affecte
 
 ### User Notification Logs
 
-ScriptRunner logs the notifications it shows to users, such as conflicting-process prompts and post-install messages. The log location depends on the notification branding used.
+ScriptRunner logs the notifications it shows to users, such as conflicting-process prompts. The log location depends on the notification branding used.
 
 <table><thead><tr><th width="206" valign="top">Product</th><th width="114" valign="top">Branding</th><th valign="top">Log</th></tr></thead><tbody><tr><td valign="top">Patch My PC Publisher</td><td valign="top">Classic</td><td valign="top"><code>%ProgramData%\PatchMyPC\PatchMyPC-UserNotification.log</code></td></tr><tr><td valign="top">Patch My PC Cloud</td><td valign="top">Classic</td><td valign="top"><code>%ProgramData%\PatchMyPC\PatchMyPC-UserNotification.log</code></td></tr><tr><td valign="top">Patch My PC Cloud</td><td valign="top">Modern</td><td valign="top"><code>PatchMyPC-ScriptRunner.log</code> (see <a href="patch-my-pc-scriptrunner.md#scriptrunner-log">ScriptRunner Log</a>), between the <code>Start of Powershell runspace logging</code> and <code>End of Powershell runspace logging</code> markers</td></tr></tbody></table>
 
@@ -76,7 +76,7 @@ ScriptRunner returns an exit code to Intune, ConfigMgr or WSUS when it finishes.
 {% hint style="info" %}
 **Note**
 
-ScriptRunner can also return the vendor installer's exit code. For other codes, check the vendors installer documentation.
+ScriptRunner treats `0`, `1641` and `3010` as success. For other codes, check the vendor's installer documentation.
 {% endhint %}
 
 ## See Also
