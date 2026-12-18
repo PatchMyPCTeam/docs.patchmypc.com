@@ -15,7 +15,7 @@ _Applies to: Patch My PC ScriptRunner_
 
 * **ConfigMgr:** ScriptRunner writes to the ConfigMgr client's log folder. This is `%WinDir%\CCM\Logs` unless the client was installed to a different folder. To confirm, check `LogDirectory` under `HKLM\SOFTWARE\Microsoft\CCM\Logging\@Global`.
 * **WSUS:** On devices without the ConfigMgr client, ScriptRunner creates `%WinDir%\CCM\Logs` and writes there.
-* **User installations:** `%LocalAppData%` is in the affected user's profile, `C:\Users\<username>\AppData\Local`.
+* **User installations:** `%LocalAppData%` is in the targeted user's profile, `C:\Users\<username>\AppData\Local`.
 {% endhint %}
 
 ### Detection Script Logs
@@ -35,7 +35,7 @@ Detection scripts record whether an app or update is installed on the device. Ea
 
 ### Installer Logs
 
-When installation logging is enabled, check these default folders on the affected device for logs from the app's installer.
+When installation logging is enabled, check these default folders on the device for logs from the app's installer.
 
 <table><thead><tr><th width="122" valign="top">Deployment</th><th valign="top">System installation</th><th valign="top">User installation</th></tr></thead><tbody><tr><td valign="top">Intune</td><td valign="top"><code>%ProgramData%\PatchMyPCInstallLogs</code></td><td valign="top"><code>%LocalAppData%\PatchMyPCIntuneLogs</code></td></tr><tr><td valign="top">ConfigMgr</td><td valign="top"><code>%WinDir%\CCM\Logs\PatchMyPCInstallLogs</code></td><td valign="top"><code>%LocalAppData%\PatchMyPCLogs</code></td></tr><tr><td valign="top">WSUS</td><td valign="top"><code>%WinDir%\CCM\Logs\PatchMyPCInstallLogs</code></td><td valign="top">N/A</td></tr></tbody></table>
 
@@ -57,21 +57,14 @@ ScriptRunner logs the notifications it shows to users, such as conflicting-proce
 
 With modern branding, `PatchMyPC-UserNotification.log` can still have entries. ScriptRunner uses `UserNotification.exe` to close conflicting apps, which shows nothing to the user.
 
-Patch My PC Cloud also writes `%ProgramData%\PatchMyPC\Notification\PatchMyPC-NotificationBranding.log` when it installs the branding files on the device. This log shows the branding installation activity, not the user notification activity.
+Patch My PC Cloud also installs the branding files on the device. That installation is logged separately; see [Notification Branding Logs](patch-my-pc-cloud.md#notification-branding-logs).
 {% endhint %}
 
 ## Known Exit Codes
 
 ScriptRunner returns an exit code to Intune, ConfigMgr or WSUS when it finishes. The code also appears in `PatchMyPC-ScriptRunner.log`. Use this table to see why an installation failed, was skipped or needs a restart.
 
-| Exit code | What it means                                                                                                    |
-| --------- | ---------------------------------------------------------------------------------------------------------------- |
-| `0`       | The script or installation completed successfully.                                                               |
-| `1602`    | The user selected **Snooze installation** when prompted to close a conflicting app.                              |
-| `1618`    | Another installation was running, or a conflicting app or Focus Assist caused ScriptRunner to skip installation. |
-| `3010`    | Installation succeeded. Restart the device to finish.                                                            |
-| `32767`   | The update stopped because a custom pre-install script returned a code other than `0` or `3010`.                 |
-| `32768`   | The pre-install script recommended by Patch My PC failed.                                                        |
+<table data-search="false"><thead><tr><th width="166" valign="top">Exit code</th><th valign="top">What it means</th></tr></thead><tbody><tr><td valign="top"><code>0</code></td><td valign="top">The installation or uninstallation completed successfully.</td></tr><tr><td valign="top"><code>1602</code></td><td valign="top">A user deferred instead of closing a conflicting app, or ScriptRunner couldn't show the prompt, for example because Focus Assist was on.</td></tr><tr><td valign="top"><code>1618</code></td><td valign="top">A conflicting app set to skip the installation was running, or another MSI installation was in progress.</td></tr><tr><td valign="top"><code>3010</code></td><td valign="top">The installation succeeded. Restart the device to finish.</td></tr><tr><td valign="top"><code>32767</code></td><td valign="top">A custom pre-install or pre-uninstall script returned a code other than <code>0</code> or <code>3010</code>.</td></tr><tr><td valign="top"><code>32768</code></td><td valign="top">The pre-install script recommended by Patch My PC failed.</td></tr><tr><td valign="top"><code>32769</code></td><td valign="top">A pre-install script required by Patch My PC failed.</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Note**

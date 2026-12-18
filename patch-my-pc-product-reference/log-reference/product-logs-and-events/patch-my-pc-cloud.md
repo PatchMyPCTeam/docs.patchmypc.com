@@ -16,7 +16,11 @@ The Intune Management Extension writes these logs on each managed device.
 {% hint style="info" %}
 **Note**
 
-Patch My PC apps use PowerShell detection and requirement scripts. If an app isn't installing, check `AppActionProcessor.log` for the intended action. Then check `AppWorkload.log` for the requirement and detection results, and `AgentExecutor.log` for the script output.
+Patch My PC apps use PowerShell detection and requirement scripts.
+
+* `AppActionProcessor.log` shows the intended action
+* `AppWorkload.log` the requirement and detection results
+* `AgentExecutor.log` the script execution result and output
 {% endhint %}
 
 For installation, detection and notification results from Patch My PC, see [Patch My PC ScriptRunner](patch-my-pc-scriptrunner.md).
@@ -36,9 +40,9 @@ Patch My PC Cloud deploys your notification branding as an app. This log records
 
 ### Portal Events
 
-Sign in to the [Patch My PC Cloud portal](https://portal.patchmypc.com/) as a **Full Admin** and open **Events**. Filter by app, date or operation. The portal keeps events for 30 days.
+Sign in to the [Patch My PC Cloud portal](https://portal.patchmypc.com/) as a **Full Admin** and open **Events**. Filter by app, date or operation.
 
-Select **Export** to download the filtered events as `events_log_entries.csv`.
+Select **Export** to download the filtered events as `events_log_entries.csv`. The portal keeps events for 30 days.
 
 | File                     | What it shows                                                                               |
 | ------------------------ | ------------------------------------------------------------------------------------------- |

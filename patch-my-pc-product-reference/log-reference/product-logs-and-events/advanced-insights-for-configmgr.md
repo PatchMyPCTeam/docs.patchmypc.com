@@ -38,7 +38,7 @@ The ZIP includes server and database details. If required, review [what the coll
 
 ### Installation Logs
 
-Advanced Insights setup writes this log on the server, in the %TEMP% folder of the account that ran setup.
+Advanced Insights setup writes this log on the server, in the `%TEMP%` folder of the account that ran setup.
 
 **Location**\
 `%TEMP%`
@@ -58,7 +58,7 @@ A copy of the installation log is also saved as `AdvInsights_Ver*.zip` in `%Prog
 The Advanced Insights API writes these logs on the server.
 
 **Location**\
-`%ProgramData%\AdvancedInsights\Logs\API`
+`%ProgramData%\AdvancedInsights\Logs\Api`
 
 | File                      | What it shows            |
 | ------------------------- | ------------------------ |
@@ -66,7 +66,7 @@ The Advanced Insights API writes these logs on the server.
 
 ### Windows Event Log
 
-Open **Event Viewer** on the Advanced Insights server and go to **Windows Logs > Application**. Filter by the time of the issue and these event sources.
+Open **Event Viewer** on the Advanced Insights server and go to **Windows Logs > Application**. Filter by these event sources:
 
 * `.NET Runtime`
 * `Advanced Insights`
@@ -85,6 +85,6 @@ Inventory Extensions writes this log on each ConfigMgr client.
 | ------------------------- | ------------------------------------------------------ |
 | `InventoryExtensions.log` | Inventory Extensions activity on the ConfigMgr client. |
 
-### See Also
+## See Also
 
 * [Advanced Insights Log Collector](https://docs.patchmypc.com/patch-my-pc-insights/advanced-insights-log-collector)

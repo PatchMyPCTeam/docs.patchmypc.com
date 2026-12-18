@@ -6,7 +6,7 @@ _Applies to: Patch My PC Client_
 
 ### Installation Logs <a href="#client-installation-logs" id="client-installation-logs"></a>
 
-The Patch My PC Client writes these logs on each managed device.
+Windows Installer writes this log when the Client installs on a device.
 
 **Location**\
 `%WinDir%\Temp`
@@ -15,10 +15,12 @@ The Patch My PC Client writes these logs on each managed device.
 
 ### Client Activity Logs <a href="#client-client-activity-logs" id="client-client-activity-logs"></a>
 
+The Patch My PC Client writes these logs on each managed device.
+
 **Location**\
 `%ProgramData%\PatchMyPC\Logs`
 
-<table><thead><tr><th width="232" valign="top">File</th><th valign="top">What it shows</th></tr></thead><tbody><tr><td valign="top"><code>Client.log</code></td><td valign="top">Patch My PC Client activity after installation, including inventory collection.</td></tr><tr><td valign="top"><code>Client-*.log</code></td><td valign="top">Older Client activity, kept when Client.log rolls over.</td></tr></tbody></table>
+<table><thead><tr><th width="232" valign="top">File</th><th valign="top">What it shows</th></tr></thead><tbody><tr><td valign="top"><code>Client.log</code></td><td valign="top">Patch My PC Client activity after installation, including inventory collection.</td></tr><tr><td valign="top"><code>Client-*.log</code></td><td valign="top">Older Client activity, kept when <code>Client.log</code> rolls over.</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Note**
