@@ -3,7 +3,7 @@
 _Applies to: Patch My PC Advanced Insights_
 
 {% hint style="danger" %}
-We currenly do not support HP Warranty API. Only HP Proactive Insights API and Workforce Experience. Please speak with HP about allowing software vendors to use the HP Warranty API.
+Advanced Insights does not currently support the HP Warranty API. HP warranty data is collected through the HP Proactive Insights API, which requires your HP devices to be enrolled in HP Workforce Experience.
 {% endhint %}
 
 {% hint style="danger" %}
