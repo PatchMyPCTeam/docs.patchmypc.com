@@ -6,6 +6,8 @@ _Applies to: Patch My PC Client_
 
 ### Installation Logs <a href="#client-installation-logs" id="client-installation-logs"></a>
 
+The Patch My PC Client writes these logs on each managed device.
+
 **Location**\
 `%WinDir%\Temp`
 

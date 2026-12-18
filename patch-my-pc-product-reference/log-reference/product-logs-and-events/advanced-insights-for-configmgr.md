@@ -38,6 +38,8 @@ The ZIP includes server and database details. If required, review [what the coll
 
 ### Installation Logs
 
+Advanced Insights setup writes this log on the server, in the %TEMP% folder of the account that ran setup.
+
 **Location**\
 `%TEMP%`
 
@@ -48,17 +50,19 @@ The ZIP includes server and database details. If required, review [what the coll
 {% hint style="info" %}
 **Note**
 
-Open `%TEMP%` using the account that ran setup. A copy of the installation log is also saved as `AdvInsights_Ver*.zip` in `%ProgramData%\AdvancedInsights\Logs\Installer`.
+A copy of the installation log is also saved as `AdvInsights_Ver*.zip` in `%ProgramData%\AdvancedInsights\Logs\Installer`.
 {% endhint %}
 
 ### API Logs
 
-**Location**\
-`%ProgramData%\AdvancedInsights\Logs`
+The Advanced Insights API writes these logs on the server.
 
-| File                      | What it shows                   |
-| ------------------------- | ------------------------------- |
-| `AdvancedInsightsApi.log` | API requests and server errors. |
+**Location**\
+`%ProgramData%\AdvancedInsights\Logs\API`
+
+| File                      | What it shows            |
+| ------------------------- | ------------------------ |
+| `AdvancedInsightsApi.log` | API warnings and errors. |
 
 ### Windows Event Log
 
@@ -72,7 +76,7 @@ Open **Event Viewer** on the Advanced Insights server and go to **Windows Logs >
 
 ### Inventory Extensions Logs
 
-Check this folder on the affected ConfigMgr device.
+Inventory Extensions writes this log on each ConfigMgr client.
 
 **Location**\
 `%ProgramData%\PatchMyPC\Logs`

@@ -6,7 +6,7 @@ _Applies to: Patch My PC Cloud_
 
 ### Intune App Installation Logs
 
-Intune logs app downloads, detection and installation attempts.
+The Intune Management Extension writes these logs on each managed device.
 
 **Location**\
 `%ProgramData%\Microsoft\IntuneManagementExtension\Logs`
