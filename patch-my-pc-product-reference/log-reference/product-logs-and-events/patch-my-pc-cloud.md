@@ -2,29 +2,51 @@
 
 _Applies to: Patch My PC Cloud_
 
-## Cloud Events <a href="#cloud-cloud-events" id="cloud-cloud-events"></a>
+## Client Logs
 
-### Portal Activity <a href="#cloud-portal-activity" id="cloud-portal-activity"></a>
+### Intune App Installation Logs
+
+Intune logs app downloads, detection and installation attempts.
+
+**Location**\
+`%ProgramData%\Microsoft\IntuneManagementExtension\Logs`
+
+<table><thead><tr><th width="292" valign="top">File</th><th valign="top">What it shows</th></tr></thead><tbody><tr><td valign="top"><code>AppWorkload.log</code></td><td valign="top">Win32 app download, requirement, detection and installation activity.</td></tr><tr><td valign="top"><code>AppActionProcessor.log</code></td><td valign="top">Each app's assignment intent and the action Intune takes, such as install or no action.</td></tr><tr><td valign="top"><code>AgentExecutor.log</code></td><td valign="top">PowerShell detection and requirement script runs, including script output and errors.</td></tr><tr><td valign="top"><code>IntuneManagementExtension.log</code></td><td valign="top">Intune Management Extension check-ins and policy processing.</td></tr></tbody></table>
+
+{% hint style="info" %}
+**Note**
+
+Patch My PC apps use PowerShell detection and requirement scripts. If an app isn't installing, check `AppActionProcessor.log` for the intended action. Then check `AppWorkload.log` for the requirement and detection results, and `AgentExecutor.log` for the script output.
+{% endhint %}
+
+For installation, detection and notification results from Patch My PC, see [Patch My PC ScriptRunner](patch-my-pc-scriptrunner.md).
+
+### Notification Branding Logs
+
+Patch My PC Cloud deploys your notification branding as an app. This log records that installation.
+
+**Location**\
+`%ProgramData%\PatchMyPC\Notification`
+
+| File                                 | What it shows                                                                          |
+| ------------------------------------ | -------------------------------------------------------------------------------------- |
+| `PatchMyPC-NotificationBranding.log` | Branding file copy and registration, including the company logo and localization file. |
+
+## Cloud Events
+
+### Portal Events
 
 Sign in to the [Patch My PC Cloud portal](https://portal.patchmypc.com/) as a **Full Admin** and open **Events**. Filter by app, date or operation. The portal keeps events for 30 days.
 
-### Export Events <a href="#cloud-export-events" id="cloud-export-events"></a>
-
-Select **Export** to download the filtered events as `events_log_entries.csv`. The portal keeps events for 30 days.
+Select **Export** to download the filtered events as `events_log_entries.csv`.
 
 | File                     | What it shows                                                                               |
 | ------------------------ | ------------------------------------------------------------------------------------------- |
 | `events_log_entries.csv` | Filtered portal activity, including the date, user, operation, app version and description. |
 
-## Client Logs <a href="#cloud-client-logs" id="cloud-client-logs"></a>
+## See Also
 
-### Intune App Installation <a href="#cloud-intune-app-installation" id="cloud-intune-app-installation"></a>
-
-On the affected Windows device, use the Intune app installation logs for deployment activity and the Patch My PC logs for installation and detection results.
-
-### See Also <a href="#cloud-see-also" id="cloud-see-also"></a>
-
-* [Filter events](https://docs.patchmypc.com/patch-my-pc-cloud/events/filter)
-* [Export events](https://docs.patchmypc.com/patch-my-pc-cloud/events/export)
-* [General event reference](https://docs.patchmypc.com/patch-my-pc-cloud/events/technical-references/general)
-* [Security event reference](https://docs.patchmypc.com/patch-my-pc-cloud/events/technical-references/security)
+* Filter events
+* Export events
+* General event reference
+* Security event reference

@@ -9,24 +9,20 @@ _Applies to: Patch My PC Client_
 **Location**\
 `%WinDir%\Temp`
 
-| File                                 | What it shows                                              |
-| ------------------------------------ | ---------------------------------------------------------- |
-| `PatchMyPC_Client_Installer_msi.log` | Patch My PC Client installation progress and setup errors. |
-
-{% hint style="info" %}
-**Note**
-
-If setup stops before the Client starts, only the installer log may be available.
-{% endhint %}
+<table><thead><tr><th width="329" valign="top">File</th><th valign="top">What it shows</th></tr></thead><tbody><tr><td valign="top"><code>PatchMyPC_Client_Installer_msi.log</code></td><td valign="top">Patch My PC Client installation progress and setup errors.</td></tr></tbody></table>
 
 ### Client Activity Logs <a href="#client-client-activity-logs" id="client-client-activity-logs"></a>
 
 **Location**\
 `%ProgramData%\PatchMyPC\Logs`
 
-| File         | What it shows                                                                   |
-| ------------ | ------------------------------------------------------------------------------- |
-| `Client.log` | Patch My PC Client activity after installation, including inventory collection. |
+<table><thead><tr><th width="232" valign="top">File</th><th valign="top">What it shows</th></tr></thead><tbody><tr><td valign="top"><code>Client.log</code></td><td valign="top">Patch My PC Client activity after installation, including inventory collection.</td></tr><tr><td valign="top"><code>Client-*.log</code></td><td valign="top">Older Client activity, kept when Client.log rolls over.</td></tr></tbody></table>
+
+{% hint style="info" %}
+**Note**
+
+If setup fails, `Client.log` may not exist yet. Start troubleshooting with the [Installation Logs](patch-my-pc-client.md#client-installation-logs).
+{% endhint %}
 
 ## Cloud Events <a href="#client-cloud-events" id="client-cloud-events"></a>
 

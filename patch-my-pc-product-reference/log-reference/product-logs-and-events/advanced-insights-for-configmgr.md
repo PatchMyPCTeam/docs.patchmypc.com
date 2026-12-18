@@ -2,9 +2,9 @@
 
 _Applies to: Advanced Insights for ConfigMgr_
 
-### Server Logs
+## Server Logs
 
-#### Diagnostic Logs
+### Diagnostic Logs
 
 In Advanced Insights 2.6.3 or later, sign in as an administrator. Go to **Administration > Settings**. On the first tab, select **Export Debug File** and wait for the ZIP to download.
 
@@ -13,8 +13,7 @@ In Advanced Insights 2.6.3 or later, sign in as an administrator. Go to **Admini
 <summary>Run the collector manually if the export fails or is unavailable</summary>
 
 1. Sign in to the server hosting Advanced Insights and open File Explorer.
-2. In Windows Explorer, navigate to the following folder.\
-   `C:\Program Files (x86)\Advanced Insights\Api\LogCollector`\
+2. Go to `C:\Program Files (x86)\Advanced Insights\Api\LogCollector`.\
    If you installed Advanced Insights elsewhere, open `Api\LogCollector` in the installation folder.
 3. Double-click `AdvancedInsightsLogDiag.exe`. Wait for it to finish.
 4. Find the newest `AdvancedInsights_Diag_*.zip` on the server desktop. Check the date and time in the filename.
@@ -37,7 +36,7 @@ Look for `AdvancedInsights_Diag_*.zip` in `C:\Temp` or the folder you chose.
 The ZIP includes server and database details. If required, review [what the collector includes](https://docs.patchmypc.com/patch-my-pc-insights/advanced-insights-log-collector) before sharing it.
 {% endhint %}
 
-#### Installation Logs
+### Installation Logs
 
 **Location**\
 `%TEMP%`
@@ -52,7 +51,7 @@ The ZIP includes server and database details. If required, review [what the coll
 Open `%TEMP%` using the account that ran setup. A copy of the installation log is also saved as `AdvInsights_Ver*.zip` in `%ProgramData%\AdvancedInsights\Logs\Installer`.
 {% endhint %}
 
-#### API Logs
+### API Logs
 
 **Location**\
 `%ProgramData%\AdvancedInsights\Logs`
@@ -61,25 +60,27 @@ Open `%TEMP%` using the account that ran setup. A copy of the installation log i
 | ------------------------- | ------------------------------- |
 | `AdvancedInsightsApi.log` | API requests and server errors. |
 
-#### Windows Event Log
+### Windows Event Log
 
-In Event Viewer, open **Windows Logs → Application**. Filter by the time of the issue and the relevant event sources.
+Open **Event Viewer** on the Advanced Insights server and go to **Windows Logs > Application**. Filter by the time of the issue and these event sources.
 
 * `.NET Runtime`
 * `Advanced Insights`
 * `MsiInstaller` for installation events
 
-### Client Logs
+## Client Logs
 
-#### Inventory Extensions
+### Inventory Extensions Logs
 
-**Location on the affected ConfigMgr device**\
+Check this folder on the affected ConfigMgr device.
+
+**Location**\
 `%ProgramData%\PatchMyPC\Logs`
 
 | File                      | What it shows                                          |
 | ------------------------- | ------------------------------------------------------ |
 | `InventoryExtensions.log` | Inventory Extensions activity on the ConfigMgr client. |
 
-## See Also <a href="#advanced-insights-for-configmgr-see-also" id="advanced-insights-for-configmgr-see-also"></a>
+### See Also
 
 * [Advanced Insights Log Collector](https://docs.patchmypc.com/patch-my-pc-insights/advanced-insights-log-collector)

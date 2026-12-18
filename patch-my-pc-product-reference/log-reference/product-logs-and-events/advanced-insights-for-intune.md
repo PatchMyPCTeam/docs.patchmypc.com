@@ -2,46 +2,22 @@
 
 _Applies to: Advanced Insights for Intune_
 
+{% hint style="info" %}
+**Note**
+
+Advanced Insights for Intune gets its device data from the Patch My PC Client. To troubleshoot missing or stale data, use the Client logs and events.
+{% endhint %}
+
 ## Client Logs
 
-### Client Inventory Logs
-
-**Location**\
-`%ProgramData%\PatchMyPC\Logs`
-
-| File         | What it shows                                                |
-| ------------ | ------------------------------------------------------------ |
-| `Client.log` | Patch My PC Client activity, including inventory collection. |
-
-### Installation Logs
-
-**Location**\
-`%WinDir%\Temp`
-
-| File                                 | What it shows                                              |
-| ------------------------------------ | ---------------------------------------------------------- |
-| `PatchMyPC_Client_Installer_msi.log` | Patch My PC Client installation progress and setup errors. |
+The Client logs inventory collection in `Client.log`. For the location, see [Client Activity Logs](patch-my-pc-client.md#client-client-activity-logs). If the Client isn't installed, check its [Installation Logs](patch-my-pc-client.md#client-installation-logs).
 
 ## Cloud Events
 
-### Client Deployment Events
+Client deployment changes appear in **Events** in the Patch My PC Cloud portal. For the event list and export steps, see [Client Deployment Events](patch-my-pc-client.md#client-client-deployment-events).
 
-Sign in to the [Patch My PC Cloud portal](https://portal.patchmypc.com/) as a **Full Admin** and open **Events**. Filter by **Client** and date.
+## See Also
 
-| Event                     | What it shows                                                                              |
-| ------------------------- | ------------------------------------------------------------------------------------------ |
-| Client Deployment Created | The Client deployment was created.                                                         |
-| Client Deployment Updated | The assigned Microsoft Entra groups changed or an administrator selected Uninstall Client. |
-| Client Deployment Deleted | The Client deployment was removed.                                                         |
-
-Select **Export** to download the filtered events as `events_log_entries.csv`. The portal keeps events for 30 days.
-
-| File                     | What it shows                                                                               |
-| ------------------------ | ------------------------------------------------------------------------------------------- |
-| `events_log_entries.csv` | Filtered portal activity, including the date, user, operation, app version and description. |
-
-## See Also <a href="#advanced-insights-for-intune-see-also" id="advanced-insights-for-intune-see-also"></a>
-
+* [Client inventory data and collection schedules](https://docs.patchmypc.com/patch-my-pc-cloud/insights-intune/technical-references/client-data-collection)
 * [Client deployment event reference](https://docs.patchmypc.com/patch-my-pc-cloud/events/technical-references/general#client)
-* [Cloud events](../../../patch-my-pc-cloud/events/)
 
