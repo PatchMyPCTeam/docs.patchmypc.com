@@ -4,26 +4,9 @@ _Applies to: Patch My PC Cloud_
 
 ## Client Logs
 
-### Intune App Installation Logs
+### App Installation Logs
 
-The Intune Management Extension writes these logs on each managed device.
-
-**Location**\
-`%ProgramData%\Microsoft\IntuneManagementExtension\Logs`
-
-<table><thead><tr><th width="292" valign="top">File</th><th valign="top">What it shows</th></tr></thead><tbody><tr><td valign="top"><code>AppWorkload.log</code></td><td valign="top">Win32 app download, requirement, detection and installation activity.</td></tr><tr><td valign="top"><code>AppActionProcessor.log</code></td><td valign="top">Each app's assignment intent and the action Intune takes, such as install or no action.</td></tr><tr><td valign="top"><code>AgentExecutor.log</code></td><td valign="top">PowerShell detection and requirement script runs, including script output and errors.</td></tr><tr><td valign="top"><code>IntuneManagementExtension.log</code></td><td valign="top">Intune Management Extension check-ins and policy processing.</td></tr></tbody></table>
-
-{% hint style="info" %}
-**Note**
-
-Patch My PC apps use PowerShell detection and requirement scripts.
-
-* `AppActionProcessor.log` shows the intended action
-* `AppWorkload.log` the requirement and detection results
-* `AgentExecutor.log` the script execution result and output
-{% endhint %}
-
-For installation, detection and notification results from Patch My PC, see [Patch My PC ScriptRunner](patch-my-pc-scriptrunner.md).
+Patch My PC Cloud deploys apps as Intune Win32 apps. For installation logs, see Microsoft Intune and [Patch My PC ScriptRunner](patch-my-pc-scriptrunner.md).
 
 ### Notification Branding Logs
 
