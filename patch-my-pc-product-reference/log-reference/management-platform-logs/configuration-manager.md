@@ -1,4 +1,4 @@
-# ConfigMgr
+# Configuration Manager
 
 _Applies to: Microsoft Configuration Manager_
 
@@ -84,14 +84,7 @@ The ConfigMgr client writes these logs on each device for both applications and 
 **Location**\
 `%WinDir%\CCM\Logs`
 
-| File                         | What it shows                                                                  |
-| ---------------------------- | ------------------------------------------------------------------------------ |
-| `LocationServices.log`       | Management point, software update point and distribution point lookups.        |
-| `CAS.log`                    | Content requests and the client cache.                                         |
-| `ContentTransferManager.log` | BITS and SMB download scheduling.                                              |
-| `DataTransferService.log`    | BITS transfers for policy and content.                                         |
-| `CIAgent.log`                | Compliance evaluation for applications and software updates.                   |
-| `StateMessage.log`           | State messages sent to the management point, including software update status. |
+<table data-search="false"><thead><tr><th width="274" valign="top">File</th><th valign="top">What it shows</th></tr></thead><tbody><tr><td valign="top"><code>LocationServices.log</code></td><td valign="top">Management point, software update point and distribution point lookups.</td></tr><tr><td valign="top"><code>ClientLocation.log</code></td><td valign="top">Client site assignment.</td></tr><tr><td valign="top"><code>CAS.log</code></td><td valign="top">Content requests and the client cache.</td></tr><tr><td valign="top"><code>ContentTransferManager.log</code></td><td valign="top">BITS and SMB download scheduling.</td></tr><tr><td valign="top"><code>DataTransferService.log</code></td><td valign="top">BITS transfers for policy and content.</td></tr><tr><td valign="top"><code>CMBITSManager.log</code></td><td valign="top">BITS jobs on the device.</td></tr><tr><td valign="top"><code>CIAgent.log</code></td><td valign="top">Compliance evaluation for applications and software updates.</td></tr><tr><td valign="top"><code>StateMessage.log</code></td><td valign="top">State messages sent to the management point, including software update status.</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Note**

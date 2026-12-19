@@ -25,10 +25,7 @@ If Publisher connects to ConfigMgr, the ZIP includes ConfigMgr logs from the sit
 
 Collect these from the Cloud portal.
 
-| Issue                                     | Collect                                             |
-| ----------------------------------------- | --------------------------------------------------- |
-| Apps or updates fail to publish to Intune | Company ID, Deployment ID, `events_log_entries.csv` |
-| Apps or settings changed unexpectedly     | Company ID, `events_log_entries.csv`                |
+<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Apps or updates fail to publish to Intune</td><td valign="top">Company ID, Deployment ID, <code>events_log_entries.csv</code></td></tr><tr><td valign="top">Apps or settings changed unexpectedly</td><td valign="top">Company ID, <code>events_log_entries.csv</code></td></tr></tbody></table>
 
 {% hint style="info" %}
 **Note**
@@ -42,11 +39,7 @@ Collect these from the Cloud portal.
 
 Use these for ConfigMgr issues outside Publisher, such as in-console publishing and automatic deployment rules.
 
-| Issue                                           | Collect from                 | Collect                                                   |
-| ----------------------------------------------- | ---------------------------- | --------------------------------------------------------- |
-| Updates fail to sync with in-console publishing | Site server                  | `SMS_ISVUPDATES_SYNCAGENT.log`, `WCM.log`, `wsyncmgr.log` |
-| Automatic deployment rule fails                 | Site server                  | `PatchDownloader.log`, `ruleengine.log`                   |
-| Updates fail to download from the console       | Computer running the console | `PatchDownloader.log`                                     |
+<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect from</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Updates fail to sync with in-console publishing</td><td valign="top">Site server</td><td valign="top"><code>SMS_ISVUPDATES_SYNCAGENT.log</code>, <code>WCM.log</code>, <code>wsyncmgr.log</code></td></tr><tr><td valign="top">Automatic deployment rule fails</td><td valign="top">Site server</td><td valign="top"><code>PatchDownloader.log</code>, <code>ruleengine.log</code></td></tr><tr><td valign="top">Updates fail to download from the console</td><td valign="top">Computer running the console</td><td valign="top"><code>PatchDownloader.log</code></td></tr></tbody></table>
 
 **Locations**
 
@@ -57,17 +50,17 @@ Use these for ConfigMgr issues outside Publisher, such as in-console publishing 
 {% hint style="info" %}
 **Note**
 
-If the software update point is on a remote site system, `SMS_ISVUPDATES_SYNCAGENT.log` is in `SMS\Logs` on that server.
+* If the software update point is on a remote site system, `SMS_ISVUPDATES_SYNCAGENT.log` is in `SMS\Logs` on that server.
+* If `PatchDownloader.log` isn't in `%ProgramFiles%\SMS_CCM\Logs`, check `LogDirectory` under `HKLM\SOFTWARE\Microsoft\CCM\Logging\@Global` on the site server.
+* In a Remote Desktop session, `%TEMP%` can be a numbered subfolder, such as `%TEMP%\2`.
+* If Support asks, also collect `SoftwareDistribution.log` from `%ProgramFiles%\Update Services\LogFiles` on the WSUS server.
 {% endhint %}
 
 ### Advanced Insights for ConfigMgr
 
 Collect these from the Advanced Insights server.
 
-| Issue                              | Collect                          |
-| ---------------------------------- | -------------------------------- |
-| Advanced Insights fails to install | `AdvInsights.log`                |
-| Advanced Insights shows errors     | Advanced Insights diagnostic ZIP |
+<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Advanced Insights fails to install</td><td valign="top"><code>AdvInsights.log</code></td></tr><tr><td valign="top">Advanced Insights shows errors</td><td valign="top">Advanced Insights diagnostic ZIP</td></tr></tbody></table>
 
 **Locations**
 
@@ -82,10 +75,7 @@ Use this section for issues on devices, such as apps or updates that fail to ins
 
 Use these for apps and updates deployed with Intune.
 
-| Issue                           | Collect                                                                                                                                                           |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Apps or updates fail to install | `AgentExecutor.log`, `AppActionProcessor.log`, `AppWorkload.log`, `IntuneManagementExtension.log`, `PatchMyPC-*DetectionScript.log`, `PatchMyPC-ScriptRunner.log` |
-| Notifications don't appear      | `PatchMyPC-NotificationBranding.log`, `PatchMyPC-ScriptRunner.log`, `PatchMyPC-UserNotification.log`                                                              |
+<table><thead><tr><th width="257" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Apps or updates fail to install</td><td valign="top"><code>AgentExecutor.log</code>, <code>AppActionProcessor.log</code>, <code>AppWorkload.log</code>, <code>IntuneManagementExtension.log</code>, <code>PatchMyPC-*DetectionScript.log</code>, <code>PatchMyPC-ScriptRunner.log</code></td></tr><tr><td valign="top">Notifications don't appear</td><td valign="top"><code>PatchMyPC-NotificationBranding.log</code>, <code>PatchMyPC-ScriptRunner.log</code>, <code>PatchMyPC-UserNotification.log</code></td></tr></tbody></table>
 
 **Locations**
 
@@ -104,12 +94,7 @@ For apps installed for a user, `PatchMyPC-ScriptRunner.log` is in `%LocalAppData
 
 Use these for applications and updates deployed with ConfigMgr.
 
-| Issue                          | Collect                                                                                                                                                                                                                                                                                      |
-| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Applications fail to install   | `AppDiscovery.log`, `AppEnforce.log`, `AppIntentEval.log`, `CAS.log`, `CIAgent.log`, `DataTransferService.log`, `PatchMyPC-*DetectionScript.log`, `PatchMyPC-ScriptRunner.log`, `StateMessage.log`                                                                                           |
-| Updates fail to install        | `CAS.log`, `DataTransferService.log`, `DeltaDownload.log`, `ScanAgent.log`, `StateMessage.log`, `UpdatesDeployment.log`, `UpdatesHandler.log`, `UpdatesStore.log`, `WindowsUpdate.log`, `WUAHandler.log`. If present, also `PatchMyPC-ScriptRunner.log` and `PatchMyPC-*DetectionScript.log` |
-| Stuck at Preparing to download | `CAS.log`, `CIAgent.log`, `ContentTransferManager.log`, `DataTransferService.log`, `LocationServices.log`, `StateMessage.log`, `UpdatesDeployment.log`, `UpdatesHandler.log`, `UpdatesStore.log`. If present, also `PatchMyPC-ScriptRunner.log` and `PatchMyPC-*DetectionScript.log`         |
-| Notifications don't appear     | `PatchMyPC-ScriptRunner.log`, `PatchMyPC-UserNotification.log`                                                                                                                                                                                                                               |
+<table><thead><tr><th width="228" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Applications fail to install</td><td valign="top"><code>AppDiscovery.log</code>, <code>AppEnforce.log</code>, <code>AppIntentEval.log</code>, <code>CAS.log</code>, <code>CIAgent.log</code>, <code>DataTransferService.log</code>, <code>PatchMyPC-*DetectionScript.log</code>, <code>PatchMyPC-ScriptRunner.log</code>, <code>StateMessage.log</code></td></tr><tr><td valign="top">Updates fail to install</td><td valign="top"><code>CAS.log</code>, <code>DataTransferService.log</code>, <code>DeltaDownload.log</code>, <code>ScanAgent.log</code>, <code>StateMessage.log</code>, <code>UpdatesDeployment.log</code>, <code>UpdatesHandler.log</code>, <code>UpdatesStore.log</code>, <code>WindowsUpdate.log</code>, <code>WUAHandler.log</code>. If present, also <code>PatchMyPC-ScriptRunner.log</code> and <code>PatchMyPC-*DetectionScript.log</code></td></tr><tr><td valign="top">Stuck at Preparing to download</td><td valign="top"><code>CAS.log</code>, <code>CIAgent.log</code>, <code>ClientLocation.log</code>, <code>CMBITSManager.log</code>, <code>ContentTransferManager.log</code>, <code>DataTransferService.log</code>, <code>LocationServices.log</code>, <code>StateMessage.log</code>, <code>UpdatesDeployment.log</code>, <code>UpdatesHandler.log</code>, <code>UpdatesStore.log</code>. If present, also <code>PatchMyPC-ScriptRunner.log</code> and <code>PatchMyPC-*DetectionScript.log</code></td></tr><tr><td valign="top">Notifications don't appear</td><td valign="top"><code>PatchMyPC-ScriptRunner.log</code>, <code>PatchMyPC-UserNotification.log</code></td></tr></tbody></table>
 
 **Locations**
 
@@ -128,9 +113,7 @@ Use these for applications and updates deployed with ConfigMgr.
 
 Use these for updates deployed with WSUS without ConfigMgr.
 
-| Issue                   | Collect                                                                                                                                                            |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Updates fail to install | `WindowsUpdate.log`, `WindowsUpdateClient/Operational` events saved as `.evtx`. If present, also `PatchMyPC-ScriptRunner.log` and `PatchMyPC-*DetectionScript.log` |
+<table><thead><tr><th width="218" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Updates fail to install</td><td valign="top"><code>WindowsUpdate.log</code>, <code>WindowsUpdateClient/Operational</code> events saved as <code>.evtx</code>. If present, also <code>PatchMyPC-ScriptRunner.log</code> and <code>PatchMyPC-*DetectionScript.log</code></td></tr></tbody></table>
 
 **Locations**
 
@@ -142,10 +125,7 @@ Use these for updates deployed with WSUS without ConfigMgr.
 
 Use these for issues with the Patch My PC Client, including Advanced Insights for Intune data that the client collects.
 
-| Issue                                                       | Collect                              |
-| ----------------------------------------------------------- | ------------------------------------ |
-| Patch My PC Client fails to install                         | `PatchMyPC_Client_Installer_msi.log` |
-| Advanced Insights for Intune data is missing or out of date | `Client.log`                         |
+<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Patch My PC Client fails to install</td><td valign="top"><code>PatchMyPC_Client_Installer_msi.log</code></td></tr><tr><td valign="top">Advanced Insights for Intune data is missing or out of date</td><td valign="top"><code>Client.log</code></td></tr></tbody></table>
 
 **Locations**
 
@@ -156,9 +136,7 @@ Use these for issues with the Patch My PC Client, including Advanced Insights fo
 
 Use these if Advanced Insights for ConfigMgr is missing inventory data for a device.
 
-| Issue                                           | Collect                   |
-| ----------------------------------------------- | ------------------------- |
-| Device inventory data is missing or out of date | `InventoryExtensions.log` |
+<table><thead><tr><th width="386" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Device inventory data is missing or out of date</td><td valign="top"><code>InventoryExtensions.log</code></td></tr></tbody></table>
 
 **Location**\
 `%ProgramData%\PatchMyPC\Logs`
@@ -179,9 +157,13 @@ After you collect the logs, send them to Support in one ZIP file.
 
 ### Share Large Files
 
-If the ZIP file is too large to attach:
+If the ZIP file is too large to attach to the case:
 
 1. Go to [patchmypc.com/share](https://patchmypc.com/share).
 2. Enter the first and last name you used on your support case.
 3. Upload the ZIP file.
-4. Reply to your case with the file name so Support can find it.
+
+## See Also
+
+* [Management Platform Logs](management-platform-logs/)
+* [Product Logs and Events](product-logs-and-events/)
