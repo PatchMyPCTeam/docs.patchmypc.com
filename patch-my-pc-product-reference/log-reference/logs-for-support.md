@@ -12,6 +12,8 @@ Use this section for issues on your servers or in the Patch My PC Cloud portal, 
 
 For any Publisher issue, collect the Publisher diagnostic ZIP from the Publisher server. At the bottom of the Publisher console, select **Logs** > **Collect Logs**.
 
+<figure><img src="../../.gitbook/assets/image (2452).png" alt="Collect Publisher Logs" width="563"><figcaption></figcaption></figure>
+
 {% hint style="info" %}
 **Note**
 
@@ -23,17 +25,19 @@ If Publisher connects to ConfigMgr, the ZIP includes ConfigMgr logs from the sit
 
 ### Patch My PC Cloud
 
-Collect these from the Cloud portal.
+For any Cloud issue, such as apps or updates that fail to publish to Intune, or apps or settings that changed unexpectedly, collect these from the Cloud portal:
 
-<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Apps or updates fail to publish to Intune</td><td valign="top">Company ID, Deployment ID, <code>events_log_entries.csv</code></td></tr><tr><td valign="top">Apps or settings changed unexpectedly</td><td valign="top">Company ID, <code>events_log_entries.csv</code></td></tr></tbody></table>
+* **Company ID**. Select **Settings > Company**. On the **General** tab, select the copy icon beside **Company ID**.
 
-{% hint style="info" %}
-**Note**
+<figure><img src="../../.gitbook/assets/image (2476).png" alt="Obtain the Company ID" width="563"><figcaption></figcaption></figure>
 
-* **Company ID** Select **Settings > Company**. On the **General** tab, select the copy icon beside **Company ID**
-* **Deployment ID** Select **Deployments** and edit the deployment. The Deployment ID is the last part of the address in your browser, after `/deployments/deploy/`
-* **events\_log\_entries.csv** Sign in as a **Full Admin** and select **Events**. Filter by app and date, then select **Export**
-{% endhint %}
+* **Deployment ID**, if the issue affects a specific deployment. Select **Deployments** and **Edit** the deployment. The Deployment ID is the last part of the address in your browser, after `/deployments/deploy/`.
+
+<figure><img src="../../.gitbook/assets/image (2493).png" alt="Obtain the Deployment ID" width="563"><figcaption></figcaption></figure>
+
+* **`events_log_entries.csv`**. Sign in as a **Full Admin** and select **Events**. Filter by app and date, then select **Export**.
+
+<figure><img src="../../.gitbook/assets/image (2454).png" alt=""><figcaption></figcaption></figure>
 
 ### ConfigMgr
 
@@ -66,6 +70,8 @@ Collect these from the Advanced Insights server.
 
 * `AdvInsights.log`: `%TEMP%` of the account that ran setup
 * Diagnostic ZIP: in Advanced Insights, go to **Administration > Settings** and select **Export Debug File**. If the export fails or is unavailable, see [Diagnostic Logs](https://docs.patchmypc.com/patch-my-pc-product-reference/log-reference/product-logs-and-events/advanced-insights-for-configmgr#diagnostic-logs)
+
+<figure><img src="../../.gitbook/assets/image (2514).png" alt="Export Advanced Insights Diagnostic ZIP" width="563"><figcaption></figcaption></figure>
 
 ## Device Issues
 
@@ -118,8 +124,10 @@ Use these for updates deployed with WSUS without ConfigMgr.
 **Locations**
 
 * `WindowsUpdate.log`: run `Get-WindowsUpdateLog` in PowerShell. It saves the log to your desktop.
-* Events: in Event Viewer, go to **Applications and Services Logs > Microsoft > Windows > WindowsUpdateClient > Operational**. Right-click **Operational** and select **Save All Events As**.
 * `PatchMyPC-ScriptRunner.log`: `%WinDir%\CCM\Logs`
+* Events: in Event Viewer, go to **Applications and Services Logs > Microsoft > Windows > WindowsUpdateClient > Operational**. Right-click **Operational** and select **Save All Events As**.
+
+<figure><img src="../../.gitbook/assets/image (2552).png" alt="Save Windows Update Client Events" width="563"><figcaption></figcaption></figure>
 
 ### Patch My PC Client
 
@@ -146,7 +154,11 @@ Use these if Advanced Insights for ConfigMgr is missing inventory data for a dev
 After you collect the logs, send them to Support in one ZIP file.
 
 1. Add the logs to a ZIP file. Include any rolled-over copies, which start with the same name.
-2. Attach the ZIP file to your support case.
+2. Send the ZIP file to Support:
+   * For a new issue, [open a support case](https://patchmypc.com/technical-support/) and attach the ZIP file.
+   * For an existing case, reply to the case email and attach the ZIP file.
+
+If the ZIP file is too large to attach, see [Share Large Files](logs-for-support.md#share-large-files).
 
 {% hint style="info" %}
 **Note**
@@ -160,7 +172,7 @@ After you collect the logs, send them to Support in one ZIP file.
 If the ZIP file is too large to attach to the case:
 
 1. Go to [patchmypc.com/share](https://patchmypc.com/share).
-2. Enter the first and last name you used on your support case.
+2. Enter your first and last name. Use the same name as on your support case, or the name you'll use when you [open a support case](https://patchmypc.com/technical-support/).
 3. Upload the ZIP file.
 
 ## See Also
