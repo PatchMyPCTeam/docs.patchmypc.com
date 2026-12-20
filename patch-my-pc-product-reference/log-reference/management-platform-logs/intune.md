@@ -28,7 +28,7 @@ For Patch My PC installation, detection and notification logs, see [Patch My PC 
 
 ## See Also
 
-* Win32 app management in Microsoft Intune
-* Collect diagnostics from a Windows device
-* Patch My PC ScriptRunner
-* Patch My PC Cloud
+* [Patch My PC ScriptRunner logs](../product-logs-and-events/patch-my-pc-scriptrunner.md)
+* [Patch My PC Cloud logs and events](../product-logs-and-events/patch-my-pc-cloud.md)
+* [Win32 app management in Microsoft Intune](https://learn.microsoft.com/intune/app-management/deployment/win32)
+* [Collect diagnostics from a Windows device](https://learn.microsoft.com/intune/device-management/actions/collect-diagnostics)

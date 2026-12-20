@@ -94,7 +94,7 @@ The client log folder is `%WinDir%\CCM\Logs` unless the client was installed to 
 
 ## See Also
 
-* Configuration Manager log file reference
-* Patch My PC Publisher
-* Patch My PC ScriptRunner
-* WSUS and Windows Update
+* [Patch My PC Publisher logs and events](../product-logs-and-events/patch-my-pc-publisher.md)
+* [Patch My PC ScriptRunner logs](../product-logs-and-events/patch-my-pc-scriptrunner.md)
+* [WSUS and Windows Update logs and events](wsus-and-windows-update.md)
+* [Configuration Manager log file reference](https://learn.microsoft.com/intune/configmgr/core/plan-design/hierarchy/log-files)
