@@ -75,7 +75,7 @@ The ConfigMgr client writes these software update logs on each device.
 
 <table><thead><tr><th width="244" valign="top">File</th><th valign="top">What it shows</th></tr></thead><tbody><tr><td valign="top"><code>ScanAgent.log</code></td><td valign="top">Software update scan requests and the WSUS server used.</td></tr><tr><td valign="top"><code>WUAHandler.log</code></td><td valign="top">Windows Update Agent searches for software updates.</td></tr><tr><td valign="top"><code>UpdatesDeployment.log</code></td><td valign="top">Update deployments, including activation, evaluation and enforcement.</td></tr><tr><td valign="top"><code>UpdatesHandler.log</code></td><td valign="top">Update compliance scans, downloads and installations.</td></tr><tr><td valign="top"><code>UpdatesStore.log</code></td><td valign="top">Compliance status of each update after a scan.</td></tr><tr><td valign="top"><code>DeltaDownload.log</code></td><td valign="top">Express update and Delivery Optimization downloads.</td></tr></tbody></table>
 
-For more Windows Update Agent logs and events, see WSUS and Windows Update.
+For more Windows Update Agent logs and events, see [WSUS and Windows Update](wsus-and-windows-update.md).
 
 ### Content and Status Logs
 

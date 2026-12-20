@@ -69,7 +69,7 @@ Collect these from the Advanced Insights server.
 **Locations**
 
 * `AdvInsights.log`: `%TEMP%` of the account that ran setup
-* Diagnostic ZIP: in Advanced Insights, go to **Administration > Settings** and select **Export Debug File**. If the export fails or is unavailable, see [Diagnostic Logs](https://docs.patchmypc.com/patch-my-pc-product-reference/log-reference/product-logs-and-events/advanced-insights-for-configmgr#diagnostic-logs)
+* Diagnostic ZIP: in Advanced Insights, go to **Administration > Settings** and select **Export Debug File**. If the export fails or is unavailable, see [Diagnostic Logs](../../patch-my-pc-insights/advanced-insights-log-collector.md).
 
 <figure><img src="../../.gitbook/assets/image (2514).png" alt="Export Advanced Insights Diagnostic ZIP" width="563"><figcaption></figcaption></figure>
 

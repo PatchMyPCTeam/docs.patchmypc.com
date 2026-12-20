@@ -6,7 +6,7 @@ _Applies to: Patch My PC Cloud_
 
 ### App Installation Logs
 
-Patch My PC Cloud deploys apps as Intune Win32 apps. For installation logs, see Microsoft Intune and [Patch My PC ScriptRunner](patch-my-pc-scriptrunner.md).
+Patch My PC Cloud deploys apps as Intune Win32 apps. For installation logs, see [Intune](../management-platform-logs/intune.md) and [Patch My PC ScriptRunner](patch-my-pc-scriptrunner.md).
 
 ### Notification Branding Logs
 

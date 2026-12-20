@@ -60,7 +60,7 @@ With modern branding, ScriptRunner still runs `PatchMyPC-UINotification.exe` in 
 Patch My PC Cloud delivers modern branding files to the device as a Win32 app. That installation is logged separately; see [Notification Branding Logs](patch-my-pc-cloud.md#notification-branding-logs).
 {% endhint %}
 
-### Known Exit Codes
+## Known Exit Codes
 
 ScriptRunner returns an exit code to Intune, ConfigMgr or WSUS when it finishes. The code also appears in `PatchMyPC-ScriptRunner.log`. Use this table to see why an installation failed, was skipped or needs a restart.
 
@@ -69,11 +69,11 @@ ScriptRunner returns an exit code to Intune, ConfigMgr or WSUS when it finishes.
 {% hint style="info" %}
 **Note**
 
-ScriptRunner returns the installer's exit code. The defined app return codes in Intune or ConfigMgr decide whether it counts as success. For other codes, see [Windows Installer error codes](https://learn.microsoft.com/windows/win32/msi/error-codes) for MSI installers, or the vendor's documentation for EXE installers.
+ScriptRunner returns the installer's exit code. The return codes configured for the app or update decide whether it counts as success. For other codes, see [Windows Installer error codes](https://learn.microsoft.com/windows/win32/msi/error-codes) for MSI installers, or the vendor's documentation for EXE installers.
 {% endhint %}
 
 ## See Also
 
 * [Intune app installation logs](../management-platform-logs/intune.md#intune-app-installation-logs)
-* [ConfigMgr application logs](../management-platform-logs/configuration-manager.md#application-management-logs)
+* [ConfigMgr application logs](../management-platform-logs/configuration-manager.md#application-installation-logs)
 * [Patch My PC Cloud Branding](../../../patch-my-pc-cloud/manage/settings/branding/)

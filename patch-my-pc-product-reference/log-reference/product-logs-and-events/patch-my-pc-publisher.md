@@ -6,7 +6,7 @@ _Applies to: Patch My PC Publisher_
 
 ### Diagnostic Logs <a href="#publisher-diagnostic-logs" id="publisher-diagnostic-logs"></a>
 
-In the Publisher console, select **Logs > Collect Logs** and choose where to save the ZIP. The filename starts with `PMPCPublisherDiagFiles-` and includes the date and time.
+In the Publisher console, select **Logs > Collect Logs** and choose where to save the ZIP. The filename includes `PMPCPublisherDiagFiles-` and the date and time.
 
 <figure><img src="../../../.gitbook/assets/image (2452).png" alt="Collect Publisher Logs" width="563"><figcaption></figcaption></figure>
 
@@ -17,7 +17,7 @@ In the Publisher console, select **Logs > Collect Logs** and choose where to sav
 {% hint style="info" %}
 **Note**
 
-If the remote console can’t retrieve the service logs, Publisher saves the `Client` logs and displays a message. If the `Service` folder is missing, select **Logs > Collect Logs** on the Publisher server.
+If the remote console can't retrieve the service logs, the ZIP contains only your console logs and a `SERVICE-LOGS-UNAVAILABLE.txt` file, and Publisher displays a warning. To get the service logs, select **Logs > Collect Logs** on the Publisher server.
 {% endhint %}
 
 ### Publishing Logs <a href="#publisher-publishing-logs" id="publisher-publishing-logs"></a>
