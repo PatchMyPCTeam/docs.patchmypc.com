@@ -8,9 +8,11 @@ _Applies to: Patch My PC Publisher_
 
 In the Publisher console, select **Logs > Collect Logs** and choose where to save the ZIP. The filename starts with `PMPCPublisherDiagFiles-` and includes the date and time.
 
-<table><thead><tr><th valign="top">Where you run the console</th><th valign="top">What the ZIP contains</th></tr></thead><tbody><tr><td valign="top">On the Publisher server</td><td valign="top">Logs from the Publisher service.</td></tr><tr><td valign="top">On a remote workstation</td><td valign="top">The <code>Client</code> folder contains console logs from your Windows user profile. The <code>Service</code> folder contains logs from the Publisher server.</td></tr></tbody></table>
-
 <figure><img src="../../../.gitbook/assets/image (2452).png" alt="Collect Publisher Logs" width="563"><figcaption></figcaption></figure>
+
+<table><thead><tr><th width="224" valign="top">Where you run the console</th><th valign="top">What the ZIP contains</th></tr></thead><tbody><tr><td valign="top">On the Publisher server</td><td valign="top">The folders in the table below.</td></tr><tr><td valign="top">On a remote workstation</td><td valign="top">A <code>UI-&#x3C;ComputerName></code> folder with your console logs from the workstation, and <code>Service.zip</code> with the folders in the next table, collected on the Publisher server.</td></tr></tbody></table>
+
+<table data-search="false"><thead><tr><th width="209" valign="top">Folder</th><th valign="top">What it contains</th></tr></thead><tbody><tr><td valign="top"><code>PatchMyPC</code></td><td valign="top">Download and publishing history and settings files.</td></tr><tr><td valign="top"><code>Service Logs</code></td><td valign="top">Publisher service logs, including rolled-over logs.</td></tr><tr><td valign="top"><code>User Logs\&#x3C;UserName></code></td><td valign="top">Console logs for each user who ran the console on the Publisher server.</td></tr><tr><td valign="top"><code>Backups</code></td><td valign="top">Settings backups and earlier publishing history.</td></tr><tr><td valign="top"><code>UpdateServices</code></td><td valign="top"><code>SoftwareDistribution.log</code> and <code>SoftwareDistribution.log.old</code>, if WSUS is on the Publisher server.</td></tr><tr><td valign="top"><code>SiteServer</code></td><td valign="top"><code>wsyncmgr.log</code>, <code>WSUSCtrl.log</code>, <code>WCM.log</code>, <code>ruleengine.log</code>, <code>SMS_ISVUPDATES_SYNCAGENT.log</code> and <code>SMSProv.log</code>, if Publisher connects to ConfigMgr.</td></tr><tr><td valign="top"><code>Client</code></td><td valign="top"><code>PatchDownloader.log</code> from the ConfigMgr client on the Publisher server, if installed.</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Note**
@@ -108,5 +110,5 @@ Check the **Source** and **Event ID** together. Some IDs, such as `3009`, can ap
 
 ## See Also <a href="#publisher-see-also" id="publisher-see-also"></a>
 
-* ConfigMgr logs
-* WSUS server logs
+* [Configuration Manager logs](../management-platform-logs/configuration-manager.md)
+* [WSUS and Windows Update logs](../management-platform-logs/wsus-and-windows-update.md)
