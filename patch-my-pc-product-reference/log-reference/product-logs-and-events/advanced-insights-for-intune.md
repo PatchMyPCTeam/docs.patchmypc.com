@@ -18,6 +18,5 @@ Client deployment changes appear in **Events** in the Patch My PC Cloud portal. 
 
 ## See Also
 
-* [Client inventory data and collection schedules](https://docs.patchmypc.com/patch-my-pc-cloud/insights-intune/technical-references/client-data-collection)
-* [Client deployment event reference](https://docs.patchmypc.com/patch-my-pc-cloud/events/technical-references/general#client)
+* [Client inventory data and collection schedules](../../../patch-my-pc-cloud/insights-intune/technical-references/client-data-collection/)
 

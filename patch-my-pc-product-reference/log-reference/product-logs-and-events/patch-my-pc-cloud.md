@@ -31,9 +31,11 @@ Select **Export** to download the filtered events as `events_log_entries.csv`. T
 | ------------------------ | ------------------------------------------------------------------------------------------- |
 | `events_log_entries.csv` | Filtered portal activity, including the date, user, operation, app version and description. |
 
+<figure><img src="../../../.gitbook/assets/image (2576).png" alt="Export Cloud Portal events" width="563"><figcaption></figcaption></figure>
+
 ## See Also
 
-* Filter events
-* Export events
-* General event reference
-* Security event reference
+* [Filter events](../../../patch-my-pc-cloud/events/filter.md)
+* [Export events](../../../patch-my-pc-cloud/events/export.md)
+* [General event reference](../../../patch-my-pc-cloud/events/technical-references/general.md)
+* [Security event reference](../../../patch-my-pc-cloud/events/technical-references/security.md)

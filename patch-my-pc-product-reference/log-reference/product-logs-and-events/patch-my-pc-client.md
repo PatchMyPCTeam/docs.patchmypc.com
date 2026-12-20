@@ -46,8 +46,9 @@ Select **Export** to download the filtered events as `events_log_entries.csv`. T
 | ------------------------ | ------------------------------------------------------------------------------------------- |
 | `events_log_entries.csv` | Filtered portal activity, including the date, user, operation, app version and description. |
 
+
+
 ## See Also <a href="#client-see-also" id="client-see-also"></a>
 
-* Intune app installation logs
-* [Client inventory data and collection schedules](https://docs.patchmypc.com/patch-my-pc-cloud/insights-intune/technical-references/client-data-collection)
-* [Client deployment event reference](https://docs.patchmypc.com/patch-my-pc-cloud/events/technical-references/general#client)
+* [Intune app installation logs](../management-platform-logs/intune.md#intune-app-installation-logs)
+* [Client inventory data and collection schedules](../../../patch-my-pc-cloud/insights-intune/technical-references/client-data-collection/)

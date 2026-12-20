@@ -37,7 +37,7 @@ For any Cloud issue, such as apps or updates that fail to publish to Intune, or 
 
 * **`events_log_entries.csv`**. Sign in as a **Full Admin** and select **Events**. Filter by app and date, then select **Export**.
 
-<figure><img src="../../.gitbook/assets/image (2454).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2454).png" alt="Export Cloud Portal events"><figcaption></figcaption></figure>
 
 ### ConfigMgr
 

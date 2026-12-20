@@ -8,6 +8,8 @@ _Applies to: Advanced Insights for ConfigMgr_
 
 In Advanced Insights 2.6.3 or later, sign in as an administrator. Go to **Administration > Settings**. On the first tab, select **Export Debug File** and wait for the ZIP to download.
 
+<figure><img src="../../../.gitbook/assets/image (2564).png" alt="Export Advanced Insights Diagnostic ZIP" width="563"><figcaption></figcaption></figure>
+
 <details>
 
 <summary>Run the collector manually if the export fails or is unavailable</summary>
@@ -72,6 +74,8 @@ Open **Event Viewer** on the Advanced Insights server and go to **Windows Logs >
 * `Advanced Insights`
 * `MsiInstaller` for installation events
 
+<figure><img src="../../../.gitbook/assets/image (2568).png" alt="Windows Event Viewer filtered" width="563"><figcaption></figcaption></figure>
+
 ## Client Logs
 
 ### Inventory Extensions Logs
@@ -87,4 +91,5 @@ Inventory Extensions writes this log on each ConfigMgr client.
 
 ## See Also
 
-* [Advanced Insights Log Collector](https://docs.patchmypc.com/patch-my-pc-insights/advanced-insights-log-collector)
+* [Advanced Insights Log Collector](../../../patch-my-pc-insights/advanced-insights-log-collector.md)
+

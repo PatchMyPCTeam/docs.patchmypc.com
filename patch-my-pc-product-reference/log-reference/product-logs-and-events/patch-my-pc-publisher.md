@@ -6,9 +6,11 @@ _Applies to: Patch My PC Publisher_
 
 ### Diagnostic Logs <a href="#publisher-diagnostic-logs" id="publisher-diagnostic-logs"></a>
 
-In the Publisher v3 console, select **Logs > Collect Logs** and choose where to save the ZIP. The filename starts with `PMPCPublisherDiagFiles-` and includes the date and time.
+In the Publisher console, select **Logs > Collect Logs** and choose where to save the ZIP. The filename starts with `PMPCPublisherDiagFiles-` and includes the date and time.
 
 <table><thead><tr><th valign="top">Where you run the console</th><th valign="top">What the ZIP contains</th></tr></thead><tbody><tr><td valign="top">On the Publisher server</td><td valign="top">Logs from the Publisher service.</td></tr><tr><td valign="top">On a remote workstation</td><td valign="top">The <code>Client</code> folder contains console logs from your Windows user profile. The <code>Service</code> folder contains logs from the Publisher server.</td></tr></tbody></table>
+
+<figure><img src="../../../.gitbook/assets/image (2452).png" alt="Collect Publisher Logs" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
@@ -41,6 +43,8 @@ Publisher also writes a log per component to the same folder. Component logs can
 `%ProgramFiles%\Patch My PC\Patch My PC Publishing Service\Logs`
 
 To open it from the console, select **Logs > Open Logs Folder**.
+
+<figure><img src="../../../.gitbook/assets/image (2578).png" alt="Open Logs Folder" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
@@ -79,10 +83,18 @@ Open **Event Viewer** on the Publisher server.
 
 * **Publishing service events**\
   Open **Applications and Services Logs > Patch My PC Publishing Service** to see synchronization results, publishing activity and service errors.
+
+<figure><img src="../../../.gitbook/assets/image (2588).png" alt="Patch My PC Publishing Service events" width="563"><figcaption></figcaption></figure>
+
 * **Audit events**\
   Open **Windows Logs > Application** to see who changed what and when. Select **Filter Current Log**, choose `PatchMyPcService` under **Event sources** and select **OK**.
+
+<figure><img src="../../../.gitbook/assets/image (2593).png" alt="PatchMyPCService filtered Application events" width="563"><figcaption></figcaption></figure>
+
 * **Export events**\
   In either log, select **Filter Current Log**, set the time range and select **OK**. Right-click the log, select **Save Filtered Log File As** and save the file in `.evtx` format.
+
+<figure><img src="../../../.gitbook/assets/image (2595).png" alt="Export filtered events" width="563"><figcaption></figcaption></figure>
 
 <details>
 
@@ -96,7 +108,5 @@ Check the **Source** and **Event ID** together. Some IDs, such as `3009`, can ap
 
 ## See Also <a href="#publisher-see-also" id="publisher-see-also"></a>
 
-* [Open and collect logs in Publisher v3](https://docs.patchmypc.com/patch-my-pc-publisher/manage/manage-logs)
-* [Publisher log reference for older component filenames](https://docs.patchmypc.com/patch-my-pc-publisher/technical-references/log-file-reference)
-* ConfigMgr server logs
+* ConfigMgr logs
 * WSUS server logs
