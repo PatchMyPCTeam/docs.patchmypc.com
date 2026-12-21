@@ -1,4 +1,4 @@
-# Intune
+# Microsoft Intune Logs for Patch My PC Troubleshooting
 
 _Applies to: Microsoft Intune_
 
@@ -11,12 +11,7 @@ The Intune Management Extension writes these Win32 app installation logs on each
 **Location**\
 `%ProgramData%\Microsoft\IntuneManagementExtension\Logs`
 
-| File                            | What it shows                                                                           |
-| ------------------------------- | --------------------------------------------------------------------------------------- |
-| `AppWorkload.log`               | Win32 app download, requirement, detection and installation activity.                   |
-| `AppActionProcessor.log`        | Each app's assignment intent and the action Intune takes, such as install or no action. |
-| `AgentExecutor.log`             | PowerShell detection and requirement script runs, including script output and errors.   |
-| `IntuneManagementExtension.log` | Intune Management Extension check-ins and policy processing.                            |
+<table><thead><tr><th width="291.2222900390625">File</th><th>What it shows</th></tr></thead><tbody><tr><td><code>AppWorkload.log</code></td><td>Win32 app download, requirement, detection and installation activity.</td></tr><tr><td><code>AppActionProcessor.log</code></td><td>Each app's assignment intent and the action Intune takes, such as install or no action.</td></tr><tr><td><code>AgentExecutor.log</code></td><td>PowerShell detection and requirement script runs, including script output and errors.</td></tr><tr><td><code>IntuneManagementExtension.log</code></td><td>Intune Management Extension check-ins and policy processing.</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Note**
