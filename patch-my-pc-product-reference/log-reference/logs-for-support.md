@@ -173,6 +173,12 @@ Use these if Advanced Insights for ConfigMgr is missing inventory data for a dev
 **Location**\
 `%ProgramData%\PatchMyPC\Logs`
 
+{% hint style="info" %}
+**Note**
+
+The Inventory Extension installs like any other app. If it fails to install, collect the logs for **Applications fail to install** under [ConfigMgr Client](logs-for-support.md#configmgr-client).
+{% endhint %}
+
 </details>
 
 <details>
