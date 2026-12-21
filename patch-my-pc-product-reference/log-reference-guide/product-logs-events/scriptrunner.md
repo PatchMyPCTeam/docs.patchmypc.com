@@ -1,4 +1,4 @@
-# Patch My PC ScriptRunner
+# Patch My PC ScriptRunner Logs and Events
 
 _Applies to: Patch My PC ScriptRunner_
 
@@ -57,7 +57,7 @@ ScriptRunner logs the notifications it shows to users, such as conflicting proce
 
 With modern branding, ScriptRunner still runs `PatchMyPC-UINotification.exe` in the background to close conflicting apps after the user agrees. This activity is logged in `PatchMyPC-UserNotification.log`.
 
-Patch My PC Cloud delivers modern branding files to the device as a Win32 app. That installation is logged separately; see [Notification Branding Logs](patch-my-pc-cloud.md#notification-branding-logs).
+Patch My PC Cloud delivers modern branding files to the device as a Win32 app. That installation is logged separately; see [Notification Branding Logs](cloud.md#notification-branding-logs).
 {% endhint %}
 
 ## Known Exit Codes

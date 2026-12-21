@@ -1,4 +1,4 @@
-# Patch My PC Client
+# Patch My PC Client Logs and Events
 
 _Applies to: Patch My PC Client_
 
@@ -25,7 +25,7 @@ The Patch My PC Client writes these logs on each managed device.
 {% hint style="info" %}
 **Note**
 
-If setup fails, `Client.log` may not exist yet. Start troubleshooting with the [Installation Logs](patch-my-pc-client.md#client-installation-logs).
+If setup fails, `Client.log` may not exist yet. Start troubleshooting with the [Installation Logs](client.md#client-installation-logs).
 {% endhint %}
 
 ## Cloud Events <a href="#client-cloud-events" id="client-cloud-events"></a>

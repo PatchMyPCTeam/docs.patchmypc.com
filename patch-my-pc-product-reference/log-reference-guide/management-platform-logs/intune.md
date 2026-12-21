@@ -24,11 +24,11 @@ The Intune Management Extension writes these Win32 app installation logs on each
 Apps deployed by Patch My PC use PowerShell detection and requirement scripts.
 {% endhint %}
 
-For Patch My PC installation, detection and notification logs, see [Patch My PC ScriptRunner](../product-logs-and-events/patch-my-pc-scriptrunner.md).
+For Patch My PC installation, detection and notification logs, see [Patch My PC ScriptRunner](../product-logs-events/scriptrunner.md).
 
 ## See Also
 
-* [Patch My PC ScriptRunner logs](../product-logs-and-events/patch-my-pc-scriptrunner.md)
-* [Patch My PC Cloud logs and events](../product-logs-and-events/patch-my-pc-cloud.md)
+* [Patch My PC ScriptRunner logs](../product-logs-events/scriptrunner.md)
+* [Patch My PC Cloud logs and events](../product-logs-events/cloud.md)
 * [Win32 app management in Microsoft Intune](https://learn.microsoft.com/intune/app-management/deployment/win32)
 * [Collect diagnostics from a Windows device](https://learn.microsoft.com/intune/device-management/actions/collect-diagnostics)

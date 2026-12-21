@@ -1,4 +1,4 @@
-# Logs for Support
+# Logs for Patch My PC Support
 
 _Applies to: All Patch My PC Products_
 
@@ -176,7 +176,7 @@ Use these if Advanced Insights for ConfigMgr is missing inventory data for a dev
 {% hint style="info" %}
 **Note**
 
-The Inventory Extension installs like any other app. If it fails to install, collect the logs for **Applications fail to install** under [ConfigMgr Client](logs-for-support.md#configmgr-client).
+The Inventory Extension installs like any other app. If it fails to install, collect the logs for **Applications fail to install** under [ConfigMgr Client](logs-support.md#configmgr-client).
 {% endhint %}
 
 </details>
@@ -208,7 +208,7 @@ After you collect the logs, send them to Support in one ZIP file.
    * For a new issue, [open a support case](https://patchmypc.com/technical-support/) and attach the ZIP file.
    * For an existing case, reply to the case email and attach the ZIP file.
 
-If the ZIP file is too large to attach, see [Share Large Files](logs-for-support.md#share-large-files).
+If the ZIP file is too large to attach, see [Share Large Files](logs-support.md#share-large-files).
 
 {% hint style="info" %}
 **Note**
@@ -228,4 +228,4 @@ If the ZIP file is too large to attach to the case:
 ## See Also
 
 * [Management Platform Logs](management-platform-logs/)
-* [Product Logs and Events](product-logs-and-events/)
+* [Product Logs and Events](product-logs-events/)

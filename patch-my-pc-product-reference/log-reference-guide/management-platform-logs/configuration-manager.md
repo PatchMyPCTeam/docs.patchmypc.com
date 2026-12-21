@@ -63,7 +63,7 @@ The ConfigMgr client writes these application logs on each device.
 {% hint style="info" %}
 **Note**
 
-For Patch My PC installation, detection and notification logs, see [Patch My PC ScriptRunner](../product-logs-and-events/patch-my-pc-scriptrunner.md).
+For Patch My PC installation, detection and notification logs, see [Patch My PC ScriptRunner](../product-logs-events/scriptrunner.md).
 {% endhint %}
 
 ### Software Update Installation Logs
@@ -94,7 +94,7 @@ The client log folder is `%WinDir%\CCM\Logs` unless the client was installed to 
 
 ## See Also
 
-* [Patch My PC Publisher logs and events](../product-logs-and-events/patch-my-pc-publisher.md)
-* [Patch My PC ScriptRunner logs](../product-logs-and-events/patch-my-pc-scriptrunner.md)
+* [Patch My PC Publisher logs and events](../product-logs-events/publisher.md)
+* [Patch My PC ScriptRunner logs](../product-logs-events/scriptrunner.md)
 * [WSUS and Windows Update logs and events](wsus-and-windows-update.md)
 * [Configuration Manager log file reference](https://learn.microsoft.com/intune/configmgr/core/plan-design/hierarchy/log-files)

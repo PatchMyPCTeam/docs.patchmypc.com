@@ -65,13 +65,13 @@ Event Viewer, **Applications and Services Logs > Microsoft > Windows > WindowsUp
 {% hint style="info" %}
 **Note**
 
-Updates published with customizations can include Patch My PC ScriptRunner. If an update includes it, see [Patch My PC ScriptRunner](../product-logs-and-events/patch-my-pc-scriptrunner.md) for installation and notification logs.
+Updates published with customizations can include Patch My PC ScriptRunner. If an update includes it, see [Patch My PC ScriptRunner](../product-logs-events/scriptrunner.md) for installation and notification logs.
 {% endhint %}
 
 ## See Also
 
 * [ConfigMgr logs](configuration-manager.md)
-* [Patch My PC Publisher logs and events](../product-logs-and-events/patch-my-pc-publisher.md)
-* [Patch My PC ScriptRunner logs](../product-logs-and-events/patch-my-pc-scriptrunner.md)
+* [Patch My PC Publisher logs and events](../product-logs-events/publisher.md)
+* [Patch My PC ScriptRunner logs](../product-logs-events/scriptrunner.md)
 * [Windows Update log files](https://learn.microsoft.com/windows/deployment/update/windows-update-logs)
 * [Get-WindowsUpdateLog](https://learn.microsoft.com/powershell/module/windowsupdate/get-windowsupdatelog)
