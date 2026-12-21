@@ -50,5 +50,5 @@ Select **Export** to download the filtered events as `events_log_entries.csv`. T
 
 ## See Also <a href="#client-see-also" id="client-see-also"></a>
 
-* [Intune app installation logs](../management-platform-logs/intune.md#intune-app-installation-logs)
+* [Intune app installation logs](../management-platform/intune.md#intune-app-installation-logs)
 * [Client inventory data and collection schedules](../../../patch-my-pc-cloud/insights-intune/technical-references/client-data-collection/)

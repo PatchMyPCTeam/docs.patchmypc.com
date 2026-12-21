@@ -1,4 +1,4 @@
-# Patch My PC Publisher
+# Patch My PC Publisher Logs and Events
 
 _Applies to: Patch My PC Publisher_
 
@@ -110,5 +110,5 @@ Check the **Source** and **Event ID** together. Some IDs, such as `3009`, can ap
 
 ## See Also <a href="#publisher-see-also" id="publisher-see-also"></a>
 
-* [Configuration Manager logs](../management-platform-logs/configuration-manager.md)
-* [WSUS and Windows Update logs](../management-platform-logs/wsus-and-windows-update.md)
+* [Configuration Manager logs](../management-platform/configuration-manager.md)
+* [WSUS and Windows Update logs](../management-platform/wsus-windows-update.md)

@@ -74,6 +74,6 @@ ScriptRunner returns the installer's exit code. The return codes configured for 
 
 ## See Also
 
-* [Intune app installation logs](../management-platform-logs/intune.md#intune-app-installation-logs)
-* [ConfigMgr application logs](../management-platform-logs/configuration-manager.md#application-installation-logs)
+* [Intune app installation logs](../management-platform/intune.md#intune-app-installation-logs)
+* [ConfigMgr application logs](../management-platform/configuration-manager.md#application-installation-logs)
 * [Patch My PC Cloud Branding](../../../patch-my-pc-cloud/manage/settings/branding/)
