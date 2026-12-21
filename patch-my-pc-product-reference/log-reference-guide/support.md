@@ -2,14 +2,16 @@
 
 _Applies to: All Patch My PC Products_
 
-Find which logs to collect for common issues and how to send them to Patch My PC Support.
 
-{% hint style="info" %}
-**Note**
 
-Instead of collecting single logs, consider adding the whole log folder to the ZIP file, such as `%WinDir%\CCM\Logs`, `%ProgramData%\Microsoft\IntuneManagementExtension\Logs` or `%ProgramFiles%\Microsoft Configuration Manager\Logs`. This is quicker and includes rolled-over logs, but the ZIP file is larger.
+This article is designed to help you find which logs to collect for common issues and how to send them to Patch My PC (PMPC) Support.
 
-Either way, check each **Locations** list and also collect any logs stored in a different folder.
+{% hint style="success" %}
+**Tip**
+
+Instead of collecting single logs, consider adding the whole log folder to a ZIP file, such as `%WinDir%\CCM\Logs`, `%ProgramData%\Microsoft\IntuneManagementExtension\Logs` or `%ProgramFiles%\Microsoft Configuration Manager\Logs`. This is quicker and includes rolled-over logs, but the ZIP file is larger.
+
+Either way, check the lists below for each **Location** and also collect any logs stored in a different folder.
 {% endhint %}
 
 ## Server Issues
@@ -27,7 +29,7 @@ Collect these from the Advanced Insights server.
 **Locations**
 
 * `AdvInsights.log`: `%TEMP%` of the account that ran setup
-* Diagnostic ZIP: in Advanced Insights, go to **Administration > Settings** and select **Export Debug File**. If the export fails or is unavailable, see [Diagnostic Logs](../../patch-my-pc-insights/advanced-insights-log-collector.md).
+* Diagnostic ZIP: in Advanced Insights, go to **Administration | Settings** and select **Export Debug File**. If the export fails or is unavailable, see [Diagnostic Logs](../../patch-my-pc-insights/advanced-insights-log-collector.md).
 
 <figure><img src="../../.gitbook/assets/image (2514).png" alt="Export Advanced Insights Diagnostic ZIP" width="563"><figcaption></figcaption></figure>
 
@@ -37,7 +39,7 @@ Collect these from the Advanced Insights server.
 
 <summary>ConfigMgr Server</summary>
 
-Use these for ConfigMgr issues outside Publisher, such as in-console publishing and automatic deployment rules.
+Use these for Microsoft Configuration manager (ConfigMgr) issues outside Publisher, such as in-console publishing and automatic deployment rules.
 
 <table><thead><tr><th valign="top">Issue</th><th valign="top">Collect from</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Updates fail to sync with in-console publishing</td><td valign="top">Site server</td><td valign="top"><code>SMS_ISVUPDATES_SYNCAGENT.log</code>, <code>WCM.log</code>, <code>wsyncmgr.log</code></td></tr><tr><td valign="top">Automatic deployment rule fails</td><td valign="top">Site server</td><td valign="top"><code>PatchDownloader.log</code>, <code>ruleengine.log</code></td></tr><tr><td valign="top">Updates fail to download from the console</td><td valign="top">Computer running the console</td><td valign="top"><code>PatchDownloader.log</code></td></tr></tbody></table>
 
@@ -50,8 +52,8 @@ Use these for ConfigMgr issues outside Publisher, such as in-console publishing 
 {% hint style="info" %}
 **Note**
 
-* If the software update point is on a remote site system, `SMS_ISVUPDATES_SYNCAGENT.log` is in `SMS\Logs` on that server.
-* If `PatchDownloader.log` isn't in `%ProgramFiles%\SMS_CCM\Logs`, check `LogDirectory` under `HKLM\SOFTWARE\Microsoft\CCM\Logging\@Global` on the site server.
+* If the Software Update Point (SUP) is on a remote site system, `SMS_ISVUPDATES_SYNCAGENT.log` is in `SMS\Logs` on that server.
+* If `PatchDownloader.log` isn't in `%ProgramFiles%\SMS_CCM\Logs`, check `LogDirectory` under `HKLM\SOFTWARE\Microsoft\CCM\Logging\@Global` on the Site Server.
 * In a Remote Desktop session, `%TEMP%` can be a numbered subfolder, such as `%TEMP%\2`.
 * If Support asks, also collect `SoftwareDistribution.log` from `%ProgramFiles%\Update Services\LogFiles` on the WSUS server.
 {% endhint %}
@@ -62,9 +64,9 @@ Use these for ConfigMgr issues outside Publisher, such as in-console publishing 
 
 <summary>Patch My PC Cloud</summary>
 
-For any Cloud issue, such as apps or updates that fail to publish to Intune, or apps or settings that changed unexpectedly, collect these from the Cloud portal:
+For any Patch My PC (PMPC) Cloud issue, such as apps or updates that fail to publish to Intune, or apps or settings that changed unexpectedly, collect these from the Cloud portal:
 
-* **Company ID**. Select **Settings > Company**. On the **General** tab, select the copy icon beside **Company ID**.
+* **Company ID**. Select **Settings | Company**. On the **General** tab, select the copy icon beside **Company ID**.
 
 <figure><img src="../../.gitbook/assets/image (2476).png" alt="Obtain the Company ID" width="563"><figcaption></figcaption></figure>
 
@@ -82,17 +84,17 @@ For any Cloud issue, such as apps or updates that fail to publish to Intune, or 
 
 <summary>Patch My PC Publisher</summary>
 
-For any Publisher issue, collect the Publisher diagnostic ZIP from the Publisher server. At the bottom of the Publisher console, select **Logs** > **Collect Logs**.
+For any Patch My PC (PMPC) Publisher issue, collect the Publisher diagnostic ZIP from the Publisher server. At the bottom of the Publisher console, select **Logs** | **Collect Logs**.
 
 <figure><img src="../../.gitbook/assets/image (2452).png" alt="Collect Publisher Logs" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
 
-If Publisher connects to ConfigMgr, the ZIP includes ConfigMgr logs from the site server in a `SiteServer` folder. If that folder is missing, for example because the site server is a different server and its logs share can't be reached, collect these yourself:
+If Publisher connects to ConfigMgr, the ZIP includes ConfigMgr logs from the Site Server in a `SiteServer` folder. If that folder is missing (for example, because the Site Server is a different server and its logs share can't be reached), manually collect these yourself:
 
-* `WCM.log` and `wsyncmgr.log` from `%ProgramFiles%\Microsoft Configuration Manager\Logs` on the site server
-* `SMSProv.log` from the SMS Provider. On a remote SMS Provider, it's in `SMS\Logs`
+* `WCM.log` and `wsyncmgr.log` from `%ProgramFiles%\Microsoft Configuration Manager\Logs` on the Site Server.
+* `SMSProv.log` from the SMS Provider (on a remote SMS Provider, it's in `SMS\Logs`).
 {% endhint %}
 
 </details>
@@ -107,7 +109,7 @@ Use this section for issues on devices, such as apps or updates that fail to ins
 
 Use these for applications and updates deployed with ConfigMgr.
 
-<table><thead><tr><th width="228" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Applications fail to install</td><td valign="top"><code>AppDiscovery.log</code>, <code>AppEnforce.log</code>, <code>AppIntentEval.log</code>, <code>CAS.log</code>, <code>CIAgent.log</code>, <code>DataTransferService.log</code>, <code>PatchMyPC-*DetectionScript.log</code>, <code>PatchMyPC-ScriptRunner.log</code>, <code>StateMessage.log</code></td></tr><tr><td valign="top">Updates fail to install</td><td valign="top"><code>CAS.log</code>, <code>DataTransferService.log</code>, <code>DeltaDownload.log</code>, <code>ScanAgent.log</code>, <code>StateMessage.log</code>, <code>UpdatesDeployment.log</code>, <code>UpdatesHandler.log</code>, <code>UpdatesStore.log</code>, <code>WindowsUpdate.log</code>, <code>WUAHandler.log</code>. If present, also <code>PatchMyPC-ScriptRunner.log</code> and <code>PatchMyPC-*DetectionScript.log</code></td></tr><tr><td valign="top">Stuck at Preparing to download</td><td valign="top"><code>CAS.log</code>, <code>CIAgent.log</code>, <code>ClientLocation.log</code>, <code>CMBITSManager.log</code>, <code>ContentTransferManager.log</code>, <code>DataTransferService.log</code>, <code>LocationServices.log</code>, <code>StateMessage.log</code>, <code>UpdatesDeployment.log</code>, <code>UpdatesHandler.log</code>, <code>UpdatesStore.log</code>. If present, also <code>PatchMyPC-ScriptRunner.log</code> and <code>PatchMyPC-*DetectionScript.log</code></td></tr><tr><td valign="top">Notifications don't appear</td><td valign="top"><code>PatchMyPC-ScriptRunner.log</code>, <code>PatchMyPC-UserNotification.log</code></td></tr></tbody></table>
+<table><thead><tr><th width="228" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Applications fail to install</td><td valign="top"><ul><li><code>AppDiscovery.log</code></li><li><code>AppEnforce.log</code></li><li><code>AppIntentEval.log</code></li><li><code>CAS.log</code></li><li><code>CIAgent.log</code></li><li><code>DataTransferService.log</code></li><li><code>PatchMyPC-*DetectionScript.log</code></li><li><code>PatchMyPC-ScriptRunner.log</code></li><li><code>StateMessage.log</code></li></ul></td></tr><tr><td valign="top">Updates fail to install</td><td valign="top"><ul><li><code>CAS.log</code></li><li><code>DataTransferService.log</code></li><li><code>DeltaDownload.log</code></li><li><code>ScanAgent.log</code></li><li><code>StateMessage.log</code></li><li><code>UpdatesDeployment.log</code></li><li><code>UpdatesHandler.log</code></li><li><code>UpdatesStore.log</code></li><li><code>WindowsUpdate.log</code></li><li><code>WUAHandler.log</code></li></ul><p>Also, if present:</p><ul><li><code>PatchMyPC-ScriptRunner.log</code></li><li><code>PatchMyPC-*DetectionScript.log</code></li></ul></td></tr><tr><td valign="top">Stuck at Preparing to download</td><td valign="top"><ul><li><code>CAS.log</code></li><li><code>CIAgent.log</code></li><li><code>ClientLocation.log</code></li><li><code>CMBITSManager.log</code></li><li><code>ContentTransferManager.log</code></li><li><code>DataTransferService.log</code></li><li><code>LocationServices.log</code></li><li><code>StateMessage.log</code></li><li><code>UpdatesDeployment.log</code></li><li><code>UpdatesHandler.log</code></li><li><code>UpdatesStore.log</code></li></ul><p>Alos, if present:</p><ul><li> <code>PatchMyPC-ScriptRunner.log</code></li><li><code>PatchMyPC-*DetectionScript.log</code></li></ul></td></tr><tr><td valign="top">Notifications don't appear</td><td valign="top"><ul><li><code>PatchMyPC-ScriptRunner.log</code></li><li><code>PatchMyPC-UserNotification.log</code></li></ul></td></tr></tbody></table>
 
 **Locations**
 
@@ -128,9 +130,9 @@ Use these for applications and updates deployed with ConfigMgr.
 
 <summary>Intune Client</summary>
 
-Use these for apps and updates deployed with Intune.
+Use these for apps and updates deployed with Microsoft Intune.
 
-<table><thead><tr><th width="257" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Apps or updates fail to install</td><td valign="top"><code>AgentExecutor.log</code>, <code>AppActionProcessor.log</code>, <code>AppWorkload.log</code>, <code>IntuneManagementExtension.log</code>, <code>PatchMyPC-*DetectionScript.log</code>, <code>PatchMyPC-ScriptRunner.log</code></td></tr><tr><td valign="top">Notifications don't appear</td><td valign="top"><code>PatchMyPC-NotificationBranding.log</code>, <code>PatchMyPC-ScriptRunner.log</code>, <code>PatchMyPC-UserNotification.log</code></td></tr></tbody></table>
+<table><thead><tr><th width="257" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Apps or updates fail to install</td><td valign="top"><ul><li><code>AgentExecutor.log</code></li><li><code>AppActionProcessor.log</code></li><li><code>AppWorkload.log</code></li><li><code>IntuneManagementExtension.log</code></li><li><code>PatchMyPC-*DetectionScript.log</code></li><li><code>PatchMyPC-ScriptRunner.log</code></li></ul></td></tr><tr><td valign="top">Notifications don't appear</td><td valign="top"><ul><li><code>PatchMyPC-NotificationBranding.log</code></li><li><code>PatchMyPC-ScriptRunner.log</code></li><li><code>PatchMyPC-UserNotification.log</code></li></ul></td></tr></tbody></table>
 
 **Locations**
 
@@ -151,7 +153,7 @@ For apps installed for a user, `PatchMyPC-ScriptRunner.log` is in `%LocalAppData
 
 <summary>Patch My PC Client</summary>
 
-Use these for issues with the Patch My PC Client, including Advanced Insights for Intune data that the client collects.
+Use these for issues with the Patch My PC (PMPC) Client, including Advanced Insights for Intune data that the client collects.
 
 <table><thead><tr><th valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Patch My PC Client fails to install</td><td valign="top"><code>PatchMyPC_Client_Installer_msi.log</code></td></tr><tr><td valign="top">Advanced Insights for Intune data is missing or out of date</td><td valign="top"><code>Client.log</code></td></tr></tbody></table>
 
@@ -187,7 +189,7 @@ The Inventory Extension installs like any other app. If it fails to install, col
 
 Use these for updates deployed with WSUS without ConfigMgr.
 
-<table><thead><tr><th width="218" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Updates fail to install</td><td valign="top"><code>WindowsUpdate.log</code>, <code>WindowsUpdateClient/Operational</code> events saved as <code>.evtx</code>. If present, also <code>PatchMyPC-ScriptRunner.log</code> and <code>PatchMyPC-*DetectionScript.log</code></td></tr></tbody></table>
+<table><thead><tr><th width="218" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Updates fail to install</td><td valign="top"><ul><li><code>WindowsUpdate.log</code></li><li><code>WindowsUpdateClient/Operational</code> events saved as <code>.evtx</code></li></ul><p>Also, if present:</p><ul><li><code>PatchMyPC-ScriptRunner.log</code></li><li><code>PatchMyPC-*DetectionScript.log</code></li></ul></td></tr></tbody></table>
 
 **Locations**
 
@@ -213,8 +215,8 @@ If the ZIP file is too large to attach, see [Share Large Files](support.md#share
 {% hint style="info" %}
 **Note**
 
-* Rolled-over logs have a different ending, for example `AppEnforce.lo_` in ConfigMgr and `AppWorkload-20261206-011244.log` in Intune.
-* Logs can include server, device and user names. Review them before you share them if your organization requires it.
+* Rolled-over logs have a different ending, for example, `AppEnforce.lo_` in ConfigMgr and `AppWorkload-20261206-011244.log` in Intune.
+* Logs can include server, device, and user names. Review them before sharing them if your organization requires it.
 {% endhint %}
 
 ### Share Large Files
