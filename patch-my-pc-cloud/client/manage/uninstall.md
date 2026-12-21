@@ -21,7 +21,7 @@ Also, if your trial license has expired and you have installed the PMPC Client d
 
 To uninstall the PMPC Client from specific Entra ID groups:
 
-1. Navigate to **Settings | Deploy Client**
+1. Navigate to **Client | Deploy Client**
 2. Click the relevant **Uninstall Client** button.
 
 <figure><img src="../../../.gitbook/assets/image (598).png" alt="Clicking the relevant &#x27;Uninstall Client&#x27; button" width="563"><figcaption></figcaption></figure>

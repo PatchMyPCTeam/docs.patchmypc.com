@@ -20,19 +20,11 @@ Sign in to the Cloud Portal
 {% endstep %}
 
 {% step %}
-### **Navigate to Settings | Deploy Client**
+### **Navigate to 'Client | Deploy Client'**
 
-Navigate to **Settings | Deploy Client**
+Navigate to **Client | Deploy Client**
 
-<figure><img src="../../../../.gitbook/assets/image (2603).png" alt=""><figcaption></figcaption></figure>
-
-
-
-
-
-
-
-<figure><img src="../../../../.gitbook/assets/image (593).png" alt="Navigating to &#x27;Settings | Deploy Client&#x27;" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2603).png" alt="Navigating to &#x27;Client | Deploy Client&#x27;" width="563"><figcaption></figcaption></figure>
 
 The **Deploy Client** screen is shown, which is split into two sections:
 
