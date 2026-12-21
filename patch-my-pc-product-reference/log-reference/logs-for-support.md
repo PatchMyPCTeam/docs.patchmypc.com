@@ -4,42 +4,38 @@ _Applies to: All Patch My PC Products_
 
 Find which logs to collect for common issues and how to send them to Patch My PC Support.
 
+{% hint style="info" %}
+**Note**
+
+Instead of collecting single logs, consider adding the whole log folder to the ZIP file, such as `%WinDir%\CCM\Logs`, `%ProgramData%\Microsoft\IntuneManagementExtension\Logs` or `%ProgramFiles%\Microsoft Configuration Manager\Logs`. This is quicker and includes rolled-over logs, but the ZIP file is larger.
+
+Either way, check each **Locations** list and also collect any logs stored in a different folder.
+{% endhint %}
+
 ## Server Issues
 
 Use this section for issues on your servers or in the Patch My PC Cloud portal, such as apps or updates that fail to publish or sync.
 
-### Patch My PC Publisher
+<details>
 
-For any Publisher issue, collect the Publisher diagnostic ZIP from the Publisher server. At the bottom of the Publisher console, select **Logs** > **Collect Logs**.
+<summary>Advanced Insights for ConfigMgr</summary>
 
-<figure><img src="../../.gitbook/assets/image (2452).png" alt="Collect Publisher Logs" width="563"><figcaption></figcaption></figure>
+Collect these from the Advanced Insights server.
 
-{% hint style="info" %}
-**Note**
+<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Advanced Insights fails to install</td><td valign="top"><code>AdvInsights.log</code></td></tr><tr><td valign="top">Advanced Insights shows errors</td><td valign="top">Advanced Insights diagnostic ZIP</td></tr></tbody></table>
 
-If Publisher connects to ConfigMgr, the ZIP includes ConfigMgr logs from the site server in a `SiteServer` folder. If that folder is missing, for example because the site server is a different server and its logs share can't be reached, collect these yourself:
+**Locations**
 
-* `WCM.log` and `wsyncmgr.log` from `%ProgramFiles%\Microsoft Configuration Manager\Logs` on the site server
-* `SMSProv.log` from the SMS Provider. On a remote SMS Provider, it's in `SMS\Logs`
-{% endhint %}
+* `AdvInsights.log`: `%TEMP%` of the account that ran setup
+* Diagnostic ZIP: in Advanced Insights, go to **Administration > Settings** and select **Export Debug File**. If the export fails or is unavailable, see [Diagnostic Logs](../../patch-my-pc-insights/advanced-insights-log-collector.md).
 
-### Patch My PC Cloud
+<figure><img src="../../.gitbook/assets/image (2514).png" alt="Export Advanced Insights Diagnostic ZIP" width="563"><figcaption></figcaption></figure>
 
-For any Cloud issue, such as apps or updates that fail to publish to Intune, or apps or settings that changed unexpectedly, collect these from the Cloud portal:
+</details>
 
-* **Company ID**. Select **Settings > Company**. On the **General** tab, select the copy icon beside **Company ID**.
+<details>
 
-<figure><img src="../../.gitbook/assets/image (2476).png" alt="Obtain the Company ID" width="563"><figcaption></figcaption></figure>
-
-* **Deployment ID**, if the issue affects a specific deployment. Select **Deployments** and **Edit** the deployment. The Deployment ID is the last part of the address in your browser, after `/deployments/deploy/`.
-
-<figure><img src="../../.gitbook/assets/image (2493).png" alt="Obtain the Deployment ID" width="563"><figcaption></figcaption></figure>
-
-* **`events_log_entries.csv`**. Sign in as a **Full Admin** and select **Events**. Filter by app and date, then select **Export**.
-
-<figure><img src="../../.gitbook/assets/image (2454).png" alt="Export Cloud Portal events"><figcaption></figcaption></figure>
-
-### ConfigMgr
+<summary>ConfigMgr Server</summary>
 
 Use these for ConfigMgr issues outside Publisher, such as in-console publishing and automatic deployment rules.
 
@@ -60,43 +56,54 @@ Use these for ConfigMgr issues outside Publisher, such as in-console publishing 
 * If Support asks, also collect `SoftwareDistribution.log` from `%ProgramFiles%\Update Services\LogFiles` on the WSUS server.
 {% endhint %}
 
-### Advanced Insights for ConfigMgr
+</details>
 
-Collect these from the Advanced Insights server.
+<details>
 
-<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Advanced Insights fails to install</td><td valign="top"><code>AdvInsights.log</code></td></tr><tr><td valign="top">Advanced Insights shows errors</td><td valign="top">Advanced Insights diagnostic ZIP</td></tr></tbody></table>
+<summary>Patch My PC Cloud</summary>
 
-**Locations**
+For any Cloud issue, such as apps or updates that fail to publish to Intune, or apps or settings that changed unexpectedly, collect these from the Cloud portal:
 
-* `AdvInsights.log`: `%TEMP%` of the account that ran setup
-* Diagnostic ZIP: in Advanced Insights, go to **Administration > Settings** and select **Export Debug File**. If the export fails or is unavailable, see [Diagnostic Logs](../../patch-my-pc-insights/advanced-insights-log-collector.md).
+* **Company ID**. Select **Settings > Company**. On the **General** tab, select the copy icon beside **Company ID**.
 
-<figure><img src="../../.gitbook/assets/image (2514).png" alt="Export Advanced Insights Diagnostic ZIP" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2476).png" alt="Obtain the Company ID" width="563"><figcaption></figcaption></figure>
+
+* **Deployment ID**, if the issue affects a specific deployment. Select **Deployments** and **Edit** the deployment. The Deployment ID is the last part of the address in your browser, after `/deployments/deploy/`.
+
+<figure><img src="../../.gitbook/assets/image (2493).png" alt="Obtain the Deployment ID" width="563"><figcaption></figcaption></figure>
+
+* **`events_log_entries.csv`**. Sign in as a **Full Admin** and select **Events**. Filter by app and date, then select **Export**.
+
+<figure><img src="../../.gitbook/assets/image (2454).png" alt="Export Cloud Portal events"><figcaption></figcaption></figure>
+
+</details>
+
+<details>
+
+<summary>Patch My PC Publisher</summary>
+
+For any Publisher issue, collect the Publisher diagnostic ZIP from the Publisher server. At the bottom of the Publisher console, select **Logs** > **Collect Logs**.
+
+<figure><img src="../../.gitbook/assets/image (2452).png" alt="Collect Publisher Logs" width="563"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+**Note**
+
+If Publisher connects to ConfigMgr, the ZIP includes ConfigMgr logs from the site server in a `SiteServer` folder. If that folder is missing, for example because the site server is a different server and its logs share can't be reached, collect these yourself:
+
+* `WCM.log` and `wsyncmgr.log` from `%ProgramFiles%\Microsoft Configuration Manager\Logs` on the site server
+* `SMSProv.log` from the SMS Provider. On a remote SMS Provider, it's in `SMS\Logs`
+{% endhint %}
+
+</details>
 
 ## Device Issues
 
 Use this section for issues on devices, such as apps or updates that fail to install. Collect these from the affected device. The logs are the same whether you created the apps with Publisher or Cloud.
 
-### Intune
+<details>
 
-Use these for apps and updates deployed with Intune.
-
-<table><thead><tr><th width="257" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Apps or updates fail to install</td><td valign="top"><code>AgentExecutor.log</code>, <code>AppActionProcessor.log</code>, <code>AppWorkload.log</code>, <code>IntuneManagementExtension.log</code>, <code>PatchMyPC-*DetectionScript.log</code>, <code>PatchMyPC-ScriptRunner.log</code></td></tr><tr><td valign="top">Notifications don't appear</td><td valign="top"><code>PatchMyPC-NotificationBranding.log</code>, <code>PatchMyPC-ScriptRunner.log</code>, <code>PatchMyPC-UserNotification.log</code></td></tr></tbody></table>
-
-**Locations**
-
-* Intune logs: `%ProgramData%\Microsoft\IntuneManagementExtension\Logs`
-* `PatchMyPC-ScriptRunner.log` and detection logs: `%ProgramData%\PatchMyPCIntuneLogs`
-* `PatchMyPC-NotificationBranding.log`: `%ProgramData%\PatchMyPC\Notification`
-* `PatchMyPC-UserNotification.log`: `%ProgramData%\PatchMyPC`
-
-{% hint style="info" %}
-**Note**
-
-For apps installed for a user, `PatchMyPC-ScriptRunner.log` is in `%LocalAppData%\PatchMyPCIntuneLogs` and the detection logs are in `%TEMP%`. Both are in that user's profile.
-{% endhint %}
-
-### ConfigMgr
+<summary>ConfigMgr Client</summary>
 
 Use these for applications and updates deployed with ConfigMgr.
 
@@ -115,7 +122,62 @@ Use these for applications and updates deployed with ConfigMgr.
 * If the ConfigMgr client is installed in a different folder, check `LogDirectory` under `HKLM\SOFTWARE\Microsoft\CCM\Logging\@Global`.
 {% endhint %}
 
-### WSUS
+</details>
+
+<details>
+
+<summary>Intune Client</summary>
+
+Use these for apps and updates deployed with Intune.
+
+<table><thead><tr><th width="257" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Apps or updates fail to install</td><td valign="top"><code>AgentExecutor.log</code>, <code>AppActionProcessor.log</code>, <code>AppWorkload.log</code>, <code>IntuneManagementExtension.log</code>, <code>PatchMyPC-*DetectionScript.log</code>, <code>PatchMyPC-ScriptRunner.log</code></td></tr><tr><td valign="top">Notifications don't appear</td><td valign="top"><code>PatchMyPC-NotificationBranding.log</code>, <code>PatchMyPC-ScriptRunner.log</code>, <code>PatchMyPC-UserNotification.log</code></td></tr></tbody></table>
+
+**Locations**
+
+* Intune logs: `%ProgramData%\Microsoft\IntuneManagementExtension\Logs`
+* `PatchMyPC-ScriptRunner.log` and detection logs: `%ProgramData%\PatchMyPCIntuneLogs`
+* `PatchMyPC-NotificationBranding.log`: `%ProgramData%\PatchMyPC\Notification`
+* `PatchMyPC-UserNotification.log`: `%ProgramData%\PatchMyPC`
+
+{% hint style="info" %}
+**Note**
+
+For apps installed for a user, `PatchMyPC-ScriptRunner.log` is in `%LocalAppData%\PatchMyPCIntuneLogs` and the detection logs are in `%TEMP%`. Both are in that user's profile.
+{% endhint %}
+
+</details>
+
+<details>
+
+<summary>Patch My PC Client</summary>
+
+Use these for issues with the Patch My PC Client, including Advanced Insights for Intune data that the client collects.
+
+<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Patch My PC Client fails to install</td><td valign="top"><code>PatchMyPC_Client_Installer_msi.log</code></td></tr><tr><td valign="top">Advanced Insights for Intune data is missing or out of date</td><td valign="top"><code>Client.log</code></td></tr></tbody></table>
+
+**Locations**
+
+* `PatchMyPC_Client_Installer_msi.log`: `%WinDir%\Temp`
+* `Client.log`: `%ProgramData%\PatchMyPC\Logs`
+
+</details>
+
+<details>
+
+<summary>Patch My PC Inventory Extension for ConfigMgr</summary>
+
+Use these if Advanced Insights for ConfigMgr is missing inventory data for a device.
+
+<table><thead><tr><th width="386" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Device inventory data is missing or out of date</td><td valign="top"><code>InventoryExtensions.log</code></td></tr></tbody></table>
+
+**Location**\
+`%ProgramData%\PatchMyPC\Logs`
+
+</details>
+
+<details>
+
+<summary>WSUS Agent</summary>
 
 Use these for updates deployed with WSUS without ConfigMgr.
 
@@ -129,25 +191,7 @@ Use these for updates deployed with WSUS without ConfigMgr.
 
 <figure><img src="../../.gitbook/assets/image (2552).png" alt="Save Windows Update Client Events" width="563"><figcaption></figcaption></figure>
 
-### Patch My PC Client
-
-Use these for issues with the Patch My PC Client, including Advanced Insights for Intune data that the client collects.
-
-<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Patch My PC Client fails to install</td><td valign="top"><code>PatchMyPC_Client_Installer_msi.log</code></td></tr><tr><td valign="top">Advanced Insights for Intune data is missing or out of date</td><td valign="top"><code>Client.log</code></td></tr></tbody></table>
-
-**Locations**
-
-* `PatchMyPC_Client_Installer_msi.log`: `%WinDir%\Temp`
-* `Client.log`: `%ProgramData%\PatchMyPC\Logs`
-
-### Patch My PC Inventory Extension for ConfigMgr
-
-Use these if Advanced Insights for ConfigMgr is missing inventory data for a device.
-
-<table><thead><tr><th width="386" valign="top">Issue</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Device inventory data is missing or out of date</td><td valign="top"><code>InventoryExtensions.log</code></td></tr></tbody></table>
-
-**Location**\
-`%ProgramData%\PatchMyPC\Logs`
+</details>
 
 ## Share Logs with Support
 
