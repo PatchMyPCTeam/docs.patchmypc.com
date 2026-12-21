@@ -6,7 +6,7 @@ The Patch My PC (PMPC) Client has the following expected resource utilization ch
 
 * **CPU usage -** When the Client is idle, CPU usage is typically expected to remain very low. However, it will increase temporarily during active operations such as inventory and policy evaluation.
 * **Memory usage -** Memory usage for the Client will generally be around 70 MB during normal background operations. However, this will increase temporarily during active operations.
-* **Resource usage -**  Resources consumed by the Client tend to be burst-oriented rather than sustained, given its defined schedule intervals. See [Inventory Data](../../patch-my-pc-cloud/insights-intune/technical-references/client-data-collection/#inventory-data) for more information on intervals.
+* **Resource usage -** Resources consumed by the Client tend to be burst-oriented rather than sustained, given its defined schedule intervals. See [Inventory Data](../../insights-intune/technical-references/client-data-collection/#inventory-data) for more information on intervals.
 
 {% hint style="info" %}
 **Note**

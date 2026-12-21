@@ -24,14 +24,14 @@ Sign in to the Cloud Portal
 
 Navigate to **Settings | Deploy Client**
 
-<figure><img src="../../../.gitbook/assets/image (593).png" alt="Navigating to &#x27;Settings | Deploy Client&#x27;" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (593).png" alt="Navigating to &#x27;Settings | Deploy Client&#x27;" width="563"><figcaption></figcaption></figure>
 
 The **Deploy Client** screen is shown, which is split into two sections:
 
 * **Preview Version Deployment –** Shows details of the preview version of our Client and which Entra ID groups it is targeted to (if relevant).
 * **Production Version Deployment -** Shows details of the production version of our Client and which Entra ID groups it is targeted to (if relevant).
 
-<figure><img src="../../../.gitbook/assets/image (594).png" alt="&#x27;Deploy Client Deployment&#x27; screen" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (594).png" alt="&#x27;Deploy Client Deployment&#x27; screen" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -51,21 +51,21 @@ Please ensure that:
 * You do not have the same devices in the Entra ID groups being used to target the installation of the Preview and Production versions of the Client.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (595).png" alt="Selecting the Entra ID Group(s) you want to deploy the client to" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (595).png" alt="Selecting the Entra ID Group(s) you want to deploy the client to" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### **Click 'Save'**
 
-<figure><img src="../../../.gitbook/assets/image (596).png" alt="Clicking &#x27;Save&#x27;" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (596).png" alt="Clicking &#x27;Save&#x27;" width="563"><figcaption></figcaption></figure>
 
 The **Success - Created** notification is shown.
 
-<figure><img src="../../../.gitbook/assets/image (603).png" alt="&#x27;Success – Created&#x27; notification" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (603).png" alt="&#x27;Success – Created&#x27; notification" width="563"><figcaption></figcaption></figure>
 
 Once the Win32 app for the Client has been created in Intune, the status updates to **Success** and the Client will be deployed to the targeted devices.
 
-<figure><img src="../../../.gitbook/assets/image (592).png" alt="Client deployed successfully" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (592).png" alt="Client deployed successfully" width="563"><figcaption></figcaption></figure>
 
 As the Client is installed on the targeted devices, the number of **Devices Managed** shown in the **Dashboard** will increase.
 

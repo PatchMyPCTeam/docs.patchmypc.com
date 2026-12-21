@@ -41,14 +41,14 @@ Run **PatchMyPC.Client.Tools.Bootstrap.exe**
 
 On the **Welcome** page of the **PMPC Client Installer**, click **Next**.
 
-<figure><img src="../../../.gitbook/assets/image (2338).png" alt="‘Welcome’ page of the PMPC Client Installer" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2338).png" alt="‘Welcome’ page of the PMPC Client Installer" width="563"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
 
 If the Client is already installed on this computer, you will see the **PMPC Client Already Installed** dialog, prompting whether to uninstall it.
 
-![Clicking ‘Yes’ to uninstall the existing Client, if detected](<../../../.gitbook/assets/image (2339).png>)
+![Clicking ‘Yes’ to uninstall the existing Client, if detected](<../../../../.gitbook/assets/image (2339).png>)
 
 
 
@@ -61,7 +61,7 @@ Click **Yes** to uninstall the current Client so the latest version can be insta
 
 On the **Configuration** page, select the relevant **Location** from the dropdown for where the PMPC Client will be downloaded from.
 
-<figure><img src="../../../.gitbook/assets/image (2345).png" alt="Selecting the relevant location" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2345).png" alt="Selecting the relevant location" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -78,10 +78,10 @@ In the **Company ID** field, enter the unique Company ID of the Cloud Company yo
 {% hint style="info" %}
 **Note**
 
-See [Manage Company Settings](../../../patch-my-pc-cloud/manage/settings/company-settings/) for more information.
+See [Manage Company Settings](../../../manage/settings/company-settings/) for more information.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (2373).png" alt="Entering the ‘Company ID’ and clicking ‘Next’." width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2373).png" alt="Entering the ‘Company ID’ and clicking ‘Next’." width="563"><figcaption></figcaption></figure>
 
 When you click **Next**, the:
 
@@ -95,7 +95,7 @@ When you click **Next**, the:
 
 Click **Next** once the installation is complete.
 
-<figure><img src="../../../.gitbook/assets/image (2374).png" alt="Clicking ‘Next’ once the installation is complete." width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2374).png" alt="Clicking ‘Next’ once the installation is complete." width="563"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -117,7 +117,7 @@ If you cannot enroll the Client at this time, uncheck the **Launch Interactive E
 The newly installed Client will not function until it has been successfully enrolled.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (2375).png" alt="‘Installation Complete’ screen" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2375).png" alt="‘Installation Complete’ screen" width="563"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

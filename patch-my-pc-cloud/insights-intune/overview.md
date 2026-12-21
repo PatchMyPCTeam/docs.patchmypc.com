@@ -1,4 +1,4 @@
-# Overview of Patch My PC Advanced/Patch Insights for Intune
+# Summary of Patch My PC Advanced/Patch Insights for Intune
 
 _Applies to: Advanced/Patch Insights for Intune_
 
@@ -41,5 +41,5 @@ You will see the other sub-nodes available for **Advanced Insights**, but you wi
 
 The data in the **Intune** sub-node is populated using Microsoft Graph calls to your Intune tenant.
 
-For data to appear and update in the other sub-nodes, you need to install our client on any devices you wish to collect data from. See [Patch My PC Client](../../patch-my-pc-client/) for more information.
+For data to appear and update in the other sub-nodes, you need to install our client on any devices you wish to collect data from. See [Patch My PC Client](../client/) for more information.
 {% endhint %}

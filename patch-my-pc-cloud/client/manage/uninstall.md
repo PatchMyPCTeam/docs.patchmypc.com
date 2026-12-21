@@ -24,11 +24,11 @@ To uninstall the PMPC Client from specific Entra ID groups:
 1. Navigate to **Settings | Deploy Client**
 2. Click the relevant **Uninstall Client** button.
 
-<figure><img src="../../.gitbook/assets/image (598).png" alt="Clicking the relevant &#x27;Uninstall Client&#x27; button" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (598).png" alt="Clicking the relevant &#x27;Uninstall Client&#x27; button" width="563"><figcaption></figcaption></figure>
 
 3. Select the relevant group.
 
-<figure><img src="../../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 **Note**
@@ -39,11 +39,11 @@ If a group is greyed out, it means the current Client deployment is targeted to 
 4. Add any additional Groups as required.
 5. Click **Save**.
 
-<figure><img src="../../.gitbook/assets/image-(2).png" alt="Clicking “Save”" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image-(2).png" alt="Clicking “Save”" width="563"><figcaption></figcaption></figure>
 
 The **Deploy Client** page is displayed along with the **Success – Updated** notification.
 
-<figure><img src="../../.gitbook/assets/image (600).png" alt="&#x27;Success | Updated&#x27; notification" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (600).png" alt="&#x27;Success | Updated&#x27; notification" width="563"><figcaption></figcaption></figure>
 
 The Client will then be uninstalled from all the devices within the selected Entra ID Group(s).
 
@@ -55,7 +55,7 @@ You can create an uninstall deployment in the Intune admin center that has the c
 MSIExec.exe /x PatchMyPC.ClientInstaller.msi /qn
 ```
 
-<figure><img src="../../.gitbook/assets/image (558).png" alt="Configuring the uninstall command line for the PMPC Client" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (558).png" alt="Configuring the uninstall command line for the PMPC Client" width="563"><figcaption></figcaption></figure>
 
 ## If Your Trial License has Expired
 
@@ -65,6 +65,6 @@ If you have deployed the PMPC Client during your trial, you should click **Unins
 
 On the **Confirm Uninstall Action** dialog box, click **Uninstall**.
 
-<figure><img src="../../.gitbook/assets/image (4383).png" alt="&#x27;Confirm Uninstall Action&#x27; dialog box" width="395"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4383).png" alt="&#x27;Confirm Uninstall Action&#x27; dialog box" width="395"><figcaption></figcaption></figure>
 
 A new app is created in Intune for the relevant Entra ID groups with an **Uninstall** assignment to uninstall our Client.
