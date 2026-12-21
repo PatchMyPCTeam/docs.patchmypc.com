@@ -5,7 +5,7 @@ _Applies to: Advanced Insights for Intune_
 {% hint style="info" %}
 **Note**
 
-Advanced Insights for Intune gets its device data from the Patch My PC Client. To troubleshoot missing or stale data, use the Client logs and events.
+Patch My PC (PMPC) Advanced Insights for Intune gets its device data from the PMPC Client. To troubleshoot missing or stale data, use the Client logs and events.
 {% endhint %}
 
 ## Client Logs
@@ -19,4 +19,3 @@ Client deployment changes appear in **Events** in the Patch My PC Cloud portal. 
 ## See Also
 
 * [Client inventory data and collection schedules](../../../patch-my-pc-cloud/insights-intune/technical-references/client-data-collection/)
-

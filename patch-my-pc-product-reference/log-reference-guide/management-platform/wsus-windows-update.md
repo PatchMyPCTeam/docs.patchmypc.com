@@ -1,4 +1,4 @@
-# WSUS and Windows Update
+# Microsoft WSUS and Windows Update Logs for Patch My PC Troubleshooting
 
 _Applies to: WSUS, Windows Update Agent_
 
@@ -6,14 +6,12 @@ _Applies to: WSUS, Windows Update Agent_
 
 ### WSUS Server Logs
 
-WSUS writes this log on the WSUS server.
+Microsoft Windows Server Update Services (WSUS) writes this log on the WSUS server.
 
 **Location**\
 `%ProgramFiles%\Update Services\LogFiles`
 
-| File                       | What it shows                                                           |
-| -------------------------- | ----------------------------------------------------------------------- |
-| `SoftwareDistribution.log` | WSUS service activity, including synchronization and update publishing. |
+<table><thead><tr><th width="236.7777099609375">File</th><th>What it shows</th></tr></thead><tbody><tr><td><code>SoftwareDistribution.log</code></td><td>WSUS service activity, including synchronization and update publishing.</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Note**
@@ -30,9 +28,7 @@ The Windows Update Agent writes trace files on each device. They aren't readable
 **Location**\
 `%WinDir%\Logs\WindowsUpdate`
 
-| File                              | What it shows                                                |
-| --------------------------------- | ------------------------------------------------------------ |
-| `WindowsUpdate.<date>.<time>.etl` | Windows Update Agent scan, download and installation traces. |
+<table><thead><tr><th width="302.3333740234375">File</th><th>What it shows</th></tr></thead><tbody><tr><td><code>WindowsUpdate.&#x3C;date>.&#x3C;time>.etl</code></td><td>Windows Update Agent scan, download and installation traces.</td></tr></tbody></table>
 
 To merge the trace files into a readable log, run this command in PowerShell:
 
@@ -54,11 +50,9 @@ The command saves `WindowsUpdate.log` to your desktop.
 The Windows Update Agent also writes events on each device.
 
 **Location**\
-Event Viewer, **Applications and Services Logs > Microsoft > Windows > WindowsUpdateClient > Operational**. Right-click **Operational** and select **Save All Events As**.
+Event Viewer, **Applications and Services Logs | Microsoft | Windows | WindowsUpdateClient | Operational**. Right-click **Operational** and select **Save All Events As**.
 
-| Event log                         | What it shows                                                                   |
-| --------------------------------- | ------------------------------------------------------------------------------- |
-| `WindowsUpdateClient/Operational` | Scan, download and installation results for each update, including error codes. |
+<table><thead><tr><th width="301.22216796875">Event log</th><th>What it shows</th></tr></thead><tbody><tr><td><code>WindowsUpdateClient/Operational</code></td><td>Scan, download, and installation results for each update, including error codes.</td></tr></tbody></table>
 
 <figure><img src="../../../.gitbook/assets/image (2561).png" alt="Obtain Windows Update Client Event Logs" width="563"><figcaption></figcaption></figure>
 

@@ -1,4 +1,4 @@
-# Advanced Insights for ConfigMgr
+# Patch My PC Advanced Insights for ConfigMgr Logs and Events
 
 _Applies to: Advanced Insights for ConfigMgr_
 
@@ -6,7 +6,11 @@ _Applies to: Advanced Insights for ConfigMgr_
 
 ### Diagnostic Logs
 
-In Advanced Insights 2.6.3 or later, sign in as an administrator. Go to **Administration > Settings**. On the first tab, select **Export Debug File** and wait for the ZIP to download.
+In Patch My PC (PMPC) Advanced Insights 2.6.3 or later:
+
+1. Sign in as an administrator.
+2. Navigate to **Administration | Settings**.&#x20;
+3. On the first tab, select **Export Debug File** and wait for the ZIP to download.
 
 <figure><img src="../../../.gitbook/assets/image (2564).png" alt="Export Advanced Insights Diagnostic ZIP" width="563"><figcaption></figcaption></figure>
 
@@ -68,7 +72,7 @@ The Advanced Insights API writes these logs on the server.
 
 ### Windows Event Log
 
-Open **Event Viewer** on the Advanced Insights server and go to **Windows Logs > Application**. Filter by these event sources:
+Open **Event Viewer** on the Advanced Insights server and navigate to **Windows Logs | Application**. Filter by these event sources:
 
 * `.NET Runtime`
 * `Advanced Insights`
@@ -85,11 +89,8 @@ Inventory Extensions writes this log on each ConfigMgr client.
 **Location**\
 `%ProgramData%\PatchMyPC\Logs`
 
-| File                      | What it shows                                          |
-| ------------------------- | ------------------------------------------------------ |
-| `InventoryExtensions.log` | Inventory Extensions activity on the ConfigMgr client. |
+<table><thead><tr><th width="317.888916015625">File</th><th>What it shows</th></tr></thead><tbody><tr><td><code>InventoryExtensions.log</code></td><td>Inventory Extensions activity on the ConfigMgr client.</td></tr></tbody></table>
 
 ## See Also
 
 * [Advanced Insights Log Collector](../../../patch-my-pc-insights/advanced-insights-log-collector.md)
-
