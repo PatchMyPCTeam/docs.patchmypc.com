@@ -91,6 +91,9 @@ If your Cloud Company is using a Managed Service Provider (MSP) license, use the
 See the [Permissions Reference](user-roles-reference.md#permissions-reference) section for details of available permissions if your Cloud Company is using a non-MSP license.
 {% endhint %}
 
+| [App Sets](user-roles-reference.md#app-sets) | [MSP Customers](user-roles-reference.md#msp-customers) |   |   |
+| -------------------------------------------- | ------------------------------------------------------ | - | - |
+
 ### App Sets
 
 <table><thead><tr><th width="93.5555419921875">Read-Only Admin</th><th width="118">Read-Only Report Admin</th><th width="98">Custom App Admin</th><th width="98">Intune App Admin</th><th width="108">License Admin</th><th width="98">Full Admin</th><th width="141.1112060546875">Full Admin with Access Management</th></tr></thead><tbody><tr><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
