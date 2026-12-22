@@ -17,6 +17,12 @@ Users can be assigned the following User Roles in the PMPC Cloud Portal:
 
 Use the following tables to help you decide which role you should assign a user in Patch My PC Cloud either directly through the Cloud Portal or by making them a member of the relevant Entra ID Security Group assigned a role.
 
+{% hint style="info" %}
+**Note**
+
+See the [Managed Service Provider Permissions Reference](user-roles-reference.md#managed-service-provider-permissions-reference) section for details of available permissions if your Cloud Company is using a Managed Service Provider (MSP) license.
+{% endhint %}
+
 | [App Catalog](user-roles-reference.md#app-catalog) | [Discovery](user-roles-reference.md#discovery) | [Deployments](user-roles-reference.md#deployments) | [Domains](user-roles-reference.md#domains) |
 | -------------------------------------------------- | ---------------------------------------------- | -------------------------------------------------- | ------------------------------------------ |
 | [Events](user-roles-reference.md#events)           | [Migration](user-roles-reference.md#migration) | [Settings](user-roles-reference.md#settings)       |                                            |
