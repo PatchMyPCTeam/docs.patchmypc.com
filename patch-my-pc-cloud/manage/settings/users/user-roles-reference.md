@@ -83,7 +83,7 @@ See the [Managed Service Provider Permissions Reference](user-roles-reference.md
 
 ## Managed Service Provider Permissions Reference
 
-If your Cloud Company is using a managed Service Provider (MSP) license, use the following tables to help you decide which role you should assign a user in Patch My PC Cloud, either directly through the Cloud Portal or by making them a member of the relevant Entra ID Security Group assigned a role.
+If your Cloud Company is using a Managed Service Provider (MSP) license, use the following tables to help you decide which role you should assign a user in Patch My PC Cloud, either directly through the Cloud Portal or by making them a member of the relevant Entra ID Security Group assigned a role.
 
 {% hint style="info" %}
 **Note**
