@@ -2,6 +2,16 @@
 
 _Applies to: Advanced Insights for Intune_
 
+{% hint style="danger" %}
+**Important**
+
+This feature is currently only available through an invitation-only Private Preview, as both it and the documentation are under development, incomplete, and subject to change.
+
+Please do not share links to these docs with others outside of the Private Preview.
+
+Once this feature is released, it will be announced, and this banner will be removed.
+{% endhint %}
+
 The Patch My PC (PMPC) Client collects warranty data that manufacturer software publishes locally on Windows devices. Configure the relevant manufacturer component before you expect warranty data to appear in the **Warranty** tab on the **Hardware** page.
 
 {% hint style="info" %}
