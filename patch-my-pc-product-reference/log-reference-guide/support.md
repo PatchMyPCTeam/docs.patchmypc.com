@@ -41,7 +41,7 @@ Collect these from the Advanced Insights server.
 
 Use these for Microsoft Configuration manager (ConfigMgr) issues outside Publisher, such as in-console publishing and automatic deployment rules.
 
-<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect from</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Updates fail to sync with in-console publishing</td><td valign="top">Site server</td><td valign="top"><code>SMS_ISVUPDATES_SYNCAGENT.log</code>, <code>WCM.log</code>, <code>wsyncmgr.log</code></td></tr><tr><td valign="top">Automatic deployment rule fails</td><td valign="top">Site server</td><td valign="top"><code>PatchDownloader.log</code>, <code>ruleengine.log</code></td></tr><tr><td valign="top">Updates fail to download from the console</td><td valign="top">Computer running the console</td><td valign="top"><code>PatchDownloader.log</code></td></tr></tbody></table>
+<table><thead><tr><th valign="top">Issue</th><th valign="top">Collect from</th><th valign="top">Collect</th></tr></thead><tbody><tr><td valign="top">Software update point fails to sync</td><td valign="top">Site server and SUP</td><td valign="top"><ul><li><code>WCM.log</code></li><li><code>WSUSCtrl.log</code></li><li><code>wsyncmgr.log</code></li></ul></td></tr><tr><td valign="top">Updates fail to sync with in-console publishing</td><td valign="top">Site server</td><td valign="top"><ul><li><code>SMS_ISVUPDATES_SYNCAGENT.log</code></li><li><code>WCM.log</code></li><li><code>wsyncmgr.log</code></li></ul></td></tr><tr><td valign="top">Automatic deployment rule fails</td><td valign="top">Site server</td><td valign="top"><ul><li><code>PatchDownloader.log</code></li><li><code>ruleengine.log</code></li></ul></td></tr><tr><td valign="top">Updates fail to download from the console</td><td valign="top">Computer running the console</td><td valign="top"><code>PatchDownloader.log</code></td></tr></tbody></table>
 
 **Locations**
 
@@ -52,7 +52,7 @@ Use these for Microsoft Configuration manager (ConfigMgr) issues outside Publish
 {% hint style="info" %}
 **Note**
 
-* If the Software Update Point (SUP) is on a remote site system, `SMS_ISVUPDATES_SYNCAGENT.log` is in `SMS\Logs` on that server.
+* If the Software Update Point (SUP) is on a remote site system, `SMS_ISVUPDATES_SYNCAGENT.log` and `WSUSCtrl.log` are in `SMS\Logs` on that server.
 * If `PatchDownloader.log` isn't in `%ProgramFiles%\SMS_CCM\Logs`, check `LogDirectory` under `HKLM\SOFTWARE\Microsoft\CCM\Logging\@Global` on the Site Server.
 * In a Remote Desktop session, `%TEMP%` can be a numbered subfolder, such as `%TEMP%\2`.
 * If Support asks, also collect `SoftwareDistribution.log` from `%ProgramFiles%\Update Services\LogFiles` on the WSUS server.
@@ -113,15 +113,20 @@ Use these for applications and updates deployed with ConfigMgr.
 
 **Locations**
 
-* ConfigMgr and Patch My PC logs: `%WinDir%\CCM\Logs`
+* ConfigMgr logs: `%WinDir%\CCM\Logs`
+* `PatchMyPC-ScriptRunner.log`:
+  * Installed for the device: `%WinDir%\CCM\Logs`
+  * Installed for a user: `%LocalAppData%\PatchMyPCLogs` in that user's profile
+* `PatchMyPC-*DetectionScript.log`:
+  * Installed for the device: `%WinDir%\CCM\Logs`
+  * Installed for a user: `%TEMP%` in that user's profile
 * `PatchMyPC-UserNotification.log`: `%ProgramData%\PatchMyPC`
 * `WindowsUpdate.log`: run `Get-WindowsUpdateLog` in PowerShell. It saves the log to your desktop.
 
 {% hint style="info" %}
 **Note**
 
-* For applications installed for a user, `PatchMyPC-ScriptRunner.log` is in `%LocalAppData%\PatchMyPCLogs` and the detection logs are in `%TEMP%`. Both are in that user's profile.
-* If the ConfigMgr client is installed in a different folder, check `LogDirectory` under `HKLM\SOFTWARE\Microsoft\CCM\Logging\@Global`.
+If the ConfigMgr client is installed in a different folder, check `LogDirectory` under `HKLM\SOFTWARE\Microsoft\CCM\Logging\@Global`. The ConfigMgr, ScriptRunner and detection logs are all in that folder.
 {% endhint %}
 
 </details>
@@ -137,7 +142,12 @@ Use these for apps and updates deployed with Microsoft Intune.
 **Locations**
 
 * Intune logs: `%ProgramData%\Microsoft\IntuneManagementExtension\Logs`
-* `PatchMyPC-ScriptRunner.log` and detection logs: `%ProgramData%\PatchMyPCIntuneLogs`
+* `PatchMyPC-ScriptRunner.log`:
+  * Installed for the device: `%ProgramData%\PatchMyPCIntuneLogs`
+  * Installed for a user: `%LocalAppData%\PatchMyPCIntuneLogs` in that user's profile
+* `PatchMyPC-*DetectionScript.log`:
+  * Installed for the device: `%ProgramData%\PatchMyPCIntuneLogs`
+  * Installed for a user: `%TEMP%` in that user's profile
 * `PatchMyPC-NotificationBranding.log`: `%ProgramData%\PatchMyPC\Notification`
 * `PatchMyPC-UserNotification.log`: `%ProgramData%\PatchMyPC`
 
