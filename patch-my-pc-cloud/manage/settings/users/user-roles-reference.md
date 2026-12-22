@@ -2,7 +2,7 @@
 
 _Applies to: Patch My PC Cloud_
 
-User roles in the Patch My PC (PMPC) Cloud portal control which administrative tasks a user can perform.
+User roles in the Patch My PC (PMPC) Cloud Portal control which administrative tasks a user can perform.
 
 * [Available Roles](user-roles-reference.md#available-roles)
 * [Permissions Reference](user-roles-reference.md#permissions-reference)
@@ -11,11 +11,11 @@ User roles in the Patch My PC (PMPC) Cloud portal control which administrative t
 
 Users can be assigned the following User Roles in the PMPC Cloud Portal:
 
-<table><thead><tr><th width="183.22222900390625" valign="top">Role</th><th valign="top">Description</th></tr></thead><tbody><tr><td valign="top">Read-Only Admin</td><td valign="top">Can access all areas of the Cloud portal, but cannot make any changes. This role is intended for audit purposes.</td></tr><tr><td valign="top">Read-Only Report Admin</td><td valign="top"><p>Only have <strong>Read-Only</strong> access to the <strong>Advanced/Patch Insights</strong> and <strong>Settings</strong> nodes.</p><p>They have Read-Only access to:</p><ul><li>All reports in the PMPC Cloud (both PMPC Client and Intune Reports).</li><li>The <strong>Company</strong> and <strong>Users</strong> sections of the <strong>Settings</strong> node.</li></ul><p>They cannot create, edit or delete existing reports or clients.</p></td></tr><tr><td valign="top">Custom App Admin</td><td valign="top"><p>Can perform the following Custom App-related actions in PMPC Cloud:</p><ul><li>Create</li><li>Modify</li><li>Delete custom applications in Patch My PC Cloud.</li></ul><p>They cannot:</p><ul><li>Create or edit On-Premises Publisher and Intune connections.</li><li>Access the <strong>Settings</strong> node.</li><li>Manage Branding.</li><li>Manage User access requests.</li></ul></td></tr><tr><td valign="top">Intune App Admin</td><td valign="top"><p>Can perform the following actions in PMPC Cloud:</p><ul><li>Create, modify, and delete deployments.</li><li>Manage licensing, branding, notifications, and the Sync schedule.</li><li>Disconnect  an Intune connection.</li></ul><p>This role only has <strong>Read-Only</strong> access to the <strong>Advanced/Patch Insights</strong> and <strong>Settings</strong> nodes.</p><p>They cannot:</p><ul><li>Create, edit, or delete On-Premise Publisher and Custom Apps.</li><li>Access the <strong>Settings</strong> node.</li><li>Manage User access requests.</li></ul></td></tr><tr><td valign="top">Full Admin</td><td valign="top">Can manage all aspects of PMPC Cloud, except for user management.</td></tr><tr><td valign="top">Full Admin with Access Management</td><td valign="top">Can manage all aspects of PMPC Cloud, including user management.</td></tr></tbody></table>
+<table><thead><tr><th width="183.22222900390625" valign="top">Role</th><th valign="top">Description</th></tr></thead><tbody><tr><td valign="top">Read-Only Admin</td><td valign="top">Can access all areas of the Cloud Portal, but cannot make any changes. This role is intended for audit purposes.</td></tr><tr><td valign="top">Read-Only Report Admin</td><td valign="top"><p>Only has <strong>Read-Only</strong> access to the <strong>Advanced/Patch Insights</strong> and <strong>Settings</strong> nodes.</p><p>They have Read-Only access to:</p><ul><li>All reports in the PMPC Cloud (both PMPC Client and Intune Reports).</li><li>The <strong>Company</strong> and <strong>Users</strong> sections of the <strong>Settings</strong> node.</li></ul><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>This role cannot create, edit or delete existing reports or clients.</p></div></td></tr><tr><td valign="top">Custom App Admin</td><td valign="top"><p>Can perform the following Custom App-related actions in PMPC Cloud:</p><ul><li>Create</li><li>Modify</li><li>Delete custom applications in Patch My PC Cloud.</li></ul><p>They cannot:</p><ul><li>Create or edit On-Premises Publisher and Intune connections.</li><li>Access the <strong>Settings</strong> node.</li><li>Manage Branding.</li><li>Manage User access requests.</li></ul></td></tr><tr><td valign="top">Intune App Admin</td><td valign="top"><p>Can perform the following actions in PMPC Cloud:</p><ul><li>Create, modify, and delete deployments.</li><li>Manage licensing, branding, notifications, and the Sync schedule.</li><li>Disconnect an Intune connection.</li></ul><p>This role only has <strong>Read-Only</strong> access to the <strong>Advanced/Patch Insights</strong> and <strong>Settings</strong> nodes.</p><p>They cannot:</p><ul><li>Create, edit, or delete On-Premise Publisher and Custom Apps.</li><li>Access the <strong>Settings</strong> node.</li><li>Manage User access requests.</li></ul></td></tr><tr><td valign="top">License Admin</td><td valign="top"><p>Can perform the following actions in PMPC Cloud:</p><ul><li>Manage Subscriptions, License Validation, and Environment-related tasks.</li></ul><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>This role is not enabled by default. It is enabled only after a Full Admin in the same Cloud Company successfully completes the License Validation process for a license used by that Cloud Company.</p></div></td></tr><tr><td valign="top">Full Admin</td><td valign="top">Can manage all aspects of PMPC Cloud, except for user management.</td></tr><tr><td valign="top">Full Admin with Access Management</td><td valign="top">Can manage all aspects of PMPC Cloud, including user management.</td></tr></tbody></table>
 
 ## Permissions Reference
 
-Use the following tables to help you decide which role you should assign a user in Patch My PC Cloud either directly through the Portal or by making them a member of the relevant Entra ID Security Group assigned a role:
+Use the following tables to help you decide which role you should assign a user in Patch My PC Cloud either directly through the Cloud Portal or by making them a member of the relevant Entra ID Security Group assigned a role.
 
 | [App Catalog](user-roles-reference.md#app-catalog) | [Discovery](user-roles-reference.md#discovery) | [Deployments](user-roles-reference.md#deployments) | [Domains](user-roles-reference.md#domains) |
 | -------------------------------------------------- | ---------------------------------------------- | -------------------------------------------------- | ------------------------------------------ |
@@ -74,3 +74,28 @@ Use the following tables to help you decide which role you should assign a user 
 
 **\*** Disconnecting Intune or Publisher from your PMPC Cloud Company can have a severe impact. Please ensure you read [Disconnect a Connection in Patch My PC Cloud](../connections/disconnect-connection.md) before removing a connection from your Cloud Company.
 {% endhint %}
+
+## Managed Service Provider Permissions Reference
+
+If your Cloud Company is using a managed Service Provider (MSP) license, use the following tables to help you decide which role you should assign a user in Patch My PC Cloud, either directly through the Cloud Portal or by making them a member of the relevant Entra ID Security Group assigned a role.
+
+{% hint style="info" %}
+**Note**
+
+See the [Permissions Reference](user-roles-reference.md#permissions-reference) section for details of available permissions if your Cloud Company is using a non-MSP license.
+{% endhint %}
+
+### App Sets
+
+<table><thead><tr><th width="93.5555419921875">Read-Only Admin</th><th width="118">Read-Only Report Admin</th><th width="98">Custom App Admin</th><th width="98">Intune App Admin</th><th width="108">License Admin</th><th width="98">Full Admin</th><th width="141.1112060546875">Full Admin with Access Management</th></tr></thead><tbody><tr><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
+
+### MSP Customers
+
+<table><thead><tr><th width="93.5555419921875">Read-Only Admin</th><th width="118">Read-Only Report Admin</th><th width="98">Custom App Admin</th><th width="98">Intune App Admin</th><th width="108">License Admin</th><th width="98">Full Admin</th><th width="141.1112060546875">Full Admin with Access Management</th></tr></thead><tbody><tr><td>Read</td><td>No Access</td><td>Read</td><td>Read</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
+
+
+
+
+
+
+
