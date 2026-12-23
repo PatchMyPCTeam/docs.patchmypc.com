@@ -57,17 +57,7 @@ See the [Managed Service Provider Permissions Reference](user-roles-reference.md
 
 ### Settings
 
-| Functionality           | Read-Only Admin | Read-Only Report Admin | Custom App Admin | Intune App Admin | Full Admin       | Full Admin with Access Management |
-| ----------------------- | --------------- | ---------------------- | ---------------- | ---------------- | ---------------- | --------------------------------- |
-| Company                 | Read            | Read                   | Read             | Read             | Read and Write   | Read and Write                    |
-| Users                   | Read            | Read                   | No Access        | No Access        | No Access        | Read and Write                    |
-| Environments & Licenses | Read            | Read                   | Read             | Read and Write   | Read and Write   | Read and Write                    |
-| Connections             | Read            | No Access              | Read             | Read and Write\* | Read and Write\* | Read and Write\*                  |
-| Branding                | Read            | No Access              | No Access        | Read and Write   | Read and Write   | Read and Write                    |
-| Notifications           | Read            | No Access              | No Access        | Read and Write   | Read and Write   | Read and Write                    |
-| Sync Schedule           | Read            | No Access              | No Access        | Read and Write   | Read and Write   | Read and Write                    |
-| Naming Conventions      | Read            | No Access              | No Access        | Read and Write   | Read and Write   | Read and Write                    |
-| Templates               | Read            | No Access              | No Access        | Read and Write   | Read and Write   | Read and Write                    |
+<table><thead><tr><th>Functionality</th><th>Read-Only Admin</th><th>Read-Only Report Admin</th><th>Custom App Admin</th><th>Intune App Admin</th><th width="116.888916015625">License Admin</th><th>Full Admin</th><th>Full Admin with Access Management</th></tr></thead><tbody><tr><td>Company</td><td>Read</td><td>Read</td><td>Read</td><td>Read</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr><tr><td>Users</td><td>Read</td><td>No Access</td><td>No Access</td><td>No Access</td><td>No Access</td><td>No Access</td><td>Read and Write</td></tr><tr><td>Environments &#x26; Licenses</td><td>Read</td><td>Read</td><td>Read</td><td>Read and Write</td><td></td><td>Read and Write</td><td>Read and Write</td></tr><tr><td>Connections</td><td>Read</td><td>No Access</td><td>Read</td><td>Read and Write*</td><td></td><td>Read and Write*</td><td>Read and Write*</td></tr><tr><td>Branding</td><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td></td><td>Read and Write</td><td>Read and Write</td></tr><tr><td>Notifications</td><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td></td><td>Read and Write</td><td>Read and Write</td></tr><tr><td>Sync Schedule</td><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td></td><td>Read and Write</td><td>Read and Write</td></tr><tr><td>Naming Conventions</td><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td></td><td>Read and Write</td><td>Read and Write</td></tr><tr><td>Templates</td><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td></td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
 
 {% hint style="danger" %}
 **Important**
