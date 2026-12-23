@@ -717,6 +717,7 @@
       * [Notification support for Multi-tenants in Patch My PC Publisher](patch-my-pc-publisher/technical-references/multi-tenant-support/notification-support.md "Notification support")
     * [Products Available in Limited Trial Mode of Patch My PC Publisher](patch-my-pc-publisher/technical-references/products-available-limited-trial-mode.md "Products Available in Limited Trial Mode")
     * [Telemetry Data collected by Patch My PC Publisher](patch-my-pc-publisher/technical-references/telemetry-data-collected.md "Telemetry Data collected")
+    * [Copy of Telemetry Data collected by Patch My PC Publisher](patch-my-pc-publisher/technical-references/telemetry-data-collected-1.md "Telemetry Data collected")
   * [Patch My PC Publisher Remote User Interface](patch-my-pc-publisher/remote-ui/README.md "Remote UI")
     * [Overview of the Patch My PC Publisher Remote User Interface](patch-my-pc-publisher/remote-ui/overview.md "Overview")
     * [Prerequisites for the Patch My PC Publisher Remote User Interface](patch-my-pc-publisher/remote-ui/prerequisites.md "Prerequisites")
@@ -1190,3 +1191,4 @@
 ***
 
 * [telemetry doc page full](telemetry-doc-page-full.md)
+* [telemetry doc page full](telemetry-doc-page-full-1.md)
