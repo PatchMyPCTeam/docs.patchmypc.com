@@ -1,4 +1,4 @@
-# Custom Apps "Detection Rules" tab
+# 'Detection Rules' tab of a Patch My PC Cloud Custom App
 
 _Applies to: Patch My PC Cloud Custom Apps_
 
@@ -57,8 +57,6 @@ See the following Microsoft resources for more information:
 5.  If you have created either a **File** or **Registry** detection rule, click the **Associated with a 32-bit app on 64-bit clients** slider to enable it to expand any path environment variables in the 32-bit context on 64-bit endpoints.<br>
 
     <figure><img src="../../../.gitbook/assets/image (902).png" alt="Enabling the &#x27;Associated with a 32-bit app on 64-bit clients&#x27; slider" width="377"><figcaption></figcaption></figure>
-
-
 6.  Click **Add Rule** to add the rule.<br>
 
     <figure><img src="../../../.gitbook/assets/image (903).png" alt="Clicking &#x27;Add Rule&#x27; to add a rule" width="377"><figcaption></figcaption></figure>
@@ -109,7 +107,7 @@ You cannot edit the script in the **Script Preview** window.
 10. Repeat the steps in this section to add any additional detection rules.
 11. If you are happy you have entered all of the details for the app correctly, click **Create** to complete the creation of the Custom App.\
     \
-    However, we recommend you click **Next** to move to the [Summary](custom-apps-summary-tab.md) tab where you can  verify the configuration before saving the Custom App.
+    However, we recommend you click **Next** to move to the [Summary](summary-tab.md) tab where you can verify the configuration before saving the Custom App.
 
 {% hint style="info" %}
 **Note**

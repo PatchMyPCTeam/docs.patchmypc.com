@@ -1,4 +1,4 @@
-# Custom Apps "File" tab
+# 'File' tab of a Patch My PC Cloud Custom App
 
 _Applies to: Patch My PC Cloud Custom Apps_
 
@@ -7,8 +7,8 @@ The **File** tab of the Patch My PC (PMPC) Cloud Custom Apps Deployment wizard l
 To configure the **File** tab:
 
 1. Select the relevant type of installer for this Custom App:
-   1. **Installer File –** Select this option (selected by default) if the installation will be based on an installer file. Proceed to the [Add the Primary Install File](custom-apps-file-tab.md#add-the-primary-install-file) section.
-   2. **Installation Script –** If the installation will be controlled based on a script, select this item and proceed to the [Add the Installation Script](custom-apps-file-tab.md#add-the-installation-script) section.
+   1. **Installer File –** Select this option (selected by default) if the installation will be based on an installer file. Proceed to the [Add the Primary Install File](file-tab.md#add-the-primary-install-file) section.
+   2. **Installation Script –** If the installation will be controlled based on a script, select this item and proceed to the [Add the Installation Script](file-tab.md#add-the-installation-script) section.
 
 {% hint style="danger" %}
 **Important**
@@ -65,16 +65,16 @@ The hash for the file is calculated as it is uploaded to your Cloud Portal and w
 
 <figure><img src="../../../.gitbook/assets/image (4494).png" alt="Uploading the installer" width="563"><figcaption></figcaption></figure>
 
-2. If the installer does not require any additional folders or files, click **Next** to go to the [General Information](custom-apps-general-information-tab.md) tab.\
+2. If the installer does not require any additional folders or files, click **Next** to go to the [General Information](general-information-tab.md) tab.\
    \
-   If the installer does require additional folders or files, go to [Add Extra Folders and Files](custom-apps-file-tab.md#add-extra-folders-and-files) .
+   If the installer does require additional folders or files, go to [Add Extra Folders and Files](file-tab.md#add-extra-folders-and-files) .
 
 ## Add the Installation Script
 
 To use an installation script to install the app, from the Script section, choose how you are going to add the script:
 
-* [Import a Script](custom-apps-file-tab.md#import-a-script)
-* [Add a Script Manually](custom-apps-file-tab.md#add-a-script-manually)
+* [Import a Script](file-tab.md#import-a-script)
+* [Add a Script Manually](file-tab.md#add-a-script-manually)
 
 {% hint style="info" %}
 **Note**
@@ -124,9 +124,9 @@ As the warning states, you should ensure that .NET Framework 4.7.2 (or later) is
 You can edit the script by clicking the pencil icon or delete it by clicking the trash can.
 {% endhint %}
 
-3. If the installer does not require any additional folders or files, click **Next** to go to the [General Information](custom-apps-general-information-tab.md) tab.\
+3. If the installer does not require any additional folders or files, click **Next** to go to the [General Information](general-information-tab.md) tab.\
    \
-   If the installer does require additional folders or files, go to [Add Extra Folders and Files](custom-apps-file-tab.md#add-extra-folders-and-files).
+   If the installer does require additional folders or files, go to [Add Extra Folders and Files](file-tab.md#add-extra-folders-and-files).
 
 ### Add a Script Manually
 
@@ -190,9 +190,9 @@ As the warning states, you should ensure that .NET Framework 4.7.2 (or later) is
 You can edit the script by clicking the pencil icon or delete it by clicking the trash can.
 {% endhint %}
 
-4. If the installer does not require any additional folders or files, click **Next** to go to the [General Information](custom-apps-general-information-tab.md) tab.\
+4. If the installer does not require any additional folders or files, click **Next** to go to the [General Information](general-information-tab.md) tab.\
    \
-   If the installer does require additional folders or files, go to [Add Extra Folders and Files](custom-apps-file-tab.md#add-extra-folders-and-files).
+   If the installer does require additional folders or files, go to [Add Extra Folders and Files](file-tab.md#add-extra-folders-and-files).
 
 ## Add Extra Folders and Files
 
@@ -218,6 +218,6 @@ If you add any PSADT scripts to your Custom App, you need to ensure that .NET ve
 
 <figure><img src="../../../.gitbook/assets/image (4499).png" alt="Adding files or folders" width="563"><figcaption></figcaption></figure>
 
-2. Click **Next** to move to the [General Information](custom-apps-general-information-tab.md) tab.
+2. Click **Next** to move to the [General Information](general-information-tab.md) tab.
 
 <figure><img src="../../../.gitbook/assets/image (4500).png" alt="Clicking &#x27;Next&#x27; to move to the &#x27;General Information&#x27; tab" width="563"><figcaption></figcaption></figure>

@@ -79,7 +79,7 @@ Ensure you configure Detection Rules correctly, as relying on version-based dete
 After creating the Custom App:
 
 1. Configure the Custom App using a System.Version-compatible value, such as **8.0.0.14**
-2. Switch the application's detection method to [Custom Detection Rules.](../create-a-custom-app/custom-apps-detection-rules-tab.md)
+2. Switch the application's detection method to [Custom Detection Rules.](../create-a-custom-app/detection-rules-tab.md)
 3. Configure the Custom Detection Rules to accurately detect the app's actual installed state.
 4. If the full app version must be evaluated, use an appropriate string-based comparison rather than a version comparison.
 

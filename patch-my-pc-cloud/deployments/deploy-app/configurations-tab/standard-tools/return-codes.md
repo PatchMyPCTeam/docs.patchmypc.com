@@ -12,7 +12,7 @@ You can manage Return Codes from within the properties of a:
 {% hint style="info" %}
 **Note**
 
-See the [Configuration ](../../../../custom-apps/create-a-custom-app/custom-apps-configuration-tab.md)section of [Create a Custom App](../../../../custom-apps/create-a-custom-app/) for details on how to configure Return Codes within the properties of a Custom App.
+See the [Configuration ](../../../../custom-apps/create-a-custom-app/configuration-tab.md)section of [Create a Custom App](../../../../custom-apps/create-a-custom-app/) for details on how to configure Return Codes within the properties of a Custom App.
 
 Also, macOS apps also do not support Return Codes.
 {% endhint %}

@@ -8,7 +8,9 @@ Once you click **Migrate** to migrate a ConfigMgr application to a PMPC Custom A
 
 * As a double-check, verify that the information on each tab is correct before clicking **Next**.
 * On the **General Information** tab, ensure the **Version** and **Apps & Features Name** fields are completed. These are required to complete the deployment wizard and are also important if you choose to switch from custom detection rules carried over from ConfigMgr to the PMPC detection rule on the **Detection Rules** tab.
-* On the **Configurations** tab, under the **Install Parameters** tool/section, check that the **Additional Argument** field is correct and includes any required additional arguments/command line options. If the application's primary installer file is a .MSI, we automatically extract it and populate the **Conflicting processes** field on this tab.
+* On the **Configurations** tab, under the **Install Parameters** tool/section, check that the **Additional Argument** field is correct and includes any required additional arguments/command line options. If the application's primary installer file is a .MSI, we automatically extract it and populate the **Conflicting processes** field on this tab.\
+  \
+  Any non-ASCII characters are replaced with "`%`", and single quotes are replaced with double quotes.
 * On the **Assignments** tab, you can click **ConfigMgr Assignment List** to see a list of the current assignments in ConfigMgr, so you can then review this and set these up in Intune accordingly.
 
 {% hint style="success" %}

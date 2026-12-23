@@ -1,4 +1,4 @@
-# Custom Apps "Configuration" tab
+# 'Configuration' tab of a Patch My PC Cloud Custom App
 
 _Applies to: Patch My PC Cloud Custom Apps_
 
@@ -69,11 +69,11 @@ In the **Installed Apps Name** field, type the name of the app as it appears in 
 {% hint style="info" %}
 **Note**
 
-Although this field is optional, if you selected **Installation Script** as the **Installer Type** on the **File** tab, you need to enter a value if you want to use the **Patch My PC Default (Recommended)** [detection method](custom-apps-detection-rules-tab.md).
+Although this field is optional, if you selected **Installation Script** as the **Installer Type** on the **File** tab, you need to enter a value if you want to use the **Patch My PC Default (Recommended)** [detection method](detection-rules-tab.md).
 
 If you plan to use a Custom detection method, then this field can be left empty.
 
-If you type a version number in this field we replace it with "`%`".
+If you type a non-ASCII character in this field, we replace it with "`%`," and we replace single quotes with double quotes.
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/image (4214).png" alt="&#x27;Installed Apps Name&#x27; setting" width="563"><figcaption></figcaption></figure>
@@ -139,8 +139,8 @@ To work around this issue, change the MSI Product Code to all **0**'s (`00000000
 
 There are two options for customizing the uninstall command:
 
-* [Auto Discovered](custom-apps-configuration-tab.md#auto-discovered)
-* [Use Custom](custom-apps-configuration-tab.md#use-custom)
+* [Auto Discovered](configuration-tab.md#auto-discovered)
+* [Use Custom](configuration-tab.md#use-custom)
 
 {% hint style="info" %}
 **Note**
@@ -177,9 +177,9 @@ The **Requirements** section allows you to configure custom optional requirement
 
 This includes:
 
-* [Standard Requirements](custom-apps-configuration-tab.md#standard-requirements)
-* [OS Architecture Requirements](custom-apps-configuration-tab.md#os-architecture-requirements)
-* [Additional Requirements Rules](custom-apps-configuration-tab.md#additional-requirements-rules)
+* [Standard Requirements](configuration-tab.md#standard-requirements)
+* [OS Architecture Requirements](configuration-tab.md#os-architecture-requirements)
+* [Additional Requirements Rules](configuration-tab.md#additional-requirements-rules)
 
 <figure><img src="../../../.gitbook/assets/image (4254).png" alt="Requirements section" width="563"><figcaption></figcaption></figure>
 
@@ -303,7 +303,7 @@ You can:
 
 A _Return Code_ (also referred to as an _exit code_), is a numeric value a program, process or function passes back to the calling entity (such as the operating system or another program) to indicate the outcome of the operation.
 
-If you do not want to modify the **Return Codes** for this app, go to [Next Steps](custom-apps-configuration-tab.md#next-steps).
+If you do not want to modify the **Return Codes** for this app, go to [Next Steps](configuration-tab.md#next-steps).
 
 {% hint style="info" %}
 **Note**
@@ -315,7 +315,7 @@ Also, if a Return Code defined in a Custom App has the same value but a differen
 
 ### Add A New Return Code
 
-If you do not want to add a new Return Code, proceed to [Edit a Return Code](custom-apps-configuration-tab.md#edit-a-return-code).
+If you do not want to add a new Return Code, proceed to [Edit a Return Code](configuration-tab.md#edit-a-return-code).
 
 <figure><img src="../../../.gitbook/assets/image (3327).png" alt="Adding a new Return Code" width="563"><figcaption></figcaption></figure>
 
@@ -333,7 +333,7 @@ The new Return Code is added to the list.
 
 ### Edit a Return Code
 
-If you do not want to edit a Return Code, go to [Delete a Return Code](custom-apps-configuration-tab.md#delete-a-return-code).
+If you do not want to edit a Return Code, go to [Delete a Return Code](configuration-tab.md#delete-a-return-code).
 
 <figure><img src="../../../.gitbook/assets/image (3329).png" alt="Clicking the pencil icon beside a Return Code to edit it." width="563"><figcaption></figcaption></figure>
 
@@ -351,7 +351,7 @@ The **Code type** field is updated.
 
 ### Delete a Return Code
 
-If you do not want to delete a Return Code, go to [Next Steps](custom-apps-configuration-tab.md#next-steps).
+If you do not want to delete a Return Code, go to [Next Steps](configuration-tab.md#next-steps).
 
 <figure><img src="../../../.gitbook/assets/image (3333).png" alt="Deleting a Return Code" width="563"><figcaption></figcaption></figure>
 
@@ -375,6 +375,6 @@ The **App Info** section enables you to define default values for items that wil
 
 ## Next Steps
 
-If you want to configure Native Detection Rules for this app, click **Next** to go to the [Detection Rules](custom-apps-detection-rules-tab.md) tab.\
+If you want to configure Native Detection Rules for this app, click **Next** to go to the [Detection Rules](detection-rules-tab.md) tab.\
 \
-If you do not want to configure Native Detection Rules, click **Next** twice to go to the [Summary ](custom-apps-summary-tab.md)tab.
+If you do not want to configure Native Detection Rules, click **Next** twice to go to the [Summary ](summary-tab.md)tab.

@@ -5,7 +5,7 @@ _Applies to: Patch My PC Cloud Custom Apps_
 Once you have created and deployed a Custom App, you will probably need to update it at some point to a later version.
 
 {% hint style="info" %}
-Note
+**Note**
 
 See [Modifying a Custom App](modify-a-custom-app.md) for details on how to make other changes to an existing Custom App.
 {% endhint %}
@@ -38,9 +38,9 @@ You cannot modify the **Installer Type** of a Custom App.
 
 ## Add a new version based on a new Installer Script
 
-To add a new version of a Custom App based on a new installer script, follow the [Add the Installation Script](create-a-custom-app/custom-apps-file-tab.md#add-the-installation-script) section of [Custom Apps "File" tab](create-a-custom-app/custom-apps-file-tab.md).
+To add a new version of a Custom App based on a new installer script, follow the [Add the Installation Script](create-a-custom-app/file-tab.md#add-the-installation-script) section of [Custom Apps "File" tab](create-a-custom-app/file-tab.md).
 
-Once completed, goto Step 6.
+Once completed, go to Step 6.
 
 ## Add a new version based on a new Installer File
 
@@ -90,7 +90,9 @@ If you choose to upload additional folders, you will be prompted to confirm you 
 {% hint style="info" %}
 **Note**
 
-If a Return Code defined in a Custom App has the same value but a different **Code type** to that defined in the deployment, the settings in the deployment take precedence.
+If a Return Code defined in a Custom App has the same value but a different **Code type** from that defined in the deployment, the settings in the deployment take precedence.
+
+Any non-ASCII characters in this field are replaced with "`%`," and single quotes are replaced with double quotes.
 {% endhint %}
 
 <figure><img src="../../.gitbook/assets/image (3344).png" alt="Entering the version of the “Configuration page”" width="563"><figcaption></figcaption></figure>
@@ -103,7 +105,7 @@ If a Return Code defined in a Custom App has the same value but a different **Co
 
 <figure><img src="../../.gitbook/assets/image (3346).png" alt="Making any required changes on the &#x22;Detection Rules&#x22; page" width="563"><figcaption></figcaption></figure>
 
-12. If you are happy you have entered all of the details for the app correctly, click **Save** otherwise, click **Next**.
+12. If you are happy you have entered all of the details for the app correctly, click **Save**; otherwise, click **Next**.
 
 <figure><img src="../../.gitbook/assets/image (3347).png" alt="Clicking &#x22;Next&#x22;" width="563"><figcaption></figcaption></figure>
 

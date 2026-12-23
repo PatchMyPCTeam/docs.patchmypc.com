@@ -1,4 +1,4 @@
-# Custom Apps "General Information" tab
+# 'General Information' tab of a Patch My PC Cloud Custom App
 
 _Applies to: Patch My PC Cloud Custom Apps_
 
@@ -36,6 +36,6 @@ If the vendor is new to your portal, you will see the **Success – The vendor <
 
 <figure><img src="../../../.gitbook/assets/image (3604).png" alt="Entering a description" width="563"><figcaption></figcaption></figure>
 
-5. Enter any optional internal notes, then click **Next** to move to the [Configuration ](custom-apps-configuration-tab.md)tab.
+5. Enter any optional internal notes, then click **Next** to move to the [Configuration ](configuration-tab.md)tab.
 
 <figure><img src="../../../.gitbook/assets/image (3605).png" alt="Clicking &#x27;Next&#x27; to move to the &#x27;Configuration&#x27; page" width="563"><figcaption></figcaption></figure>
