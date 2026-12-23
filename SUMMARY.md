@@ -1186,3 +1186,7 @@
 * [Roadmap](https://patchmypc.com/roadmap)
 * [UserVoice](https://ideas.patchmypc.com/)
 * [About Us](https://patchmypc.com/about-us)
+
+***
+
+* [telemetry doc page full](telemetry-doc-page-full.md)

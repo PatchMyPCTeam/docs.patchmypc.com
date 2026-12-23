@@ -1,5 +1,19 @@
 # Telemetry Data collected by Patch My PC Publisher
 
+
+
+
+
+
+
+
+
+
+
+
+
+ORIG BELOW
+
 _Applies to: Patch My PC Publisher V3.x_
 
 In order to function and to help improve our product and services, Patch My PC (PMPC) Publisher collects and stores the following telemetry data.
