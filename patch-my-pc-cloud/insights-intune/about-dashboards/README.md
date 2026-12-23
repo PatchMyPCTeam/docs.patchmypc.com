@@ -9,6 +9,12 @@ The Advanced/Patch Insights for Intune node of the Patch My PC (PMPC) Cloud port
 
 Clicking any of these nodes opens a _Dashboard_ that displays the relevant information in a consistent format.
 
+{% hint style="danger" %}
+**Important**
+
+If you have not deployed the PMPC PC Client or have no existing managed devices, clicking on any dashboard page will display the **Client Not Deployed** pop-up prompting you to [Deploy the PMPC Client](../../client/manage/deploy/).
+{% endhint %}
+
 The Dashboards are split into the following sections:
 
 * [Statistics](./#statistics)
