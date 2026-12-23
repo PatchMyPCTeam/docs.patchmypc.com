@@ -29,7 +29,7 @@ See the [Managed Service Provider Permissions Reference](user-roles-reference.md
 
 ### App Catalog
 
-<table><thead><tr><th width="134.66668701171875">Functionality</th><th width="120.22222900390625">Read-Only Admin</th><th width="151.3331298828125">Read-Only Report Admin</th><th width="164.666748046875">Custom App Admin</th><th>Intune App Admin</th><th>Full Admin</th><th>Full Admin with Access Management</th></tr></thead><tbody><tr><td>Patch My PC Apps</td><td>Read</td><td>Read</td><td>Read</td><td>Read</td><td>Read</td><td>Read</td></tr><tr><td>Custom Apps</td><td>Read</td><td>Read</td><td>Read and Write</td><td>Read</td><td>Read and Write</td><td>Read and Write</td></tr><tr><td>Binary Free Apps</td><td>Read</td><td>Read</td><td>Read</td><td>Read and Write</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
+<table><thead><tr><th width="134.66668701171875">Functionality</th><th width="96.88885498046875">Read-Only Admin</th><th width="135.777587890625">Read-Only Report Admin</th><th width="142.444580078125">Custom App Admin</th><th width="104.666748046875">Intune App Admin</th><th width="109.111083984375">License Admin</th><th width="100.22216796875">Full Admin</th><th width="129.1112060546875">Full Admin with Access Management</th></tr></thead><tbody><tr><td>Patch My PC Apps</td><td>Read</td><td>No Access</td><td>Read</td><td>Read</td><td>No Access</td><td>Read</td><td>Read</td></tr><tr><td>Custom Apps</td><td>Read</td><td>No Access</td><td>Read and Write</td><td>Read</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr><tr><td>Binary Free Apps</td><td>Read</td><td>No Access</td><td>Read</td><td>Read and Write</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr><tr><td>External</td><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
 
 ### Deployments
 
@@ -101,10 +101,3 @@ See the [Permissions Reference](user-roles-reference.md#permissions-reference) s
 ### MSP Customers
 
 <table><thead><tr><th width="93.5555419921875">Read-Only Admin</th><th width="118">Read-Only Report Admin</th><th width="98">Custom App Admin</th><th width="98">Intune App Admin</th><th width="108">License Admin</th><th width="98">Full Admin</th><th width="141.1112060546875">Full Admin with Access Management</th></tr></thead><tbody><tr><td>Read</td><td>No Access</td><td>Read</td><td>Read</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
-
-
-
-
-
-
-
