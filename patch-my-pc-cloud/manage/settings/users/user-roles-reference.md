@@ -23,9 +23,13 @@ Use the following tables to help you decide which role you should assign a user 
 See the [Managed Service Provider Permissions Reference](user-roles-reference.md#managed-service-provider-permissions-reference) section for details of available permissions if your Cloud Company is using a Managed Service Provider (MSP) license.
 {% endhint %}
 
-| [App Catalog](user-roles-reference.md#app-catalog) | [Discovery](user-roles-reference.md#discovery) | [Deployments](user-roles-reference.md#deployments) | [Domains](user-roles-reference.md#domains) |
-| -------------------------------------------------- | ---------------------------------------------- | -------------------------------------------------- | ------------------------------------------ |
-| [Events](user-roles-reference.md#events)           | [Migration](user-roles-reference.md#migration) | [Settings](user-roles-reference.md#settings)       |                                            |
+| [Advanced Insights](user-roles-reference.md#advanced-insights) | [App Catalog](user-roles-reference.md#app-catalog) | [Discovery](user-roles-reference.md#discovery) | [Deployments](user-roles-reference.md#deployments) |
+| -------------------------------------------------------------- | -------------------------------------------------- | ---------------------------------------------- | -------------------------------------------------- |
+| [Domains](user-roles-reference.md#domains)                     | [Events](user-roles-reference.md#events)           | [Migration](user-roles-reference.md#migration) | [Settings](user-roles-reference.md#settings)       |
+
+### Advanced Insights
+
+<table><thead><tr><th>Read-Only Admin</th><th>Read-Only Report Admin</th><th>Custom App Admin</th><th>Intune App Admin</th><th width="116.888916015625">License Admin</th><th>Full Admin</th><th>Full Admin with Access Management</th></tr></thead><tbody><tr><td>Read</td><td>Read</td><td>No Access</td><td>Read</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
 
 ### App Catalog
 
@@ -33,33 +37,23 @@ See the [Managed Service Provider Permissions Reference](user-roles-reference.md
 
 ### Deployments
 
-| Read-Only Admin | Read-Only Report Admin | Custom App Admin | Intune App Admin | Full Admin     | Full Admin with Access Management |
-| --------------- | ---------------------- | ---------------- | ---------------- | -------------- | --------------------------------- |
-| Read            | No Access              | No Access        | Read and Write   | Read and Write | Read and Write                    |
+<table><thead><tr><th>Read-Only Admin</th><th>Read-Only Report Admin</th><th>Custom App Admin</th><th>Intune App Admin</th><th width="116.888916015625">License Admin</th><th>Full Admin</th><th>Full Admin with Access Management</th></tr></thead><tbody><tr><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
 
 ### Discovery
 
-| Read-Only Admin | Read-Only Report Admin | Custom App Admin | Intune App Admin | Full Admin     | Full Admin with Access Management |
-| --------------- | ---------------------- | ---------------- | ---------------- | -------------- | --------------------------------- |
-| Read            | No Access              | No Access        | Read and Write   | Read and Write | Read and Write                    |
+<table><thead><tr><th>Read-Only Admin</th><th>Read-Only Report Admin</th><th>Custom App Admin</th><th>Intune App Admin</th><th width="114.6666259765625">License Admin</th><th width="98">Full Admin</th><th>Full Admin with Access Management</th></tr></thead><tbody><tr><td>Read</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
 
 ### Domains
 
-| Read-Only Admin | Read-Only Report Admin | Custom App Admin | Intune App Admin | Full Admin | Full Admin with Access Management |
-| --------------- | ---------------------- | ---------------- | ---------------- | ---------- | --------------------------------- |
-| No Access       | No Access              | No Access        | No Access        | No Access  | Read and Write                    |
+<table><thead><tr><th>Read-Only Admin</th><th>Read-Only Report Admin</th><th>Custom App Admin</th><th>Intune App Admin</th><th width="111.3333740234375">License Admin</th><th>Full Admin</th><th>Full Admin with Access Management</th></tr></thead><tbody><tr><td>No Access</td><td>No Access</td><td>No Access</td><td>No Access</td><td>No Access</td><td>No Access</td><td>Read and Write</td></tr></tbody></table>
 
 ### Events
 
-| Read-Only Admin | Read-Only Report Admin | Custom App Admin | Intune App Admin | Full Admin | Full Admin with Access Management |
-| --------------- | ---------------------- | ---------------- | ---------------- | ---------- | --------------------------------- |
-| Read            | No Access              | No Access        | Read             | Read       | Read                              |
+<table><thead><tr><th>Read-Only Admin</th><th>Read-Only Report Admin</th><th>Custom App Admin</th><th>Intune App Admin</th><th width="116.888916015625">License Admin</th><th>Full Admin</th><th>Full Admin with Access Management</th></tr></thead><tbody><tr><td>Read</td><td>No Access</td><td>No Access</td><td>Read</td><td>No Access</td><td>Read</td><td>Read</td></tr></tbody></table>
 
 ### Migration
 
-| Read-Only Admin | Read-Only Report Admin | Custom App Admin | Intune App Admin | Full Admin     | Full Admin with Access Management |
-| --------------- | ---------------------- | ---------------- | ---------------- | -------------- | --------------------------------- |
-| Read            | No Access              | No Access        | No Access        | Read and Write | Read and Write                    |
+<table><thead><tr><th>Read-Only Admin</th><th>Read-Only Report Admin</th><th>Custom App Admin</th><th>Intune App Admin</th><th width="115.7777099609375">License Admin</th><th>Full Admin</th><th>Full Admin with Access Management</th></tr></thead><tbody><tr><td>Read</td><td>No Access</td><td>No Access</td><td>No Access</td><td>No Access</td><td>Read and Write</td><td>Read and Write</td></tr></tbody></table>
 
 ### Settings
 
