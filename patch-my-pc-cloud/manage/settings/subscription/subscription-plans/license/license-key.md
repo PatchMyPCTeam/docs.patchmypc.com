@@ -19,6 +19,16 @@ You can perform the following management-related tasks for your Patch My PC (PMP
 * [Activate a new License](license-key.md#to-activate-a-new-license)
 * [Use a Different License Key](license-key.md#to-use-a-different-license-key)
 
+{% hint style="info" %}
+**Note**
+
+To perform any of the actions in this article, you need to be signed in to the Cloud Company with one of the following user roles:
+
+* License Admin
+* Full Admin
+* Full Admin with access management”
+{% endhint %}
+
 ## To perform any of these tasks
 
 {% stepper %}
