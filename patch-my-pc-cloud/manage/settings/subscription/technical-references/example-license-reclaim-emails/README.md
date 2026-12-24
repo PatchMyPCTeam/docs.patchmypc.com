@@ -11,3 +11,7 @@ Please do not share links to these docs with others outside of the Private Previ
 
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
+
+During the various stages of [License Reclaim](../../subscription-plans/license-reclaim/) in Patch My PC (PMPC) Cloud Company, we potentially send the following emails:
+
+* [License Reclaim Request Submitted](license-reclaim-request-submitted.md)
