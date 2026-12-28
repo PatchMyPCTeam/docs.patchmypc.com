@@ -12,3 +12,9 @@ Please do not share links to these docs with others outside of the Private Previ
 Once this feature is released, it will be announced, and this banner will be removed.
 {% endhint %}
 
+_Applies to: Patch My PC (PMPC) Cloud_
+
+If a License Reclaim request for a Patch My PC (PMPC) Cloud License is approved by a License Owner, the **Your License Reclaim Request Was Approved** email, similar to the example below, is sent to any users assigned the **License Admin**, **Full Admin**, or **Full Admin With Access Management** user roles in the Cloud Company that submitted the License Reclaim request.
+
+<figure><img src="../../../../../../.gitbook/assets/image (2608).png" alt=""><figcaption></figcaption></figure>
+
