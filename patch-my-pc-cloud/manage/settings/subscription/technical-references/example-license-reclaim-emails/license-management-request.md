@@ -16,5 +16,10 @@ _Applies to: Patch My PC (PMPC) Cloud_
 
 Whenever a License Reclaim request for a Patch My PC (PMPC) Cloud License is submitted, the License Management Request email similar to the example below is sent to all License Owners we have on file. This email can then be used to either approve or decline the License Reclaim request.
 
-<figure><img src="../../../../../../.gitbook/assets/image (2605).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (2605).png" alt="Example ‘License Management Request’ email" width="301"><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+**Note**
+
+See [Manage License Reclaim Requests](../../subscription-plans/license-reclaim/manage-license-reclaim-requests.md) for more details about this email.
+{% endhint %}
