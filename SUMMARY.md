@@ -132,7 +132,7 @@
         * ["Secure Boot" Tab](patch-my-pc-cloud/insights-intune/about-dashboards/operating-system-page/secure-boot-page-of-the-patch-my-pc-advanced-patch-insights-for-intune-dashboard.md "\"Secure Boot\" Page")
       * ['Hardware' Page of the Patch My PC Advanced/Patch Insights for Intune Dashboard](patch-my-pc-cloud/insights-intune/about-dashboards/hardware-page/README.md "'Hardware' Page")
         * ['Warranty' tab of Patch My PC Advanced Insights for Intune](patch-my-pc-cloud/insights-intune/about-dashboards/hardware-page/warranty-tab.md "'Warranty' tab")
-      * ['Software' Page of the Patch My PC Advanced/Patch Insights for Intune Dashboard](patch-my-pc-cloud/insights-intune/about-dashboards/software-page/README.md "'Software' Page")
+      * ['Software' Page of the Patch My PC Advanced/Patch Insights for Intune Dashboard](patch-my-pc-cloud/insights-intune/about-dashboards/software-page/README.md "\"Software\" Page")
         * ["Application Errors" Tab](patch-my-pc-cloud/insights-intune/about-dashboards/software-page/application-errors-tab.md)
       * ['Intune' Page of the Patch My PC Advanced/Patch Insights for Intune Dashboard](patch-my-pc-cloud/insights-intune/about-dashboards/intune-page/README.md "'Intune' Page")
         * [Devices tab](patch-my-pc-cloud/insights-intune/about-dashboards/intune-page/devices-tab.md)
