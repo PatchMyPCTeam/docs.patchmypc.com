@@ -2,78 +2,70 @@
 
 _Applies to: Advanced Insights for Intune_
 
-{% hint style="info" %}
-**Note**
-
-The **Software** page is only available in Advanced Insights for Intune, which requires an Enterprise Premium license.
-{% endhint %}
+_Enhanced Software Inventory_ is one of many significant facets of Patch My PC (PMPC) Advanced Insights for Intune. The PMPC Client gathers inventory data across a range of inventory properties to improve visibility and management of your estate.
 
 {% hint style="info" %}
 **Note**
 
-See [About Advanced/Patch Insights for Intune Dashboards](../) and [Working with Advanced/Patch Insights for Intune Dashboards](../../working-dashboards.md) for more information.
+The **Software** page is only available in Patch My Advanced Insights for Intune, which requires an Enterprise Premium license.
 
-Also, only devices running the Patch My PC (PMPC) Client will appear on this page. See [Manage the Patch My PC Client](../../../manage/settings/client.md) for more details on deploying and managing the PMPC Client.
+Also, only devices running the PMPC Client will appear on this page. See [Manage the Patch My PC Client](../../../manage/settings/client.md) for more details on deploying and managing the PMPC Client.
 {% endhint %}
 
-Enhanced software inventory is another significant facet of Advanced Insights for Intune. The Patch My PC (PMPC) Client gathers inventory data across a range of inventory properties to improve visibility and management of your estate.
-
-The _Software_ page consists of the following tabs, which contain a collection of dashboard items:
+The **Software** page consists of the following tabs, which contain a collection of dashboard items:
 
 <table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top"><a href="./#system-apps">System Apps</a></td><td valign="top"><a href="./#user-apps">User Apps</a></td><td valign="top"><a href="./#browser-extensions">Browser Extensions</a></td><td valign="top"><a href="./#msi-source-health">MSI Source Health</a></td></tr></tbody></table>
+
+{% hint style="info" %}
+**Note**
+
+See [About Advanced/Patch Insights for Intune Dashboards](../) and [Working with Advanced/Patch\
+for Intune Dashboards](../../working-dashboards.md) for more information.
+{% endhint %}
+
+
 
 The layout of the views differs depending on the tab you select.
 
 ## System Apps
 
-System Applications section lists each system application, with an application icon shown next to the title where available.
+The **System Apps** tab lists each system app, with an app icon shown next to the title where available.
 
-<figure><img src="../../../../.gitbook/assets/image (2648).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2648).png" alt="&#x27;System Apps&#x27; tab" width="563"><figcaption></figcaption></figure>
 
-| Column          | Shows information about the…                         |
-| --------------- | ---------------------------------------------------- |
-| Display Name    | Name of the software.                                |
-| Publisher       | Name of the publisher of the software.               |
-| Versions        | Total number of different versions installed.        |
-| Total Installed | Total number of instances of the software installed. |
+<table><thead><tr><th width="331.2222900390625">Column</th><th>Shows information about the…</th></tr></thead><tbody><tr><td>Display Name</td><td>Name of the software</td></tr><tr><td>Publisher</td><td>Name of the publisher of the software</td></tr><tr><td>Versions</td><td>Total number of different versions installed</td></tr><tr><td>Total Installed</td><td>Total number of instances of the software installed</td></tr></tbody></table>
 
-{% hint style="info" %}
-**Tip:** Use the **Normalize Data** toggle above the table to consolidate related entries. When enabled, Patch My PC normalizes application names by removing versions, years, architecture, and other extraneous information, so that variants of the same application are grouped together.
+{% hint style="success" %}
+**Tip**
 
-![](<../../../../.gitbook/assets/image (2612).png>)
+Use the **Normalize Data** toggle above the table to consolidate related entries. When enabled, PMPC normalizes appn names by removing versions, years, architecture, and other extraneous information, so that variants of the same app are grouped together.
+
+!['Normalize Data'](<../../../../.gitbook/assets/image (2612).png>)
 {% endhint %}
 
-**Application details**
+### **Application details**
 
-<figure><img src="../../../../.gitbook/assets/image (2638).png" alt=""><figcaption></figcaption></figure>
+Clicking an individual record opens the application details modal for the selected application.&#x20;
 
-Clicking an individual record opens the application details modal for the selected application. This modal aggregates information about the application across your estate and is organized into the following tabs:
+<figure><img src="../../../../.gitbook/assets/image (2638).png" alt="Application details modal" width="563"><figcaption></figcaption></figure>
 
-| Tab      | Shows…                                              |
-| -------- | --------------------------------------------------- |
-| Overview | Aggregated distribution charts for the application. |
-| Devices  | The devices on which the application is installed.  |
-| Metadata | Metadata collected for the application.             |
+This modal aggregates information about the application across your estate and is organized into the following tabs:
 
-**Overview tab**
+<table><thead><tr><th width="350.111083984375">Tab</th><th>Shows…</th></tr></thead><tbody><tr><td>Overview</td><td>Aggregated distribution charts for the app</td></tr><tr><td>Devices</td><td>The devices on which the app is installed</td></tr><tr><td>Metadata</td><td>Metadata collected for the app</td></tr></tbody></table>
 
-The Overview tab summarizes how the application is distributed across your environment:
+#### **'Overview' tab**
 
-| Item                      | Displays…                                                                                                                                                           |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Version Sprawl            | A table of each application version, showing the number of installations and the percentage of the estate for each version.                                         |
-| Application Architectures | A breakdown of installations by architecture variant, such as x86, x64, and ARM64.                                                                                  |
-| Installer Types           | A breakdown of installations by installer type, such as MSI and EXE.                                                                                                |
-| Language Localizations    | A breakdown of installations by language localization specified in add/remove programs.                                                                             |
-| Installation Origins      | A breakdown of installations by the service identified as responsible for installing the application. (Intune, ConfigMgr, Winget, Chocolatey, Manual Download etc.) |
+The **Overview** tab summarizes how the app is distributed across your environment:
 
-Each row in the Version Sprawl table and each segment of the distribution charts can be clicked to drill down into the specific devices that match that version, architecture, installer type, language, or installation origin.
+<table><thead><tr><th width="225.6666259765625" valign="top">Item</th><th valign="top">Displays a breakdown of installations by…</th></tr></thead><tbody><tr><td valign="top">Version Sprawl</td><td valign="top">Version, as a table of each app version, showing the number of installations and the percentage of the estate for each version</td></tr><tr><td valign="top">Application Architectures</td><td valign="top">Architecture variant, such as x86, x64, and ARM64</td></tr><tr><td valign="top">Installer Types</td><td valign="top">Installer type, such as MSI and EXE</td></tr><tr><td valign="top">Language Localizations</td><td valign="top">Language localization specified in Add/remove programs</td></tr><tr><td valign="top">Installation Origins</td><td valign="top">The service identified as responsible for installing the app (Intune, ConfigMgr, Winget, Chocolatey, Manual Download, etc.)</td></tr></tbody></table>
 
-**Devices tab**
+Each row in the **Version Sprawl** table and each segment of the distribution charts can be clicked to drill down into the specific devices that match that version, architecture, installer type, language, or installation origin.
 
-The Devices tab lists every device that has the application installed, so you can see exactly where each installation lives and how it varies across the estate.
+#### **'Devices' tab**
 
-<table data-search="false"><thead><tr><th>Column</th><th>Displays the…</th></tr></thead><tbody><tr><td>Computer Name</td><td>Name of the device on which the application is installed.</td></tr><tr><td>User Name</td><td>Name of the user signed in when the software inventory scan ran.</td></tr><tr><td>Registry Key</td><td>Registry key created for the application when it was installed.</td></tr><tr><td>Display Version</td><td>Version of the application installed on the device.</td></tr><tr><td>Publisher</td><td>Publisher of the application.</td></tr><tr><td>Is MSI</td><td>Whether the installation is an MSI package.</td></tr><tr><td>Language</td><td>Language localization of the installation.</td></tr><tr><td>Architecture</td><td>Architecture variant of the installation, such as x86, x64, or ARM64.</td></tr><tr><td>Origin</td><td>Service identified as responsible for installing the application.</td></tr><tr><td>Installed On</td><td>Date the application was installed on the device.</td></tr></tbody></table>
+The **Devices** tab lists every device that has the app installed, so you can see exactly where each installation lives and how it varies across the estate.
+
+<table data-search="false"><thead><tr><th width="179">Column</th><th>Displays the…</th></tr></thead><tbody><tr><td>Computer Name</td><td>Name of the device on which the app is installed</td></tr><tr><td>User Name</td><td>Name of the user signed in when the software inventory scan ran</td></tr><tr><td>Registry Key</td><td>Registry key created for the app when it was installed</td></tr><tr><td>Display Version</td><td>Version of the app installed on the device</td></tr><tr><td>Publisher</td><td>Publisher of the app</td></tr><tr><td>Is MSI</td><td>Whether the installation is an MSI package</td></tr><tr><td>Language</td><td>Language localization of the installation</td></tr><tr><td>Architecture</td><td>Architecture variant of the installation, such as x86, x64, or ARM64</td></tr><tr><td>Origin</td><td>Service identified as responsible for installing the app</td></tr><tr><td>Installed On</td><td>Date the appl was installed on the device</td></tr></tbody></table>
 
 Clicking a device opens that device's details, where the **Software** and **System Apps** views let you continue drilling into the applications installed on the selected device.
 
